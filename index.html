@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6558d3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="My Cards">
+<link rel="manifest" href="manifest.json">
+<title>My Flashcards</title>
+<style>
+:root{--bg:#f6f5fb;--card:#fff;--ink:#24233a;--muted:#77758d;--accent:#6558d3;--accent2:#eeeaff;--line:#e9e7f1;--good:#21845b;--bad:#bd4d55;--shadow:0 10px 28px #29204b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px calc(22px + env(safe-area-inset-bottom));}
+button,input,textarea{font:inherit}button{border:0;cursor:pointer}
+.app{max-width:620px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 2px 12px}.brand{font-weight:800;font-size:22px;letter-spacing:-.6px}.sub{color:var(--muted);font-size:13px;margin-top:3px}
+.avatar{background:var(--accent2);color:var(--accent);border-radius:14px;width:42px;height:42px;font-size:20px}
+.hero{background:linear-gradient(135deg,#6558d3,#897ce8);color:white;border-radius:24px;padding:22px;margin:12px 0 20px;box-shadow:var(--shadow)}
+.hero small{opacity:.8;font-weight:600}.hero h1{font-size:25px;line-height:1.15;margin:9px 0}.hero p{opacity:.86;margin:0;font-size:14px}
+.stats{display:flex;gap:10px;margin-top:20px}.stat{background:#ffffff20;border-radius:14px;padding:11px 13px;flex:1}.stat b{display:block;font-size:20px}.stat span{font-size:11px;opacity:.8}
+.section{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section h2{font-size:17px;margin:0}.link{background:none;color:var(--accent);font-weight:700;font-size:13px;padding:8px}
+.deck-list{display:grid;gap:11px}.deck{display:flex;align-items:center;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 3px 12px #29204b08}
+.deckicon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--accent2);font-size:22px;flex-shrink:0}.deckinfo{flex:1;min-width:0}.deckinfo b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.deckinfo small{color:var(--muted);font-size:12px}.arrow{color:#aaa;font-size:21px;background:none;padding:6px}
+.primary{background:var(--accent);color:white;border-radius:14px;padding:13px 17px;font-weight:700}.secondary{background:var(--accent2);color:var(--accent);border-radius:14px;padding:12px 15px;font-weight:700}.outline{background:white;color:var(--ink);border:1px solid var(--line);border-radius:13px;padding:11px 14px;font-weight:650}.danger{color:var(--bad);background:#fff0f0;border-radius:12px;padding:10px 13px;font-weight:650}
+.full{width:100%}.empty{text-align:center;background:white;border:1px dashed #d8d4e8;border-radius:18px;padding:28px 18px;color:var(--muted)}.empty b{display:block;color:var(--ink);margin:8px}
+.bottom{display:flex;gap:9px;margin:20px 0 0}.bottom button{flex:1}
+.view{display:none}.view.active{display:block}.back{background:none;color:var(--accent);font-weight:700;padding:10px 0}
+.formbox{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}.field{display:block;margin:13px 0}.field span{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px;background:#fcfbff;color:var(--ink);outline-color:var(--accent)}textarea{min-height:90px;resize:vertical}
+.studyhead{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin:12px 2px}.progress{height:6px;background:#e8e5f2;border-radius:10px;overflow:hidden;margin:10px 0 20px}.progress i{display:block;height:100%;background:var(--accent);width:0}
+.flash{background:white;border:1px solid var(--line);border-radius:25px;min-height:300px;padding:28px 22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:var(--shadow);margin:18px 0;cursor:pointer}.flash .hint{font-size:11px;letter-spacing:1.2px;color:var(--muted);font-weight:800}.flash .content{font-size:25px;line-height:1.3;font-weight:750;margin:22px 0;overflow-wrap:anywhere}.flash .tap{color:var(--muted);font-size:12px}.studyactions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.studyactions button{padding:15px 8px;border-radius:14px;font-weight:750}.again{background:#fff0f0;color:var(--bad)}.know{background:#e8f7ef;color:var(--good)}
+.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#24233a;color:white;padding:11px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+.smallnote{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
+@media(min-width:520px){body{padding-top:20px}.hero{padding:28px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><div><div class="brand">✦ My Flashcards</div><div class="sub">A little progress every day</div></div><button class="avatar" aria-label="Settings" onclick="showSettings()">⚙</button></header>
+
+<section id="home" class="view active">
+  <div class="hero"><small>YOUR STUDY SPACE</small><h1>Make today<br>count.</h1><p>Learn at your own pace, one card at a time.</p><div class="stats"><div class="stat"><b id="totalCards">0</b><span>CARDS</span></div><div class="stat"><b id="dueCards">0</b><span>DUE TO REVIEW</span></div><div class="stat"><b id="streak">0</b><span>SESSIONS</span></div></div></div>
+  <div class="section"><h2>Your decks</h2><button class="link" onclick="newDeck()">＋ New deck</button></div>
+  <div id="deckList" class="deck-list"></div>
+  <div class="bottom"><button class="primary" onclick="quickStudy()">▶ Review due cards</button><button class="secondary" onclick="newCard()">＋ Card</button></div>
+</section>
+
+<section id="deckView" class="view">
+  <button class="back" onclick="goHome()">‹ All decks</button>
+  <div class="section"><h2 id="deckTitle">Deck</h2><button class="link" onclick="editDeck()">Edit</button></div>
+  <p class="sub" id="deckMeta"></p>
+  <div class="bottom"><button class="primary" onclick="startStudy()">▶ Study deck</button><button class="secondary" onclick="newCard()">＋ Add card</button></div>
+  <div class="section"><h2>Cards</h2></div><div id="cardList" class="deck-list"></div>
+  <div class="bottom"><button class="outline full" onclick="exportData()">Export backup</button><button class="danger" onclick="deleteDeck()">Delete deck</button></div>
+</section>
+
+<section id="study" class="view">
+  <button class="back" onclick="leaveStudy()">‹ Exit study</button>
+  <div class="studyhead"><span id="studyDeck">Study</span><span id="studyCount">1 / 1</span></div><div class="progress"><i id="progressBar"></i></div>
+  <div class="flash" id="flash" onclick="flipCard()"><div class="hint" id="faceHint">QUESTION</div><div class="content" id="faceText">Your question</div><div class="tap" id="tapHint">Tap card to reveal answer</div></div>
+  <div class="studyactions" id="studyActions" style="display:none"><button class="again" onclick="rateCard(false)">↻ Need practice</button><button class="know" onclick="rateCard(true)">✓ Got it</button></div>
+  <p class="smallnote" style="text-align:center">Cards you find difficult will come back sooner.</p>
+</section>
+
+<section id="editor" class="view">
+  <button class="back" onclick="cancelEditor()">‹ Cancel</button><h2 id="editorTitle">New card</h2>
+  <div class="formbox">
+    <label class="field"><span>Question / front</span><textarea id="frontInput" placeholder="What do you want to remember?"></textarea></label>
+    <label class="field"><span>Answer / back</span><textarea id="backInput" placeholder="Write the answer here..."></textarea></label>
+    <label class="field" id="deckChoiceWrap"><span>Deck</span><select id="deckChoice" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:white"></select></label>
+    <button class="primary full" onclick="saveCard()">Save card</button>
+  </div>
+</section>
+
+<section id="deckEditor" class="view">
+  <button class="back" onclick="goHome()">‹ Cancel</button><h2 id="deckEditorTitle">New deck</h2>
+  <div class="formbox"><label class="field"><span>Deck name</span><input id="deckName" placeholder="e.g. Spanish vocabulary"></label><button class="primary full" onclick="saveDeck()">Save deck</button></div>
+</section>
+
+<section id="settings" class="view">
+  <button class="back" onclick="goHome()">‹ Back</button><h2>Settings & backup</h2>
+  <div class="formbox"><b>Your data stays on this device</b><p class="smallnote">Flashcards are saved in this browser on this iPhone. They are not automatically synced to other devices. Export a backup regularly so you can restore your cards if needed.</p>
+  <button class="secondary full" onclick="exportData()">↓ Export backup file</button>
+  <label class="field"><span>Import a backup</span><input type="file" id="importFile" accept=".json,application/json" onchange="importData(event)"></label>
+  <button class="danger full" onclick="resetAll()">Delete all app data</button></div>
+  <p class="smallnote">Tip: use Safari's Share button → Add to Home Screen. For offline use, open the app once while connected after installation.</p>
+</section>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='myFlashcards.v1';
+let data=load(), currentDeck=null, editingCard=null, editingDeck=null, queue=[], index=0, flipped=false, sessionCount=0;
+function seed(){return {decks:[],cards:[],sessions:0}}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||seed()}catch(e){return seed()}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data));renderHome()}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(id).classList.add('active')}
+function goHome(){show('home');renderHome()}
+function deckCards(id){return data.cards.filter(c=>c.deckId===id)}
+function due(c){return !c.dueAt||c.dueAt<=Date.now()}
+function renderHome(){
+ document.getElementById('totalCards').textContent=data.cards.length;
+ document.getElementById('dueCards').textContent=data.cards.filter(due).length;
+ document.getElementById('streak').textContent=data.sessions||0;
+ let el=document.getElementById('deckList');
+ if(!data.decks.length){el.innerHTML='<div class="empty">📚<b>Your first deck is waiting</b>Create a deck to start collecting things you want to remember.<br><br><button class="primary" onclick="newDeck()">Create my first deck</button></div>';return}
+ el.innerHTML=data.decks.map(d=>`<div class="deck" onclick="openDeck('${d.id}')"><div class="deckicon">▤</div><div class="deckinfo"><b>${esc(d.name)}</b><small>${deckCards(d.id).length} cards · ${deckCards(d.id).filter(due).length} due</small></div><button class="arrow">›</button></div>`).join('');
+}
+function openDeck(id){currentDeck=id;let d=data.decks.find(x=>x.id===id);if(!d)return;document.getElementById('deckTitle').textContent=d.name;document.getElementById('deckMeta').textContent=deckCards(id).length+' cards · '+deckCards(id).filter(due).length+' ready to review';document.getElementById('cardList').innerHTML=deckCards(id).map(c=>`<div class="deck"><div class="deckinfo"><b>${esc(c.front)}</b><small>${esc(c.back)}</small></div><button class="link" onclick="event.stopPropagation();editCard('${c.id}')">Edit</button><button class="arrow" onclick="event.stopPropagation();removeCard('${c.id}')">×</button></div>`).join('')||'<div class="empty">No cards yet. Add your first one!</div>';show('deckView')}
+function newDeck(){editingDeck=null;document.getElementById('deckEditorTitle').textContent='New deck';document.getElementById('deckName').value='';show('deckEditor')}
+function editDeck(){editingDeck=currentDeck;document.getElementById('deckEditorTitle').textContent='Rename deck';document.getElementById('deckName').value=data.decks.find(d=>d.id===currentDeck).name;show('deckEditor')}
+function saveDeck(){let n=document.getElementById('deckName').value.trim();if(!n)return toast('Please enter a deck name');if(editingDeck){data.decks.find(d=>d.id===editingDeck).name=n;save();openDeck(editingDeck)}else{let id=uid();data.decks.push({id,name:n});save();openDeck(id)}}
+function deleteDeck(){if(!confirm('Delete this deck and all its cards?'))return;data.decks=data.decks.filter(d=>d.id!==currentDeck);data.cards=data.cards.filter(c=>c.deckId!==currentDeck);save();goHome()}
+function newCard(){if(!data.decks.length){toast('Create a deck first');newDeck();return}editingCard=null;document.getElementById('editorTitle').textContent='New card';document.getElementById('frontInput').value='';document.getElementById('backInput').value='';let s=document.getElementById('deckChoice');s.innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===currentDeck?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
+function editCard(id){editingCard=id;let c=data.cards.find(x=>x.id===id);document.getElementById('editorTitle').textContent='Edit card';document.getElementById('frontInput').value=c.front;document.getElementById('backInput').value=c.back;document.getElementById('deckChoice').innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===c.deckId?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
+function saveCard(){let f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),d=document.getElementById('deckChoice').value;if(!f||!b)return toast('Add both a question and an answer');if(editingCard){let c=data.cards.find(x=>x.id===editingCard);c.front=f;c.back=b;c.deckId=d}else data.cards.push({id:uid(),deckId:d,front:f,back:b,interval:0,dueAt:0});save();if(currentDeck===d)openDeck(d);else goHome();toast('Card saved')}
+function cancelEditor(){if(currentDeck)openDeck(currentDeck);else goHome()}
+function removeCard(id){if(!confirm('Delete this card?'))return;data.cards=data.cards.filter(c=>c.id!==id);save();openDeck(currentDeck)}
+function quickStudy(){let q=data.cards.filter(due);if(!q.length){toast(data.cards.length?'Nothing due right now — great work!':'Add some cards first');return}begin(q,'Due cards')}
+function startStudy(){let q=deckCards(currentDeck);if(!q.length)return toast('Add some cards first');begin(q,data.decks.find(d=>d.id===currentDeck).name)}
+function begin(cards,label){queue=[...cards].sort(()=>Math.random()-.5);index=0;flipped=false;document.getElementById('studyDeck').textContent=label;show('study');showCard()}
+function showCard(){if(index>=queue.length){document.getElementById('flash').innerHTML='<div class="hint">SESSION COMPLETE</div><div class="content">Nice work! 🎉</div><div class="tap">You reviewed '+queue.length+' cards.</div>';document.getElementById('studyActions').style.display='none';document.getElementById('studyCount').textContent=queue.length+' / '+queue.length;document.getElementById('progressBar').style.width='100%';data.sessions=(data.sessions||0)+1;save();return}
+let c=queue[index];flipped=false;document.getElementById('faceHint').textContent='QUESTION';document.getElementById('faceText').textContent=c.front;document.getElementById('tapHint').textContent='Tap card to reveal answer';document.getElementById('studyActions').style.display='none';document.getElementById('studyCount').textContent=(index+1)+' / '+queue.length;document.getElementById('progressBar').style.width=(index/queue.length*100)+'%'}
+function flipCard(){if(index>=queue.length||flipped)return;flipped=true;let c=queue[index];document.getElementById('faceHint').textContent='ANSWER';document.getElementById('faceText').textContent=c.back;document.getElementById('tapHint').textContent='How well did you remember?';document.getElementById('studyActions').style.display='grid'}
+function rateCard(known){let c=queue[index];if(known){c.interval=Math.max(1,(c.interval||0)*2||1);c.dueAt=Date.now()+c.interval*86400000}else{c.interval=0;c.dueAt=Date.now()+10*60*1000}save();index++;showCard()}
+function leaveStudy(){if(index>=queue.length){goHome();return}if(confirm('Leave this study session?'))goHome()}
+function showSettings(){show('settings')}
+function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='my-flashcards-backup.json';a.click();URL.revokeObjectURL(url);toast('Backup exported')}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.decks)||!Array.isArray(x.cards))throw 0;data=x;save();toast('Backup imported');goHome()}catch(err){alert('That file does not look like a valid flashcard backup.')}};r.readAsText(f)}
+function resetAll(){if(!confirm('Permanently delete all decks and cards on this device? Export a backup first if you may want them later.'))return;data=seed();save();goHome()}
+renderHome();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
