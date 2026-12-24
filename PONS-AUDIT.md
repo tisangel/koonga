@@ -66,3 +66,12 @@ The checks above are individually inspected PONS entries. They do **not** consti
 References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griechisch/Mutterschutz); [PONS: Konferenz](https://de.pons.com/übersetzung/deutsch-griechisch/Konferenz); [PONS: Arbeitsplatz](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeitsplätze).
 
 | Everyday B1 | Geschäftsreise (die), plural Geschäftsreisen | επαγγελματικό ταξίδι | PONS lists *Geschäftsreise* (feminine, plural *-n*) as *επαγγελματικό ταξίδι*. | Keep translation and noun metadata. |
+
+## Additional individually inspected PONS entries (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Lebenslauf (der), plural Lebensläufe | βιογραφικό | PONS lists *Lebenslauf* as masculine, plural *-läufe*; for a job application it gives *βιογραφικό σημείωμα*. | Keep concise card gloss; article and plural match. |
+| Everyday B1 | Abteilung (die), plural Abteilungen | τμήμα | PONS lists *Abteilung* as feminine, plural *-en*, with *τμήμα* for a company/clinic department. | Keep translation and noun metadata. |
+| Everyday B1 | Zähler (der) | μετρητής | PONS lists *Zähler* as masculine; instrument sense = *μετρητής*. | Keep translation; no plural marker in PONS entry. |
+| Everyday B1 | Garten (der), plural Gärten | αυλή | PONS lists *Garten* as masculine, plural *Gärten*, with *κήπος* (also *περιβόλι*). | Corrected primary gloss and example translation from courtyard/yard to garden. |
