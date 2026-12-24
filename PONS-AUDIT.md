@@ -117,3 +117,14 @@ Reference: [PONS: Nagel](https://de.pons.com/übersetzung/deutsch-griechisch/Nag
 | Everyday B1 | Entzündung (die), plural Entzündungen | φλεγμονή | PONS medical entry lists feminine *Entzündung*, plural *-en*, as *φλεγμονή*. | Keep translation and noun metadata. |
 
 References: [PONS: Verstauchung](https://de.pons.com/übersetzung/deutsch-griechisch/Verstauchung); [PONS: Entzündung](https://de.pons.com/übersetzung/deutsch-griechisch/Entzündung).
+
+## Additional individually inspected PONS entries (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Bericht (der), plural Berichte | PONS gives *αναφορά* for an oral report, *έκθεση* and *δελτίο* for written report, and *ανταπόκριση* for reportage. | Keep *αναφορά* as one sense; add *έκθεση* and *δελτίο* as sense-specific accepted alternatives. |
+| Everyday B1 | Gewerkschaft (die), plural Gewerkschaften | PONS: feminine, plural *-en*; *συνδικάτο*. | Keep translation and noun metadata. |
+| Everyday B1 | Streik (der), plural Streiks | PONS: masculine; *απεργία*. | Keep translation and noun metadata. |
+| Everyday B1 | Freiberufler (der) | PONS lists *Freiberufler(in)* with Greek *ελεύθερος επαγγελματίας* (masculine) and *ελεύθερη επαγγελματίας* (feminine). | Keep male form; note app should represent feminine counterpart separately if desired. |
+
+References: [PONS: Bericht](https://de.pons.com/übersetzung/deutsch-griechisch/Bericht); [PONS: Gewerkschaft](https://de.pons.com/übersetzung/deutsch-griechisch/Gewerkschaft); [PONS: Streik](https://de.pons.com/übersetzung/deutsch-griechisch/Streik); [PONS: Freiberufler](https://de.pons.com/übersetzung/deutsch-griechisch/Freiberufler); [PONS: Geschäftsreise](https://de.pons.com/übersetzung/deutsch-griechisch/Geschäftsreise).
