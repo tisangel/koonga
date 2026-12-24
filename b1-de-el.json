@@ -8560,6 +8560,596 @@
       "exampleEl": "Τι είναι αυτό πάνω στο τραπέζι;",
       "topic": "phrases",
       "pos": "phrase"
+    },
+    {
+      "de": "Substantiv",
+      "article": "das",
+      "plural": "Substantive",
+      "el": "ουσιαστικό",
+      "exampleDe": "Das Wort „Tisch“ ist ein Substantiv.",
+      "exampleEl": "Η λέξη «τραπέζι» είναι ουσιαστικό.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Verb",
+      "article": "das",
+      "plural": "Verben",
+      "el": "ρήμα",
+      "exampleDe": "„Laufen“ ist ein Verb.",
+      "exampleEl": "Το «τρέχω» είναι ρήμα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Adjektiv",
+      "article": "das",
+      "plural": "Adjektive",
+      "el": "επίθετο",
+      "exampleDe": "„Glücklich“ ist ein Adjektiv.",
+      "exampleEl": "Το «χαρούμενος» είναι επίθετο.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Adverb",
+      "article": "das",
+      "plural": "Adverbien",
+      "el": "επίρρημα",
+      "exampleDe": "„Schnell“ ist ein Adverb.",
+      "exampleEl": "Το «γρήγορα» είναι επίρρημα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Pronomen",
+      "article": "das",
+      "plural": "Pronomen",
+      "el": "αντωνυμία",
+      "exampleDe": "„Sie“ ist ein Pronomen.",
+      "exampleEl": "Το «αυτή» είναι αντωνυμία.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Präposition",
+      "article": "die",
+      "plural": "Präpositionen",
+      "el": "πρόθεση",
+      "exampleDe": "„Auf“ ist eine Präposition.",
+      "exampleEl": "Το «σε» είναι πρόθεση.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Konjunktion",
+      "article": "die",
+      "plural": "Konjunktionen",
+      "el": "σύνδεσμος",
+      "exampleDe": "„Aber“ ist eine Konjunktion.",
+      "exampleEl": "Το «αλλά» είναι σύνδεσμος.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Artikel",
+      "article": "der",
+      "plural": "Artikel",
+      "el": "άρθρο",
+      "exampleDe": "„Der“ ist ein bestimmter Artikel.",
+      "exampleEl": "Το «ο» είναι οριστικό άρθρο.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Silbe",
+      "article": "die",
+      "plural": "Silben",
+      "el": "συλλαβή",
+      "exampleDe": "Das Wort „Wasser“ hat zwei Silben.",
+      "exampleEl": "Η λέξη «νερό» έχει δύο συλλαβές.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Vokal",
+      "article": "der",
+      "plural": "Vokale",
+      "el": "φωνήεν",
+      "exampleDe": "Der Buchstabe „a“ ist ein Vokal.",
+      "exampleEl": "Το «α» είναι φωνήεν.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Konsonant",
+      "article": "der",
+      "plural": "Konsonanten",
+      "el": "σύμφωνο",
+      "exampleDe": "Der Buchstabe „b“ ist ein Konsonant.",
+      "exampleEl": "Το «β» είναι σύμφωνο.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Alphabet",
+      "article": "das",
+      "plural": "Alphabete",
+      "el": "αλφάβητο",
+      "exampleDe": "Das englische Alphabet hat sechsundzwanzig Buchstaben.",
+      "exampleEl": "Το αγγλικό αλφάβητο έχει είκοσι έξι γράμματα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Rechtschreibung",
+      "article": "die",
+      "plural": "",
+      "el": "ορθογραφία",
+      "exampleDe": "Deine Rechtschreibung ist sehr gut.",
+      "exampleEl": "Η ορθογραφία σου είναι πολύ καλή.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Aussprache",
+      "article": "die",
+      "plural": "",
+      "el": "προφορά",
+      "exampleDe": "Deine Aussprache ist sehr deutlich.",
+      "exampleEl": "Η προφορά σου είναι πολύ καθαρή.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Ton",
+      "article": "der",
+      "plural": "Töne",
+      "el": "τόνος",
+      "exampleDe": "Chinesisch hat vier Töne.",
+      "exampleEl": "Τα κινέζικα έχουν τέσσερις τόνους.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Synonym",
+      "article": "das",
+      "plural": "Synonyme",
+      "el": "συνώνυμο",
+      "exampleDe": "„Groß“ ist ein Synonym von „riesig“.",
+      "exampleEl": "Το «όμορφος» είναι συνώνυμο του «ωραίος».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Antonym",
+      "article": "das",
+      "plural": "Antonyme",
+      "el": "αντώνυμο",
+      "exampleDe": "„Kalt“ ist das Antonym von „heiß“.",
+      "exampleEl": "Το «κρύος» είναι το αντώνυμο του «ζεστός».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Singular",
+      "article": "der",
+      "plural": "",
+      "el": "ενικός",
+      "exampleDe": "„Kind“ ist die Form im Singular.",
+      "exampleEl": "Το «παιδί» είναι στον ενικό αριθμό.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Plural",
+      "article": "der",
+      "plural": "Plurale",
+      "el": "πληθυντικός",
+      "exampleDe": "Der Plural von „Kind“ ist „Kinder“.",
+      "exampleEl": "Ο πληθυντικός του «παιδί» είναι «παιδιά».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Genus",
+      "article": "das",
+      "plural": "Genera",
+      "el": "γένος",
+      "exampleDe": "Im Deutschen gibt es drei Genera.",
+      "exampleEl": "Τα γερμανικά έχουν τρία γένη.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "maskulin",
+      "article": "",
+      "plural": "",
+      "el": "αρσενικός",
+      "exampleDe": "Im Französischen ist das Wort für „Buch“ maskulin.",
+      "exampleEl": "Στα γαλλικά η λέξη «livre» είναι αρσενική.",
+      "topic": "language-learning",
+      "pos": "adj"
+    },
+    {
+      "de": "feminin",
+      "article": "",
+      "plural": "",
+      "el": "θηλυκός",
+      "exampleDe": "Im Spanischen ist das Wort für „Haus“ feminin.",
+      "exampleEl": "Στα ισπανικά η λέξη «casa» είναι θηλυκή.",
+      "topic": "language-learning",
+      "pos": "adj"
+    },
+    {
+      "de": "sächlich",
+      "article": "",
+      "plural": "",
+      "el": "ουδέτερος",
+      "exampleDe": "Im Deutschen ist das Wort für „Mädchen“ sächlich.",
+      "exampleEl": "Στα γερμανικά η λέξη «Mädchen» είναι ουδέτερη.",
+      "topic": "language-learning",
+      "pos": "adj"
+    },
+    {
+      "de": "Zeitform",
+      "article": "die",
+      "plural": "Zeitformen",
+      "el": "χρόνος",
+      "exampleDe": "Welche Zeitform soll ich hier benutzen?",
+      "exampleEl": "Ποιον χρόνο να χρησιμοποιήσω εδώ;",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Präteritum",
+      "article": "das",
+      "plural": "Präterita",
+      "el": "παρελθοντικός χρόνος",
+      "exampleDe": "„Ging“ ist das Präteritum von „gehen“.",
+      "exampleEl": "Το «πήγα» είναι ο παρελθοντικός χρόνος του «πηγαίνω».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Präsens",
+      "article": "das",
+      "plural": "",
+      "el": "ενεστώτας",
+      "exampleDe": "„Geht“ ist das Präsens von „gehen“ für „sie“.",
+      "exampleEl": "Το «πηγαίνει» είναι ο ενεστώτας του «πηγαίνω» για το «αυτή».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Futur",
+      "article": "das",
+      "plural": "",
+      "el": "μέλλοντας",
+      "exampleDe": "„Wird gehen“ ist das Futur von „gehen“.",
+      "exampleEl": "Το «θα πάω» είναι ο μέλλοντας του «πηγαίνω».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Kasus",
+      "article": "der",
+      "plural": "Kasus",
+      "el": "πτώση",
+      "exampleDe": "Deutsch hat vier Kasus.",
+      "exampleEl": "Τα γερμανικά έχουν τέσσερις πτώσεις.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Konjugation",
+      "article": "die",
+      "plural": "Konjugationen",
+      "el": "κλίση",
+      "exampleDe": "Die Konjugation dieses Verbs ist unregelmäßig.",
+      "exampleEl": "Η κλίση αυτού του ρήματος είναι ανώμαλη.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Deklination",
+      "article": "die",
+      "plural": "Deklinationen",
+      "el": "κλίση",
+      "exampleDe": "Im Russischen hat die Deklination sechs Fälle.",
+      "exampleEl": "Η κλίση των ρωσικών ουσιαστικών έχει έξι πτώσεις.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Infinitiv",
+      "article": "der",
+      "plural": "Infinitive",
+      "el": "απαρέμφατο",
+      "exampleDe": "„Essen“ ist der Infinitiv von „isst“.",
+      "exampleEl": "Το «to eat» είναι το απαρέμφατο του «eats».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Zeichensetzung",
+      "article": "die",
+      "plural": "",
+      "el": "στίξη",
+      "exampleDe": "Vergiss die Zeichensetzung am Ende nicht.",
+      "exampleEl": "Μην ξεχάσεις τη στίξη στο τέλος.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Komma",
+      "article": "das",
+      "plural": "Kommas",
+      "el": "κόμμα",
+      "exampleDe": "Setze nach dem ersten Wort ein Komma.",
+      "exampleEl": "Βάλε ένα κόμμα μετά την πρώτη λέξη.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Punkt",
+      "article": "der",
+      "plural": "Punkte",
+      "el": "τελεία",
+      "exampleDe": "Setze am Ende des Satzes einen Punkt.",
+      "exampleEl": "Βάλε μια τελεία στο τέλος της πρότασης.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Fragezeichen",
+      "article": "das",
+      "plural": "Fragezeichen",
+      "el": "ερωτηματικό",
+      "exampleDe": "Setze am Ende ein Fragezeichen.",
+      "exampleEl": "Βάλε ένα ερωτηματικό στο τέλος.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Großbuchstabe",
+      "article": "der",
+      "plural": "Großbuchstaben",
+      "el": "κεφαλαίο γράμμα",
+      "exampleDe": "Beginne jeden Satz mit einem Großbuchstaben.",
+      "exampleEl": "Ξεκίνα κάθε πρόταση με κεφαλαίο γράμμα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Abkürzung",
+      "article": "die",
+      "plural": "Abkürzungen",
+      "el": "συντομογραφία",
+      "exampleDe": "„Dr.“ ist eine Abkürzung für „Doktor“.",
+      "exampleEl": "Το «κ.» είναι συντομογραφία του «κύριος».",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Wortschatz",
+      "article": "der",
+      "plural": "Wortschätze",
+      "el": "λεξιλόγιο",
+      "exampleDe": "Sie hat einen sehr großen englischen Wortschatz.",
+      "exampleEl": "Έχει πολύ πλούσιο αγγλικό λεξιλόγιο.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Redewendung",
+      "article": "die",
+      "plural": "Redewendungen",
+      "el": "ιδιωματισμός",
+      "exampleDe": "„Es regnet in Strömen“ ist eine Redewendung.",
+      "exampleEl": "Το «βρέχει καρεκλοπόδαρα» είναι ιδιωματισμός.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Slang",
+      "article": "der",
+      "plural": "",
+      "el": "αργκό",
+      "exampleDe": "Jugendliche benutzen oft viel Slang.",
+      "exampleEl": "Οι έφηβοι χρησιμοποιούν συχνά πολλή αργκό.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Dialekt",
+      "article": "der",
+      "plural": "Dialekte",
+      "el": "διάλεκτος",
+      "exampleDe": "Im Süden spricht man einen anderen Dialekt.",
+      "exampleEl": "Οι άνθρωποι στον νότο μιλούν διαφορετική διάλεκτο.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Muttersprachler",
+      "article": "der",
+      "plural": "Muttersprachler",
+      "el": "φυσικός ομιλητής",
+      "exampleDe": "Mein Lehrer ist Muttersprachler im Englischen.",
+      "exampleEl": "Ο δάσκαλός μου είναι φυσικός ομιλητής των αγγλικών.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Muttersprache",
+      "article": "die",
+      "plural": "Muttersprachen",
+      "el": "μητρική γλώσσα",
+      "exampleDe": "Spanisch ist ihre Muttersprache.",
+      "exampleEl": "Η μητρική γλώσσα της είναι τα ισπανικά.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Fremdsprache",
+      "article": "die",
+      "plural": "Fremdsprachen",
+      "el": "ξένη γλώσσα",
+      "exampleDe": "Sie spricht drei Fremdsprachen.",
+      "exampleEl": "Μιλάει τρεις ξένες γλώσσες.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "fließend",
+      "article": "",
+      "plural": "",
+      "el": "άπταιστος",
+      "exampleDe": "Sie spricht fließend Französisch.",
+      "exampleEl": "Τα γαλλικά της είναι άπταιστα.",
+      "topic": "language-learning",
+      "pos": "adj"
+    },
+    {
+      "de": "Übersetzer",
+      "article": "der",
+      "plural": "Übersetzer",
+      "el": "μεταφραστής",
+      "exampleDe": "Meine Schwester arbeitet als Übersetzerin.",
+      "exampleEl": "Η αδελφή μου δουλεύει ως μεταφράστρια.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Übung",
+      "article": "die",
+      "plural": "Übungen",
+      "el": "άσκηση",
+      "exampleDe": "Mach Übung fünf auf Seite zwanzig.",
+      "exampleEl": "Κάνε την άσκηση πέντε στη σελίδα είκοσι.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Lehrbuch",
+      "article": "das",
+      "plural": "Lehrbücher",
+      "el": "σχολικό βιβλίο",
+      "exampleDe": "Schlag dein Lehrbuch auf Seite zehn auf.",
+      "exampleEl": "Άνοιξε το σχολικό βιβλίο στη σελίδα δέκα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Karteikarte",
+      "article": "die",
+      "plural": "Karteikarten",
+      "el": "κάρτα μελέτης",
+      "exampleDe": "Ich mache für jedes neue Wort eine Karteikarte.",
+      "exampleEl": "Φτιάχνω μια κάρτα μελέτης για κάθε νέα λέξη.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Anfänger",
+      "article": "der",
+      "plural": "Anfänger",
+      "el": "αρχάριος",
+      "exampleDe": "Ich bin Anfänger in Englisch.",
+      "exampleEl": "Είμαι αρχάριος στα αγγλικά.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "fortgeschritten",
+      "article": "",
+      "plural": "",
+      "el": "προχωρημένος",
+      "exampleDe": "Sie ist im fortgeschrittenen Kurs.",
+      "exampleEl": "Είναι στο προχωρημένο τμήμα.",
+      "topic": "language-learning",
+      "pos": "adj"
+    },
+    {
+      "de": "mittler",
+      "article": "",
+      "plural": "",
+      "el": "μεσαίος",
+      "exampleDe": "Mein Englisch ist auf mittlerem Niveau.",
+      "exampleEl": "Τα αγγλικά μου είναι σε μεσαίο επίπεδο.",
+      "topic": "language-learning",
+      "pos": "adj"
+    },
+    {
+      "de": "Lesen",
+      "article": "das",
+      "plural": "",
+      "el": "ανάγνωση",
+      "exampleDe": "Lesen hilft dir, neue Wörter zu lernen.",
+      "exampleEl": "Η ανάγνωση σε βοηθά να μάθεις νέες λέξεις.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Schreiben",
+      "article": "das",
+      "plural": "",
+      "el": "γράψιμο",
+      "exampleDe": "Schreiben auf Englisch fällt mir schwer.",
+      "exampleEl": "Το γράψιμο στα αγγλικά είναι δύσκολο για μένα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Hörverstehen",
+      "article": "das",
+      "plural": "",
+      "el": "ακρόαση",
+      "exampleDe": "Hörverstehen ist für mich schwerer als Lesen.",
+      "exampleEl": "Η ακρόαση είναι πιο δύσκολη από την ανάγνωση για μένα.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "buchstabieren",
+      "article": "",
+      "plural": "",
+      "el": "συλλαβίζω",
+      "exampleDe": "Wie buchstabiert man deinen Namen?",
+      "exampleEl": "Πώς συλλαβίζεις το όνομά σου;",
+      "topic": "language-learning",
+      "pos": "verb"
+    },
+    {
+      "de": "auswendig lernen",
+      "article": "",
+      "plural": "",
+      "el": "απομνημονεύω",
+      "exampleDe": "Ich möchte jeden Tag zehn neue Wörter auswendig lernen.",
+      "exampleEl": "Απομνημονεύω δέκα νέες λέξεις κάθε μέρα.",
+      "topic": "language-learning",
+      "pos": "verb"
+    },
+    {
+      "de": "Betonung",
+      "article": "die",
+      "plural": "Betonungen",
+      "el": "τόνος",
+      "exampleDe": "Die Betonung liegt auf der zweiten Silbe.",
+      "exampleEl": "Ο τόνος πέφτει στη δεύτερη συλλαβή.",
+      "topic": "language-learning",
+      "pos": "noun"
+    },
+    {
+      "de": "Ausdruck",
+      "article": "der",
+      "plural": "Ausdrücke",
+      "el": "έκφραση",
+      "exampleDe": "Dieser Ausdruck ist sehr gebräuchlich.",
+      "exampleEl": "Αυτή η έκφραση είναι πολύ συνηθισμένη στα αγγλικά.",
+      "topic": "language-learning",
+      "pos": "noun"
     }
   ]
 }
