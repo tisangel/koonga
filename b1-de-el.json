@@ -4340,6 +4340,386 @@
       "exampleEl": "Κάθε χρήστης χρειάζεται κωδικό πρόσβασης.",
       "topic": "tech",
       "pos": "noun"
+    },
+    {
+      "de": "Hitze",
+      "article": "die",
+      "plural": "",
+      "el": "ζέστη",
+      "exampleDe": "Die Hitze im Juli war schrecklich.",
+      "exampleEl": "Η ζέστη τον Ιούλιο ήταν τρομερή.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Frost",
+      "article": "der",
+      "plural": "Fröste",
+      "el": "παγετός",
+      "exampleDe": "Heute Morgen lag Frost auf dem Auto.",
+      "exampleEl": "Σήμερα το πρωί είχε παγετό πάνω στο αυτοκίνητο.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Hagel",
+      "article": "der",
+      "plural": "",
+      "el": "χαλάζι",
+      "exampleDe": "Der Hagel hat das Dach unseres Hauses beschädigt.",
+      "exampleEl": "Το χαλάζι χάλασε τη στέγη του σπιτιού μας.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Luftfeuchtigkeit",
+      "article": "die",
+      "plural": "",
+      "el": "υγρασία",
+      "exampleDe": "Die Luftfeuchtigkeit ist heute sehr hoch.",
+      "exampleEl": "Η υγρασία σήμερα είναι πολύ υψηλή.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Dürre",
+      "article": "die",
+      "plural": "Dürren",
+      "el": "ξηρασία",
+      "exampleDe": "Die Dürre dauerte drei Jahre.",
+      "exampleEl": "Η ξηρασία κράτησε τρία χρόνια.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Wettervorhersage",
+      "article": "die",
+      "plural": "Wettervorhersagen",
+      "el": "πρόγνωση καιρού",
+      "exampleDe": "Hast du die Wettervorhersage für morgen gesehen?",
+      "exampleEl": "Έλεγξες την πρόγνωση καιρού για αύριο;",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Schatten",
+      "article": "der",
+      "plural": "Schatten",
+      "el": "σκιά",
+      "exampleDe": "Lass uns einen Moment im Schatten sitzen.",
+      "exampleEl": "Ας καθίσουμε λίγο στη σκιά.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Schneefall",
+      "article": "der",
+      "plural": "Schneefälle",
+      "el": "χιονόπτωση",
+      "exampleDe": "Der starke Schneefall sperrte die Straßen.",
+      "exampleEl": "Η έντονη χιονόπτωση έκλεισε τους δρόμους.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Dunst",
+      "article": "der",
+      "plural": "Dünste",
+      "el": "καταχνιά",
+      "exampleDe": "Heute Morgen lag ein dünner Dunst über dem Tal.",
+      "exampleEl": "Μια λεπτή καταχνιά σκέπαζε την κοιλάδα σήμερα το πρωί.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Pfütze",
+      "article": "die",
+      "plural": "Pfützen",
+      "el": "λακκούβα με νερό",
+      "exampleDe": "Die Kinder sprangen in jede Pfütze.",
+      "exampleEl": "Τα παιδιά πηδούσαν σε κάθε λακκούβα με νερό.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Busch",
+      "article": "der",
+      "plural": "Büsche",
+      "el": "θάμνος",
+      "exampleDe": "Ein kleiner Vogel versteckte sich im Busch.",
+      "exampleEl": "Ένα μικρό πουλί κρυβόταν στο θάμνο.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Kiefer",
+      "article": "die",
+      "plural": "Kiefern",
+      "el": "πεύκο",
+      "exampleDe": "Das Zimmer roch nach Kiefer.",
+      "exampleEl": "Το δωμάτιο μύριζε πεύκο.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Eiche",
+      "article": "die",
+      "plural": "Eichen",
+      "el": "βελανιδιά",
+      "exampleDe": "Vor der Schule steht eine alte Eiche.",
+      "exampleEl": "Μια παλιά βελανιδιά στέκεται μπροστά στο σχολείο.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Birke",
+      "article": "die",
+      "plural": "Birken",
+      "el": "σημύδα",
+      "exampleDe": "Neben unserem Haus wächst eine weiße Birke.",
+      "exampleEl": "Μια λευκή σημύδα φυτρώνει δίπλα στο σπίτι μας.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Palme",
+      "article": "die",
+      "plural": "Palmen",
+      "el": "φοίνικας",
+      "exampleDe": "Wir saßen am Strand unter einer Palme.",
+      "exampleEl": "Καθίσαμε κάτω από έναν φοίνικα στην παραλία.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Tulpe",
+      "article": "die",
+      "plural": "Tulpen",
+      "el": "τουλίπα",
+      "exampleDe": "Sie kaufte einen Strauß roter Tulpen.",
+      "exampleEl": "Αγόρασε ένα μάτσο κόκκινες τουλίπες.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Sonnenblume",
+      "article": "die",
+      "plural": "Sonnenblumen",
+      "el": "ηλιοτρόπιο",
+      "exampleDe": "In der Nähe unseres Dorfes gibt es ein Feld mit Sonnenblumen.",
+      "exampleEl": "Υπάρχει ένα χωράφι με ηλιοτρόπια κοντά στο χωριό μας.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Kaktus",
+      "article": "der",
+      "plural": "Kakteen",
+      "el": "κάκτος",
+      "exampleDe": "Vorsicht, dieser Kaktus hat spitze Stacheln.",
+      "exampleEl": "Πρόσεχε, αυτός ο κάκτος έχει αιχμηρά αγκάθια.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Moos",
+      "article": "das",
+      "plural": "Moose",
+      "el": "βρύο",
+      "exampleDe": "Auf der Nordseite der Bäume wächst Moos.",
+      "exampleEl": "Το βρύο φυτρώνει στη βόρεια πλευρά των δέντρων.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Wiese",
+      "article": "die",
+      "plural": "Wiesen",
+      "el": "λιβάδι",
+      "exampleDe": "Die Kühe fressen Gras auf der Wiese.",
+      "exampleEl": "Οι αγελάδες τρώνε χορτάρι στο λιβάδι.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Sumpf",
+      "article": "der",
+      "plural": "Sümpfe",
+      "el": "βάλτος",
+      "exampleDe": "Im Sumpf leben Alligatoren.",
+      "exampleEl": "Στο βάλτο ζουν αλιγάτορες.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Vulkan",
+      "article": "der",
+      "plural": "Vulkane",
+      "el": "ηφαίστειο",
+      "exampleDe": "Der Vulkan ist letzte Nacht ausgebrochen.",
+      "exampleEl": "Το ηφαίστειο εξερράγη χθες το βράδυ.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Gletscher",
+      "article": "der",
+      "plural": "Gletscher",
+      "el": "παγετώνας",
+      "exampleDe": "Der Gletscher wird jedes Jahr kleiner.",
+      "exampleEl": "Ο παγετώνας μικραίνει κάθε χρόνο.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Gipfel",
+      "article": "der",
+      "plural": "Gipfel",
+      "el": "κορυφή",
+      "exampleDe": "Wir erreichten den Gipfel vor Mittag.",
+      "exampleEl": "Φτάσαμε στην κορυφή πριν το μεσημέρι.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Felsen",
+      "article": "der",
+      "plural": "Felsen",
+      "el": "βράχος",
+      "exampleDe": "Er saß auf einem großen Felsen am Wasser.",
+      "exampleEl": "Κάθισε σε έναν μεγάλο βράχο κοντά στο νερό.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Klippe",
+      "article": "die",
+      "plural": "Klippen",
+      "el": "γκρεμός",
+      "exampleDe": "Steh nicht so nah am Rand der Klippe.",
+      "exampleEl": "Μη στέκεσαι τόσο κοντά στην άκρη του γκρεμού.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Bucht",
+      "article": "die",
+      "plural": "Buchten",
+      "el": "κόλπος",
+      "exampleDe": "Bei Sturm bleiben die Boote in der Bucht.",
+      "exampleEl": "Οι βάρκες μένουν στον κόλπο όταν έχει καταιγίδα.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Ufer",
+      "article": "das",
+      "plural": "Ufer",
+      "el": "ακτή",
+      "exampleDe": "Wir gingen bei Sonnenuntergang am Ufer entlang.",
+      "exampleEl": "Περπατήσαμε κατά μήκος της ακτής στο ηλιοβασίλεμα.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Bach",
+      "article": "der",
+      "plural": "Bäche",
+      "el": "ρυάκι",
+      "exampleDe": "Auf dem Wanderweg überquerten wir einen kleinen Bach.",
+      "exampleEl": "Περάσαμε ένα μικρό ρυάκι στο μονοπάτι.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Teich",
+      "article": "der",
+      "plural": "Teiche",
+      "el": "λιμνούλα",
+      "exampleDe": "Enten schwammen auf dem Teich.",
+      "exampleEl": "Πάπιες κολυμπούσαν στη λιμνούλα.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Landschaft",
+      "article": "die",
+      "plural": "Landschaften",
+      "el": "τοπίο",
+      "exampleDe": "Die Landschaft hier ist wunderschön.",
+      "exampleEl": "Το τοπίο εδώ είναι υπέροχο.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Horizont",
+      "article": "der",
+      "plural": "Horizonte",
+      "el": "ορίζοντας",
+      "exampleDe": "Die Sonne sank langsam unter den Horizont.",
+      "exampleEl": "Ο ήλιος βυθίστηκε αργά κάτω από τον ορίζοντα.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Erde",
+      "article": "die",
+      "plural": "",
+      "el": "χώμα",
+      "exampleDe": "Diese Erde eignet sich gut für den Anbau von Tomaten.",
+      "exampleEl": "Αυτό το χώμα είναι καλό για ντομάτες.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Nationalpark",
+      "article": "der",
+      "plural": "Nationalparks",
+      "el": "εθνικό πάρκο",
+      "exampleDe": "Letzten Sommer haben wir in einem Nationalpark gezeltet.",
+      "exampleEl": "Κάναμε κάμπινγκ σε ένα εθνικό πάρκο το περασμένο καλοκαίρι.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Naturschutzgebiet",
+      "article": "das",
+      "plural": "Naturschutzgebiete",
+      "el": "προστατευόμενη περιοχή",
+      "exampleDe": "Im Naturschutzgebiet leben viele seltene Vögel.",
+      "exampleEl": "Στην προστατευόμενη περιοχή ζουν πολλά σπάνια πουλιά.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Umweltschutz",
+      "article": "der",
+      "plural": "",
+      "el": "προστασία του περιβάλλοντος",
+      "exampleDe": "Umweltschutz ist wichtig für unsere Zukunft.",
+      "exampleEl": "Η προστασία του περιβάλλοντος είναι σημαντική για το μέλλον μας.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "Klimawandel",
+      "article": "der",
+      "plural": "",
+      "el": "κλιματική αλλαγή",
+      "exampleDe": "Der Klimawandel betrifft den ganzen Planeten.",
+      "exampleEl": "Η κλιματική αλλαγή επηρεάζει ολόκληρο τον πλανήτη.",
+      "topic": "nature",
+      "pos": "noun"
+    },
+    {
+      "de": "erneuerbare Energie",
+      "article": "die",
+      "plural": "erneuerbare Energien",
+      "el": "ανανεώσιμη ενέργεια",
+      "exampleDe": "Das Land will mehr erneuerbare Energie nutzen.",
+      "exampleEl": "Η χώρα θέλει να χρησιμοποιεί περισσότερη ανανεώσιμη ενέργεια.",
+      "topic": "nature",
+      "pos": "noun"
     }
   ]
 }
