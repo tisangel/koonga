@@ -218,6 +218,21 @@ function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'app
 function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.decks)||!Array.isArray(x.cards))throw 0;data=x;save();toast('Backup imported');goHome()}catch(err){alert('That file does not look like a valid flashcard backup.')}};r.readAsText(f)}
 function resetAll(){if(!confirm('Permanently delete all decks and cards on this device? Export a backup first if you may want them later.'))return;data=seed();save();goHome()}
 preloadGermanGreek();renderHome();preloadGermanGreekB1();
-if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(registration=>{
+  const checkForUpdate=()=>registration.update().catch(()=>{});
+  checkForUpdate();
+  window.addEventListener('online',checkForUpdate);
+  document.addEventListener('visibilitychange',()=>{
+   if(document.visibilityState==='visible')checkForUpdate();
+  });
+  let refreshing=false;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{
+   if(refreshing)return;
+   refreshing=true;
+   window.location.reload();
+  });
+ }).catch(()=>{});
+}
 </script>
 </body></html>
