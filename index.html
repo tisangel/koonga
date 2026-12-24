@@ -6,38 +6,38 @@
 <meta name="theme-color" content="#6558d3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="My Cards">
+<meta name="apple-mobile-web-app-title" content="koonga">
 <link rel="manifest" href="manifest.json">
-<meta name="description" content="Offline German to Greek vocabulary flashcards, multiple choice and fill-in-the-gap practice."><title>My Flashcards</title>
+<meta name="description" content="Offline German to Greek vocabulary flashcards, multiple choice and fill-in-the-gap practice."><title>koonga</title>
 <style>
 :root{--bg:#f6f5fb;--card:#fff;--ink:#24233a;--muted:#77758d;--accent:#6558d3;--accent2:#eeeaff;--line:#e9e7f1;--good:#21845b;--bad:#bd4d55;--shadow:0 10px 28px #29204b12}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px calc(22px + env(safe-area-inset-bottom));}
+*{box-sizing:border-box}html,body{width:100%;max-width:100%;overflow-x:hidden}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px calc(22px + env(safe-area-inset-bottom));}
 button,input,textarea{font:inherit}button{border:0;cursor:pointer}
-.app{max-width:620px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 2px 12px}.brand{font-weight:800;font-size:22px;letter-spacing:-.6px}.sub{color:var(--muted);font-size:13px;margin-top:3px}
+.app{width:100%;max-width:620px;min-width:0;margin:0 auto}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 2px 12px}.brand{font-weight:800;font-size:22px;letter-spacing:-.6px}.sub{color:var(--muted);font-size:13px;margin-top:3px}
 .avatar{background:var(--accent2);color:var(--accent);border-radius:14px;width:42px;height:42px;font-size:20px}
-.hero{background:linear-gradient(135deg,#6558d3,#897ce8);color:white;border-radius:24px;padding:22px;margin:12px 0 20px;box-shadow:var(--shadow)}
+.hero{background:linear-gradient(135deg,#6558d3,#897ce8);color:white;border-radius:24px;padding:22px;margin:12px 0 20px;box-shadow:var(--shadow);min-width:0;overflow:hidden}
 .hero small{opacity:.8;font-weight:600}.hero h1{font-size:25px;line-height:1.15;margin:9px 0}.hero p{opacity:.86;margin:0;font-size:14px}
-.stats{display:flex;gap:10px;margin-top:20px}.stat{background:#ffffff20;border-radius:14px;padding:11px 13px;flex:1}.stat b{display:block;font-size:20px}.stat span{font-size:11px;opacity:.8}
-.section{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section h2{font-size:17px;margin:0}.link{background:none;color:var(--accent);font-weight:700;font-size:13px;padding:8px}
-.deck-list{display:grid;gap:11px}.deck{display:flex;align-items:center;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 3px 12px #29204b08}
-.deckicon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--accent2);font-size:22px;flex-shrink:0}.deckinfo{flex:1;min-width:0}.deckinfo b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.deckinfo small{color:var(--muted);font-size:12px}.arrow{color:#aaa;font-size:21px;background:none;padding:6px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px;width:100%}.stat{background:#ffffff20;border-radius:14px;padding:12px;min-width:0;overflow-wrap:anywhere}.stat b{display:block;font-size:20px}.stat span{font-size:11px;opacity:.8;overflow-wrap:anywhere}
+.section{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section h2{font-size:17px;margin:0;min-width:0;overflow-wrap:anywhere}.link{background:none;color:var(--accent);font-weight:700;font-size:13px;padding:8px}.rename-button{flex:0 0 auto;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:9px;width:30px;height:30px;font-size:15px;opacity:.75}.deck-title-row{gap:10px}.deck-title-row h2{flex:1}
+.deck-list{display:grid;gap:11px}.deck{display:flex;align-items:center;gap:13px;min-width:0;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 3px 12px #29204b08}
+.deckicon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--accent2);font-size:22px;flex-shrink:0}.deckinfo{flex:1;min-width:0;overflow:hidden}.deckinfo b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.deckinfo small{color:var(--muted);font-size:12px}.arrow{color:#aaa;font-size:21px;background:none;padding:6px}
 .primary{background:var(--accent);color:white;border-radius:14px;padding:13px 17px;font-weight:700}.secondary{background:var(--accent2);color:var(--accent);border-radius:14px;padding:12px 15px;font-weight:700}.outline{background:white;color:var(--ink);border:1px solid var(--line);border-radius:13px;padding:11px 14px;font-weight:650}.danger{color:var(--bad);background:#fff0f0;border-radius:12px;padding:10px 13px;font-weight:650}
 .full{width:100%}.empty{text-align:center;background:white;border:1px dashed #d8d4e8;border-radius:18px;padding:28px 18px;color:var(--muted)}.empty b{display:block;color:var(--ink);margin:8px}
-.bottom{display:flex;gap:9px;margin:20px 0 0}.bottom button{flex:1}
+.bottom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:20px 0 0}.bottom button{min-width:0;width:100%;white-space:normal;overflow-wrap:anywhere}
 .view{display:none}.view.active{display:block}.back{background:none;color:var(--accent);font-weight:700;padding:10px 0}
 .formbox{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}.field{display:block;margin:13px 0}.field span{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px;background:#fcfbff;color:var(--ink);outline-color:var(--accent)}textarea{min-height:90px;resize:vertical}
 .studyhead{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin:12px 2px}.progress{height:6px;background:#e8e5f2;border-radius:10px;overflow:hidden;margin:10px 0 20px}.progress i{display:block;height:100%;background:var(--accent);width:0}
 .flash{background:white;border:1px solid var(--line);border-radius:25px;min-height:300px;padding:28px 22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:var(--shadow);margin:18px 0;cursor:pointer}.flash .hint{font-size:11px;letter-spacing:1.2px;color:var(--muted);font-weight:800}.flash .content{font-size:25px;line-height:1.3;font-weight:750;margin:22px 0;overflow-wrap:anywhere}.flash .tap{color:var(--muted);font-size:12px}.studyactions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.studyactions button{padding:15px 8px;border-radius:14px;font-weight:750}.again{background:#fff0f0;color:var(--bad)}.know{background:#e8f7ef;color:var(--good)}
 .choicebtn{display:block;width:100%;text-align:left;background:#fcfbff;border:1px solid var(--line);border-radius:12px;padding:13px;margin:8px 0;color:var(--ink)}.choicebtn:disabled{opacity:1}.choicebtn.correct{background:#e8f7ef;border-color:#21845b}.choicebtn.wrong{background:#fff0f0;border-color:#bd4d55}.feedback{font-weight:700;margin:12px 0}.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#24233a;color:white;padding:11px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
 .smallnote{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
-@media(min-width:520px){body{padding-top:20px}.hero{padding:28px}}
+@media(min-width:520px){body{padding-top:20px}.hero{padding:24px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}\n@media(max-width:360px){body{padding-left:12px;padding-right:12px}.hero{padding:18px}.stats{gap:8px}.stat{padding:10px}.bottom{grid-template-columns:1fr}.deck{gap:9px;padding:11px}}
 </style>
 </head>
 <body>
 <div class="app">
 
 <section id="home" class="view active">
-<header class="top"><div><div class="brand">✦ My Flashcards</div><div class="sub">A little progress every day</div></div><button class="avatar" aria-label="Settings" onclick="showSettings()">⚙</button></header>
+<header class="top"><div><div class="brand">koonga</div><div class="sub">A little progress every day</div></div><button class="avatar" aria-label="Settings" onclick="showSettings()">⚙</button></header>
   <div class="hero"><small>YOUR STUDY SPACE</small><h1>Make today<br>count.</h1><p>Learn at your own pace, one card at a time.</p><div class="stats"><div class="stat"><b id="totalCards">0</b><span>CARDS</span></div><div class="stat"><b id="dueCards">0</b><span>DUE TO REVIEW</span></div><div class="stat"><b id="streak">0</b><span>SESSIONS</span></div><div class="stat"><b id="score">0/0</b><span>CORRECT / WRONG</span></div></div></div>
   <div class="formbox" style="margin:14px 0;padding:13px"><label class="field" style="margin:0"><span>Practice style</span><select id="practiceMode" style="width:100%;padding:11px;border:1px solid var(--line);border-radius:12px;background:white"><option value="mixed">Mixed practice (all styles)</option><option value="flash">Flashcards</option><option value="choice">Multiple choice</option><option value="gap">Fill in the gap</option></select></label></div>
   <div class="section"><h2>Your decks</h2><button class="link" onclick="newDeck()">＋ New deck</button></div>
@@ -47,7 +47,7 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 
 <section id="deckView" class="view">
   <button class="back" onclick="goHome()">‹ All decks</button>
-  <div class="section"><h2 id="deckTitle">Deck</h2><button class="link" onclick="editDeck()">Edit</button></div>
+  <div class="section deck-title-row"><h2 id="deckTitle">Deck</h2><button class="rename-button" type="button" aria-label="Rename deck" title="Rename deck" onclick="editDeck()">✎</button></div>
   <p class="sub" id="deckMeta"></p>
   <div class="bottom"><button class="primary" onclick="startStudy()">▶ Study deck</button><button class="secondary" onclick="newCard()">＋ Add card</button></div>
   <div class="section"><h2>Cards</h2></div><div id="cardList" class="deck-list"></div>
