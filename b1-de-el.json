@@ -3890,6 +3890,456 @@
       "exampleEl": "Έκρυψε ένα σκονάκι στο μανίκι του.",
       "topic": "education",
       "pos": "noun"
+    },
+    {
+      "de": "Tastatur",
+      "article": "die",
+      "plural": "Tastaturen",
+      "el": "πληκτρολόγιο",
+      "exampleDe": "Ich habe Kaffee über meine Tastatur geschüttet.",
+      "exampleEl": "Έχυσα καφέ στο πληκτρολόγιό μου.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Computermaus",
+      "article": "die",
+      "plural": "Computermäuse",
+      "el": "ποντίκι",
+      "exampleDe": "Meine Computermaus funktioniert seit heute Morgen nicht mehr.",
+      "exampleEl": "Το ποντίκι μου σταμάτησε να δουλεύει σήμερα το πρωί.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Speicher",
+      "article": "der",
+      "plural": "Speicher",
+      "el": "χώρος αποθήκευσης",
+      "exampleDe": "Auf meinem Handy ist kein Speicher mehr frei.",
+      "exampleEl": "Στο κινητό μου τελείωσε ο χώρος αποθήκευσης.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "USB-Stick",
+      "article": "der",
+      "plural": "USB-Sticks",
+      "el": "στικάκι",
+      "exampleDe": "Speichere die Datei auf einem USB-Stick.",
+      "exampleEl": "Αποθήκευσε το αρχείο σε ένα στικάκι.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Cloud-Speicher",
+      "article": "der",
+      "plural": "Cloud-Speicher",
+      "el": "αποθήκευση στο σύννεφο",
+      "exampleDe": "Ich bewahre meine Fotos im Cloud-Speicher auf.",
+      "exampleEl": "Κρατάω τις φωτογραφίες μου με αποθήκευση στο σύννεφο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Software",
+      "article": "die",
+      "plural": "",
+      "el": "λογισμικό",
+      "exampleDe": "Wir brauchen neue Software für das Büro.",
+      "exampleEl": "Χρειαζόμαστε νέο λογισμικό για το γραφείο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Hardware",
+      "article": "die",
+      "plural": "",
+      "el": "υλικό",
+      "exampleDe": "Die Hardware ist alt, funktioniert aber noch.",
+      "exampleEl": "Το υλικό είναι παλιό αλλά δουλεύει ακόμα.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Computerprogramm",
+      "article": "das",
+      "plural": "Computerprogramme",
+      "el": "πρόγραμμα",
+      "exampleDe": "Sie hat ein Computerprogramm geschrieben, um die Daten zu sortieren.",
+      "exampleEl": "Έγραψε ένα πρόγραμμα για να ταξινομήσει τα δεδομένα.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Code",
+      "article": "der",
+      "plural": "Codes",
+      "el": "κώδικας",
+      "exampleDe": "Er hat den Code an einem Nachmittag geschrieben.",
+      "exampleEl": "Έγραψε τον κώδικα μέσα σε ένα απόγευμα.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Programmierung",
+      "article": "die",
+      "plural": "Programmierungen",
+      "el": "προγραμματισμός",
+      "exampleDe": "Ich lerne in der Abendschule Programmierung.",
+      "exampleEl": "Μαθαίνω προγραμματισμό σε βραδινό σχολείο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Algorithmus",
+      "article": "der",
+      "plural": "Algorithmen",
+      "el": "αλγόριθμος",
+      "exampleDe": "Die App nutzt einen Algorithmus, um Lieder vorzuschlagen.",
+      "exampleEl": "Η εφαρμογή χρησιμοποιεί έναν αλγόριθμο για να προτείνει τραγούδια.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Datenbank",
+      "article": "die",
+      "plural": "Datenbanken",
+      "el": "βάση δεδομένων",
+      "exampleDe": "Die Datenbank enthält die Namen aller unserer Kunden.",
+      "exampleEl": "Η βάση δεδομένων περιέχει τα ονόματα όλων των πελατών μας.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Browser",
+      "article": "der",
+      "plural": "Browser",
+      "el": "πρόγραμμα περιήγησης",
+      "exampleDe": "Öffne deinen Browser und geh auf die Seite.",
+      "exampleEl": "Άνοιξε το πρόγραμμα περιήγησης και πήγαινε στον ιστότοπο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Suchmaschine",
+      "article": "die",
+      "plural": "Suchmaschinen",
+      "el": "μηχανή αναζήτησης",
+      "exampleDe": "Ich habe die Frage in eine Suchmaschine eingegeben.",
+      "exampleEl": "Πληκτρολόγησα την ερώτηση σε μια μηχανή αναζήτησης.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "online suchen",
+      "article": "",
+      "plural": "",
+      "el": "ψάχνω στο διαδίκτυο",
+      "exampleDe": "Ich habe nach billigen Flügen online gesucht.",
+      "exampleEl": "Έψαξα στο διαδίκτυο για φτηνές πτήσεις.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "klicken",
+      "article": "",
+      "plural": "",
+      "el": "κάνω κλικ",
+      "exampleDe": "Klicke auf den blauen Button, um fortzufahren.",
+      "exampleEl": "Κάνε κλικ στο μπλε κουμπί για να συνεχίσεις.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "scrollen",
+      "article": "",
+      "plural": "",
+      "el": "κάνω κύλιση",
+      "exampleDe": "Scrolle nach unten, um den Preis zu sehen.",
+      "exampleEl": "Κάνε κύλιση προς τα κάτω για να δεις την τιμή.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "tippen",
+      "article": "",
+      "plural": "",
+      "el": "πατάω",
+      "exampleDe": "Tippe auf das Symbol, um die App zu öffnen.",
+      "exampleEl": "Πάτα το εικονίδιο για να ανοίξεις την εφαρμογή.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "wischen",
+      "article": "",
+      "plural": "",
+      "el": "σύρω",
+      "exampleDe": "Wische nach links, um die Nachricht zu löschen.",
+      "exampleEl": "Σύρε προς τα αριστερά για να διαγράψεις το μήνυμα.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "einfügen",
+      "article": "",
+      "plural": "",
+      "el": "επικολλώ",
+      "exampleDe": "Kopiere den Link und füge ihn hier ein.",
+      "exampleEl": "Αντίγραψε τον σύνδεσμο και επικόλλησέ τον εδώ.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "rückgängig machen",
+      "article": "",
+      "plural": "",
+      "el": "αναιρώ",
+      "exampleDe": "Drücke Strg-Z, um die Änderung rückgängig zu machen.",
+      "exampleEl": "Πάτησε το κατάλληλο πλήκτρο για να αναιρέσεις την αλλαγή.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "Ordner",
+      "article": "der",
+      "plural": "Ordner",
+      "el": "φάκελος",
+      "exampleDe": "Leg die Fotos in einen neuen Ordner.",
+      "exampleEl": "Βάλε τις φωτογραφίες σε έναν νέο φάκελο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Screenshot",
+      "article": "der",
+      "plural": "Screenshots",
+      "el": "στιγμιότυπο οθόνης",
+      "exampleDe": "Ich habe einen Screenshot von der Nachricht gemacht.",
+      "exampleEl": "Τράβηξα ένα στιγμιότυπο οθόνης του μηνύματος.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "aktualisieren",
+      "article": "",
+      "plural": "",
+      "el": "ενημερώνω",
+      "exampleDe": "Du solltest dein Handy heute aktualisieren.",
+      "exampleEl": "Πρέπει να ενημερώσεις το κινητό σου σήμερα.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "deinstallieren",
+      "article": "",
+      "plural": "",
+      "el": "απεγκαθιστώ",
+      "exampleDe": "Ich möchte dieses Spiel deinstallieren.",
+      "exampleEl": "Θέλω να απεγκαταστήσω αυτό το παιχνίδι.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "Fehler",
+      "article": "der",
+      "plural": "Fehler",
+      "el": "σφάλμα",
+      "exampleDe": "Auf dem Bildschirm wurde ein Fehler angezeigt.",
+      "exampleEl": "Στην οθόνη εμφανίστηκε ένα μήνυμα σφάλματος.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Hacker",
+      "article": "der",
+      "plural": "Hacker",
+      "el": "χάκερ",
+      "exampleDe": "Ein Hacker hat Tausende Passwörter gestohlen.",
+      "exampleEl": "Ένας χάκερ έκλεψε χιλιάδες κωδικούς.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Backup",
+      "article": "das",
+      "plural": "Backups",
+      "el": "αντίγραφο ασφαλείας",
+      "exampleDe": "Mach ein Backup, bevor du aktualisierst.",
+      "exampleEl": "Κάνε ένα αντίγραφο ασφαλείας πριν από την ενημέρωση.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Künstliche Intelligenz",
+      "article": "die",
+      "plural": "",
+      "el": "τεχνητή νοημοσύνη",
+      "exampleDe": "Künstliche Intelligenz kann Sprachen schnell übersetzen.",
+      "exampleEl": "Η τεχνητή νοημοσύνη μπορεί να μεταφράζει γλώσσες γρήγορα.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Smartphone",
+      "article": "das",
+      "plural": "Smartphones",
+      "el": "έξυπνο κινητό",
+      "exampleDe": "Ich lese die Nachrichten auf meinem Smartphone.",
+      "exampleEl": "Διαβάζω τις ειδήσεις στο έξυπνο κινητό μου.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Scanner",
+      "article": "der",
+      "plural": "Scanner",
+      "el": "σαρωτής",
+      "exampleDe": "Leg die Seite auf den Scanner.",
+      "exampleEl": "Βάλε τη σελίδα στον σαρωτή.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Webcam",
+      "article": "die",
+      "plural": "Webcams",
+      "el": "διαδικτυακή κάμερα",
+      "exampleDe": "Schalte für die Besprechung deine Webcam ein.",
+      "exampleEl": "Άνοιξε τη διαδικτυακή κάμερα για τη σύσκεψη.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Bluetooth",
+      "article": "das",
+      "plural": "",
+      "el": "μπλουτούθ",
+      "exampleDe": "Schalte Bluetooth ein, um den Lautsprecher zu verbinden.",
+      "exampleEl": "Άνοιξε το μπλουτούθ για να συνδέσεις το ηχείο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "offline",
+      "article": "",
+      "plural": "",
+      "el": "εκτός σύνδεσης",
+      "exampleDe": "Die Website ist gerade offline.",
+      "exampleEl": "Ο ιστότοπος είναι αυτή τη στιγμή εκτός σύνδεσης.",
+      "topic": "tech",
+      "pos": "adj"
+    },
+    {
+      "de": "elektronisch",
+      "article": "",
+      "plural": "",
+      "el": "ηλεκτρονικός",
+      "exampleDe": "Ich habe heute ein paar elektronische Teile gekauft.",
+      "exampleEl": "Αγόρασα σήμερα ηλεκτρονικό εξοπλισμό.",
+      "topic": "tech",
+      "pos": "adj"
+    },
+    {
+      "de": "Streaming",
+      "article": "das",
+      "plural": "",
+      "el": "ροή πολυμέσων",
+      "exampleDe": "Streaming verbraucht viele Daten.",
+      "exampleEl": "Η ροή πολυμέσων χρησιμοποιεί πολλά δεδομένα.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Podcast",
+      "article": "der",
+      "plural": "Podcasts",
+      "el": "πόντκαστ",
+      "exampleDe": "Auf dem Weg zur Arbeit höre ich einen Podcast.",
+      "exampleEl": "Ακούω ένα πόντκαστ στον δρόμο για τη δουλειά.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Emoji",
+      "article": "das",
+      "plural": "Emojis",
+      "el": "εμότζι",
+      "exampleDe": "Sie beendete die Nachricht mit einem lächelnden Emoji.",
+      "exampleEl": "Τελείωσε το μήνυμα με ένα χαμογελαστό εμότζι.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Selfie",
+      "article": "das",
+      "plural": "Selfies",
+      "el": "σέλφι",
+      "exampleDe": "Wir haben ein Selfie vor dem Turm gemacht.",
+      "exampleEl": "Βγάλαμε μια σέλφι μπροστά στον πύργο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Follower",
+      "article": "der",
+      "plural": "Follower",
+      "el": "ακόλουθος",
+      "exampleDe": "Sie hat zehntausend Follower.",
+      "exampleEl": "Έχει δέκα χιλιάδες ακόλουθους.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Kommentar",
+      "article": "der",
+      "plural": "Kommentare",
+      "el": "σχόλιο",
+      "exampleDe": "Sie hat einen netten Kommentar unter mein Foto geschrieben.",
+      "exampleEl": "Άφησε ένα ωραίο σχόλιο κάτω από τη φωτογραφία μου.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "posten",
+      "article": "",
+      "plural": "",
+      "el": "ανεβάζω",
+      "exampleDe": "Ich poste jedes Wochenende Fotos.",
+      "exampleEl": "Ανεβάζω φωτογραφίες κάθε Σαββατοκύριακο.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "abonnieren",
+      "article": "",
+      "plural": "",
+      "el": "εγγράφομαι",
+      "exampleDe": "Abonniere unseren Newsletter, um Neuigkeiten zu bekommen.",
+      "exampleEl": "Εγγράψου στο ενημερωτικό μας δελτίο για νέα.",
+      "topic": "tech",
+      "pos": "verb"
+    },
+    {
+      "de": "Privatsphäre",
+      "article": "die",
+      "plural": "",
+      "el": "ιδιωτικότητα",
+      "exampleDe": "Mir ist meine Privatsphäre im Internet wichtig.",
+      "exampleEl": "Με νοιάζει η ιδιωτικότητά μου στο διαδίκτυο.",
+      "topic": "tech",
+      "pos": "noun"
+    },
+    {
+      "de": "Nutzer",
+      "article": "der",
+      "plural": "Nutzer",
+      "el": "χρήστης",
+      "exampleDe": "Jeder Nutzer braucht ein Passwort.",
+      "exampleEl": "Κάθε χρήστης χρειάζεται κωδικό πρόσβασης.",
+      "topic": "tech",
+      "pos": "noun"
     }
   ]
 }
