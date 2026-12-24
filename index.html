@@ -112,7 +112,7 @@ function preloadGermanGreek(){
  const words=buildGermanGreekCore();
  const seeded=words.map((w,i)=>{
    const old=progress.get(w.de);
-   return {id:'de-el-'+i,deckId:id,front:w.de,back:w.el,plural:old?.plural||w.plural||'',example:'',interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,introduced:old?.introduced??((old?.reviewCount||0)>0),scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin',kind:'lemma'};
+   return {id:'de-el-'+i,deckId:id,front:w.de,back:w.el,plural:w.plural||old?.plural||'',example:'',interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,introduced:old?.introduced??((old?.reviewCount||0)>0),scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin',kind:'lemma'};
  });
  data.cards=[...custom,...seeded];
  localStorage.setItem(KEY,JSON.stringify(data));
