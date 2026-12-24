@@ -250,11 +250,14 @@ function articleRule(c,article){
  const femalePeople=/\b(frau|mutter|schwester|tochter|oma|tante|dame|katze|kuh|hündin|löwin)\b/.test(n);
  if(article==='der'){
   if(malePeople)rules.push('Male people or animals are generally masculine (der).');
+  if(/(ler|ner|er)$/.test(n))rules.push('Many nouns ending in -er, -ler or -ner are masculine (der), especially nouns for people; there are exceptions.');
   if(/^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|frühling|sommer|herbst|winter)$/.test(n))rules.push('Days, months and seasons are masculine (der).');
   if(/^(regen|wind|schnee|hagel|donner|blitz|frost|nebel)$/.test(n))rules.push('This is a weather phenomenon; these are commonly masculine (der).');
   if(/(lehrer|fahrer|arbeiter|verkäufer|käufer|besucher|besitzer|leiter|spieler|schüler|bäcker|tänzer|sänger|berater|bewerber|empfänger|sender)$/.test(n))rules.push('Person nouns formed from verbs with the ending -er are masculine (der).');
  }else if(article==='die'){
   if(femalePeople)rules.push('Female people or animals are feminine (die).');
+  if(n.endsWith('e'))rules.push('Most German nouns ending in -e are feminine (die), although there are important exceptions.');
+  if(/^(eiche|buche|birke|tanne|fichte|kiefer|linde|weide|pappel|ulme|esche|kastanie|akazie)$/.test(n))rules.push('Names of many common trees are feminine (die).');
   if(n.endsWith('ung'))rules.push('Nouns ending in -ung are feminine (die).');
   if(n.endsWith('heit'))rules.push('Nouns ending in -heit are feminine (die).');
   if(n.endsWith('keit'))rules.push('Nouns ending in -keit are feminine (die).');
