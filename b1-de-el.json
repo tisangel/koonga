@@ -3217,7 +3217,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "κυβερνήτης"
+        "κυβερνήτης",
+        "πλοίαρχος"
       ]
     },
     {
@@ -3327,7 +3328,9 @@
       "topic": "transport",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "τζετ-λάγκ"
+      ]
     },
     {
       "de": "Sightseeing",
