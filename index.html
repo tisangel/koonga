@@ -235,7 +235,7 @@ function flipCard(){if(questionMode!=='flash'||index>=queue.length||flipped)retu
 
 let articlePractice=false;
 function startArticlePractice(){
- const eligible=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&/^(der|die|das)\\s+/i.test(String(c.front||'')));
+ const eligible=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&/^(der|die|das)\s+/i.test(String(c.front||'')));
  if(!eligible.length){toast('Study some German words first');return}
  queue=eligible.slice().sort(()=>Math.random()-.5).map(c=>({...c,_baseCard:c}));
  articlePractice=true;sessionDeckId='__article_practice__';sessionDeckCardIds=new Set(eligible.map(c=>c.id));sessionCleanSeen=new Set();sessionReviewedIds=new Set();sessionCounted=true;index=0;flipped=false;answered=false;
@@ -244,10 +244,10 @@ function startArticlePractice(){
  show('study');showCard();
 }
 function articleRule(c,article){
- const noun=String(c.front||'').replace(/^(der|die|das)\\s+/i,'').trim(),n=noun.toLocaleLowerCase('de');
+ const noun=String(c.front||'').replace(/^(der|die|das)\s+/i,'').trim(),n=noun.toLocaleLowerCase('de');
  const rules=[];
- const malePeople=/\\b(mann|vater|bruder|sohn|junge|herr|opa|onkel|mann|könig|lehrer|fahrer|arbeiter|verkäufer|käufer|besucher|besitzer|leiter|spieler|schüler|bäcker|koch|arzt)\\b/.test(n);
- const femalePeople=/\\b(frau|mutter|schwester|tochter|oma|tante|dame|katze|kuh|hündin|löwin)\\b/.test(n);
+ const malePeople=/\b(mann|vater|bruder|sohn|junge|herr|opa|onkel|mann|könig|lehrer|fahrer|arbeiter|verkäufer|käufer|besucher|besitzer|leiter|spieler|schüler|bäcker|koch|arzt)\b/.test(n);
+ const femalePeople=/\b(frau|mutter|schwester|tochter|oma|tante|dame|katze|kuh|hündin|löwin)\b/.test(n);
  if(article==='der'){
   if(malePeople)rules.push('Male people or animals are generally masculine (der).');
   if(/^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|frühling|sommer|herbst|winter)$/.test(n))rules.push('Days, months and seasons are masculine (der).');
@@ -275,14 +275,14 @@ function showArticleQuestion(){
  const flash=document.getElementById('flash'),area=document.getElementById('quizArea'),actions=document.getElementById('studyActions');
  flash.style.display='none';actions.style.display='none';area.style.display='block';
  if(index>=queue.length){area.innerHTML='<div class="hint">EXERCISE COMPLETE</div><div class="content">Well done! 🎉</div><p>You practised '+queue.length+' studied nouns.</p><button class="primary full" onclick="goHome()">Back to decks</button>';document.getElementById('studyCount').textContent=queue.length+' / '+queue.length;document.getElementById('progressBar').style.width='100%';return}
- const c=queue[index]._baseCard||queue[index],article=(String(c.front||'').match(/^(der|die|das)\\s+/i)||[])[1].toLowerCase(),noun=String(c.front||'').replace(/^(der|die|das)\\s+/i,'');
+ const c=queue[index]._baseCard||queue[index],article=(String(c.front||'').match(/^(der|die|das)\s+/i)||[])[1].toLowerCase(),noun=String(c.front||'').replace(/^(der|die|das)\s+/i,'');
  answered=false;document.getElementById('studyCount').textContent=(index+1)+' / '+queue.length;document.getElementById('progressBar').style.width=(index/queue.length*100)+'%';
  area.innerHTML='<div class="hint">GUESS THE ARTICLE · GERMAN</div><div class="content" style="font-size:26px;text-align:center;margin:24px 0">'+esc(noun)+'</div><p>Which article is correct?</p><div class="article-options">'+['der','die','das'].map((a,i)=>'<button class="choicebtn" onclick="answerArticle('+i+')">'+a+'</button>').join('')+'</div><div id="quizFeedback" class="feedback" aria-live="polite"></div>';
  area.dataset.correct=['der','die','das'].indexOf(article);
 }
 function answerArticle(i){
  if(answered)return;answered=true;
- const area=document.getElementById('quizArea'),correct=Number(area.dataset.correct),c=queue[index]._baseCard||queue[index],article=['der','die','das'][correct],noun=String(c.front||'').replace(/^(der|die|das)\\s+/i,''),buttons=[...area.querySelectorAll('.choicebtn')];
+ const area=document.getElementById('quizArea'),correct=Number(area.dataset.correct),c=queue[index]._baseCard||queue[index],article=['der','die','das'][correct],noun=String(c.front||'').replace(/^(der|die|das)\s+/i,''),buttons=[...area.querySelectorAll('.choicebtn')];
  buttons.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===i)b.classList.add('wrong')});
  const translation=c.back||'Greek translation unavailable';
  area.querySelector('#quizFeedback').innerHTML='<p><b>'+(i===correct?'✓ Correct!':'Correct article: '+article)+'</b></p><p><b>Greek:</b> '+esc(translation)+'</p><p><b>Why?</b> '+esc(articleRule(c,article))+'</p><button class="primary full" style="margin-top:10px" onclick="nextArticleQuestion()">Continue</button>';
