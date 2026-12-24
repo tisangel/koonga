@@ -329,3 +329,47 @@ References: [PONS: Boden](https://de.pons.com/übersetzung/deutsch-griechisch/Bo
 References: [PONS: Gesäß](https://de.pons.com/übersetzung/deutsch-griechisch/Gesäß); [PONS: Wunde](https://de.pons.com/übersetzung/deutsch-griechisch/Wunde); [PONS: Elektrotechniker](https://de.pons.com/übersetzung/deutsch-griechisch/Elektrotechniker); [PONS: τεχνίτης](https://de.pons.com/übersetzung/griechisch-deutsch/τεχνίτης); [PONS: Chirurg](https://de.pons.com/übersetzung/deutsch-griechisch/Chirurgin); [PONS: άσθμα](https://de.pons.com/übersetzung/griechisch-deutsch/άσθμα); [PONS: οδοντίατρος](https://de.pons.com/übersetzung/griechisch-deutsch/οδοντίατρος); [PONS: κύηση](https://de.pons.com/übersetzung/griechisch-deutsch/κύηση); [PONS: Handgepäck](https://de.pons.com/übersetzung/deutsch-griechisch/Handgepäck); [PONS: Rückfahrkarte](https://de.pons.com/übersetzung/deutsch-griechisch/Rückfahrkarte); [PONS: πύλη](https://de.pons.com/übersetzung/griechisch-deutsch/πύλη); [PONS: δεκανίκι](https://de.pons.com/übersetzung/griechisch-deutsch/δεκανίκι); [PONS: γιατρός](https://de.pons.com/übersetzung/griechisch-deutsch/γιατρός); [PONS: συνταγή](https://de.pons.com/übersetzung/griechisch-deutsch/συνταγή); [PONS: Dosis](https://de.pons.com/übersetzung/deutsch-griechisch/Dosis); [PONS: καρέκλα](https://de.pons.com/übersetzung/griechisch-deutsch/καρέκλα); [PONS: λιποθυμώ](https://de.pons.com/übersetzung/griechisch-deutsch/λιποθυμώ).
 
 **Batch limitation:** The next 100 unchecked headwords were identified. This pass verified 18 exact entries; the remaining 82 are not marked checked. Search-result snippets were counted only where the actual PONS bilingual entry and translation were visible. No cookie-consent interaction was available in this search interface, so I did not claim to have rejected any popups.
+
+
+## Individually verified entries from the Jobangebot–Reiseziel batch (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS evidence | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Augenbraue | φρύδι | PONS lists feminine *Augenbraue* (plural *-n*) as *φρύδι* (neuter). | Confirmed existing translation. |
+| Everyday B1 | schwindelig | ζαλισμένος | PONS adjective entry gives *ζαλισμένος* and the expression *mir ist schwindlig* = *ζαλίζομαι*. | Confirmed existing translation; PONS also supports a natural verbal expression. |
+| Everyday B1 | Schwamm | σφουγγάρι | PONS household/bath-sponge sense gives *σφουγγάρι* (neuter). | Confirmed existing translation. |
+| Everyday B1 | Schnupfen | καταρροή | PONS lists *συνάχι* (neuter) for the noun *Schnupfen*. | Changed primary to the direct PONS equivalent *συνάχι*; retained *καταρροή* as an alternative. |
+| Everyday B1 | Schlaflosigkeit | αϋπνία | PONS lists *αϋπνία* (feminine). | Confirmed existing translation. |
+| Everyday B1 | Salbe | αλοιφή | PONS lists feminine *Salbe*, plural *-n*, as *αλοιφή*. | Confirmed existing translation. |
+| Everyday B1 | Ausschlag | εξάνθημα | PONS medical sense gives *εξάνθημα* (neuter). | Confirmed existing translation for the medical/rash sense. |
+| Everyday B1 | Check-up | γενική εξέταση | PONS lists *τσεκ-απ* (neuter). | Added PONS spelling *τσεκ-απ* as an accepted alternative to the existing explanatory translation. |
+| Everyday B1 | Rezeption | ρεσεψιόν | PONS hotel sense gives *ρεσεψιόν* and *υποδοχή* (both feminine). | Confirmed existing translation; added *υποδοχή* as an alternative. |
+| Everyday B1 | Eisenbahn | σιδηρόδρομος | PONS lists *σιδηρόδρομος* and *τρένο*. | Confirmed existing translation; *τρένο* is an additional everyday equivalent. |
+| Everyday B1 | Roller | σκούτερ | PONS motor-scooter sense gives *βέσπα* (feminine). | Kept *σκούτερ* and added PONS's colloquial *βέσπα* as an alternative. |
+| Everyday B1 | Bluthochdruck | υψηλή πίεση | PONS gives *υψηλή πίεση αίματος* and the phrase *έχω υπέρταση*. | Existing gloss is supported; added the fuller phrase *υψηλή πίεση αίματος*. |
+| Everyday B1 | Epidemie | επιδημία | PONS lists feminine *Epidemie*, plural *-n*, as *επιδημία*. | Confirmed existing translation. |
+| Everyday B1 | Injektion | ένεση | PONS medical entry lists feminine *Injektion*, plural *-en*, as *ένεση*. | Confirmed existing translation. |
+| Everyday B1 | Verband | επίδεσμος | PONS medical sense gives *επίδεσμος* (masculine). | Confirmed existing translation for the bandage/dressing sense. |
+| Everyday B1 | entwerten | ακυρώνω | PONS gives *ακυρώνω* for making a ticket invalid; also *υποτιμώ* for devaluing. | Confirmed existing translation for validating/invalidating a ticket. |
+| Everyday B1 | Pflaster | τσιρότο | PONS adhesive-dressing sense gives *χανζαπλάστ*, *τραυμαπλάστ* and OpenDict *έμπλαστρο*. | Kept everyday *τσιρότο* and added the PONS equivalents as alternatives. |
+
+PONS references:
+- [PONS: Augenbraue](https://en.pons.com/translate/german-greek/Augenbraue)
+- [PONS: schwindelig](https://en.pons.com/translate/german-greek/schwindelig)
+- [PONS: Schwamm](https://en.pons.com/translate/german-greek/schwamm)
+- [PONS: Schnupfen](https://en.pons.com/translate/german-greek/Schnupfen)
+- [PONS: Schlaflosigkeit](https://en.pons.com/translate/german-greek/Schlaflosigkeit)
+- [PONS: Salbe](https://en.pons.com/translate/german-greek/Salbe)
+- [PONS: Ausschlag](https://en.pons.com/translate/german-greek/Ausschlag)
+- [PONS: Check-up](https://en.pons.com/translate/german-greek/Check-up)
+- [PONS: Rezeption](https://en.pons.com/translate/german-greek/Rezeption)
+- [PONS: Eisenbahn](https://en.pons.com/translate/german-greek/Eisenbahn)
+- [PONS: Roller](https://en.pons.com/translate/german-greek/Roller)
+- [PONS: Bluthochdruck](https://en.pons.com/translate/german-greek/Bluthochdruck)
+- [PONS: Epidemie](https://en.pons.com/translate/german-greek/Epidemie)
+- [PONS: Injektion](https://en.pons.com/translate/german-greek/Injektion)
+- [PONS: Verband](https://en.pons.com/translate/german-greek/Verband)
+- [PONS: entwerten](https://en.pons.com/translate/german-greek/entwerten)
+- [PONS: Pflaster](https://en.pons.com/translate/german-greek/pflastern)
+
+**Batch status:** 17 of the 100 unchecked headwords in this batch have exact bilingual PONS entries inspected. The remaining 83 are not marked verified. Search results that led only to spelling/monolingual entries, unrelated language pairs, or index listings were not counted as translation checks. No cookie-popup rejection is claimed; this search interface does not provide reliable popup interaction.
