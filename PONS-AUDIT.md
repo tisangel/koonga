@@ -1,0 +1,174 @@
+# PONS word-by-word audit
+
+This file records individual German–Greek headword checks against the public PONS German–Greek online dictionary. It is an audit log, not a copied dictionary export. Only concise headword equivalents and grammatical facts are recorded; PONS example sentences and editorial explanations are not reproduced.
+
+## Scope and status
+
+- Target: every headword in the 1,000-word core deck and the 1,000-word Everyday B1 deck.
+- Status: **in progress**. This initial batch is not a complete audit.
+- A headword is marked verified only when a PONS result for that specific lemma and relevant sense has been inspected.
+- Where a word has multiple senses, the app's intended learning context must be considered; a single gloss is not treated as universally interchangeable.
+- PONS not-found/search-index results are not treated as proof that a word is absent from PONS.
+
+## Verified entries
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | freie Stelle (die) | κενή θέση | PONS lists *eine freie Stelle* as *μια κενή θέση*. | Keep translation. |
+| Everyday B1 | Miete (die) | ενοίκιο | PONS lists *Miete* as *ενοίκιο* (feminine noun; plural *Mieten*). | Keep translation and noun metadata. |
+| Everyday B1 | kündigen | παραιτούμαι | PONS distinguishes the employee's act of resigning (*παραιτούμαι*) from an employer dismissing someone and from terminating a contract. | Keep current gloss for the intended employee-resignation sense; this word needs a context note / accepted sense handling. |
+
+## PONS references
+
+- [PONS: freie Stelle / frei](https://de.pons.com/übersetzung/deutsch-griechisch/frei)
+- [PONS: Miete / mieten](https://de.pons.com/übersetzung/deutsch-griechisch/mieten)
+- [PONS: kündigen](https://de.pons.com/übersetzung/deutsch-griechisch/gekündigt)
+
+## Next audit batches
+
+Continue through all 1,000 core headwords and all 1,000 B1 headwords. Update a card only when the PONS evidence supports a better context-appropriate translation or grammatical correction. Keep the existing examples unless independently authored corrections are needed; do not copy PONS example sentences.
+
+
+## Additional verified entries (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Überstunde (die), plural Überstunden | υπερωρία | PONS lists singular *Überstunde* (feminine; plural *-n*) as *υπερωρία*. | Corrected headword from plural-only *Überstunden* to lemma *Überstunde*; retained the plural form. |
+| Everyday B1 | Krankschreibung (die) | αναρρωτική άδεια | PONS gives *πιστοποιητικό ασθενείας* for the document. | Changed primary translation to *πιστοποιητικό ασθενείας* and retained *αναρρωτική άδεια* as a related accepted alternative (sick leave, not strictly the certificate). |
+| Everyday B1 | Arbeit (die) | δουλειά / εργασία | PONS gives *δουλειά* and *εργασία* for work/activity, plus other sense-specific translations. | No single replacement: current card needs the intended sense retained. |
+| Everyday B1 | Haus (das) | σπίτι | PONS gives *σπίτι* for home/residential house; other senses include building. | Keep for the everyday home sense. |
+| Everyday B1 | arbeiten | δουλεύω / εργάζομαι | PONS distinguishes *δουλεύω* (work/be active) and *εργάζομαι* (be employed), with additional senses. | Keep as context-dependent alternatives, not universal synonyms. |
+| Everyday B1 | mieten | νοικιάζω | PONS lists *νοικιάζω*. | Keep. |
+| Everyday B1 | kündigen | παραιτούμαι | PONS distinguishes employee resignation, employer dismissal, tenancy termination, subscription cancellation and other senses. | Keep for employee resignation only; add sense-specific alternatives before accepting other contexts. |
+
+### PONS pages checked in this batch
+
+- [Überstunde](https://el.pons.com/%CE%BC%CE%B5%CF%84%CE%AC%CF%86%CF%81%CE%B1%CF%83%CE%B7/%CE%B3%CE%B5%CF%81%CE%BC%CE%B1%CE%BD%CE%B9%CE%BA%CE%AC-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC/%C3%9Cberstunden)
+- [Krankschreibung](https://de.pons.com/übersetzung/deutsch-griechisch/Krankschreibung)
+- [Arbeit](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeit)
+- [Haus](https://de.pons.com/übersetzung/deutsch-griechisch/Haus)
+- [mieten](https://de.pons.com/übersetzung/deutsch-griechisch/mieten)
+- [kündigen](https://de.pons.com/übersetzung/deutsch-griechisch/gekündigt)
+
+## Audit coverage
+
+The checks above are individually inspected PONS entries. They do **not** constitute a completed audit of all 2,000 cards. Search-engine results are not a substitute for opening and checking each individual headword, and unreturned results are not counted as checked.
+
+
+## Further individually inspected entries (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Mutterschutz (der) | προστασία μητρότητας | PONS lists *Mutterschutz* as *προστασία μητρότητας* and separately *Mutterschutzurlaub* as *άδεια μητρότητας*. | Changed primary gloss to the general term; retained leave translation as an alternative. |
+| Everyday B1 | Konferenz (die), plural Konferenzen | συνέδριο | PONS lists *(συν)διάσκεψη*. | Kept the useful existing equivalent and added PONS equivalents as accepted alternatives. |
+| Everyday B1 | Arbeitsplatz (der), plural Arbeitsplätze | χώρος εργασίας | PONS distinguishes *χώρος εργασίας* (workplace/site) and *θέση εργασίας* (job position). | Kept current site/workplace sense; added *θέση εργασίας* as an accepted alternative. |
+
+References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griechisch/Mutterschutz); [PONS: Konferenz](https://de.pons.com/übersetzung/deutsch-griechisch/Konferenz); [PONS: Arbeitsplatz](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeitsplätze).
+
+| Everyday B1 | Geschäftsreise (die), plural Geschäftsreisen | επαγγελματικό ταξίδι | PONS lists *Geschäftsreise* (feminine, plural *-n*) as *επαγγελματικό ταξίδι*. | Keep translation and noun metadata. |
+
+## Additional individually inspected PONS entries (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Lebenslauf (der), plural Lebensläufe | βιογραφικό | PONS lists *Lebenslauf* as masculine, plural *-läufe*; for a job application it gives *βιογραφικό σημείωμα*. | Keep concise card gloss; article and plural match. |
+| Everyday B1 | Abteilung (die), plural Abteilungen | τμήμα | PONS lists *Abteilung* as feminine, plural *-en*, with *τμήμα* for a company/clinic department. | Keep translation and noun metadata. |
+| Everyday B1 | Zähler (der) | μετρητής | PONS lists *Zähler* as masculine; instrument sense = *μετρητής*. | Keep translation; no plural marker in PONS entry. |
+| Everyday B1 | Garten (der), plural Gärten | αυλή | PONS lists *Garten* as masculine, plural *Gärten*, with *κήπος* (also *περιβόλι*). | Corrected primary gloss and example translation from courtyard/yard to garden. |
+
+## Household vocabulary checks (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Heizgerät (das), plural Heizgeräte | PONS: neuter, plural *-e*; *θερμάστρα*, *σόμπα*. | Keep *θερμάστρα*; noun metadata matches. |
+| Everyday B1 | Heizkörper (der), no plural marker in PONS | PONS: masculine; *σώμα (του καλοριφέρ)*. | Keep colloquial *καλοριφέρ* and add *σώμα καλοριφέρ*. |
+| Everyday B1 | Glühbirne (die), plural Glühbirnen | PONS: feminine, plural *-n*; *λάμπα*, *γλόμπος*, *λαμπτήρας*. | Keep *λαμπτήρας* and add common alternatives. |
+| Everyday B1 | Verlängerungskabel (das), plural Verlängerungskabel | PONS identifies it as neuter and gives *καλώδιο επέκτασης*; also lists *μπαλαντέζα*. | Keep colloquial *μπαλαντέζα* and add the transparent equivalent. |
+| Everyday B1 | Wasserhahn (der), plural Wasserhähne | PONS: masculine, plural *-hähne*; *βρύση*. | Keep translation and noun metadata. |
+
+| Everyday B1 | Säge (die), plural Sägen | πριόνι | PONS lists feminine *Säge*, plural *-n*, with tool sense *πριόνι* (neuter). | Keep translation and noun metadata. |
+
+## Core-deck first entries checked (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Core | ich | εγώ | PONS personal pronoun entry gives *εγώ*. | Keep. |
+| Core | du | εσύ | PONS personal pronoun entry gives *εσύ*. | Keep. |
+| Core | was | τι | PONS interrogative pronoun gives *τι*; also has relative and colloquial indefinite uses. | Keep primary question-word gloss; note the card is sense-specific. |
+| Core | zu | να, προς, σε | PONS separates preposition, adverb and infinitive conjunction senses; gives *προς* and *να* among its equivalents, with context-specific translations. | Keep multi-sense list; it is not a one-to-one substitution. |
+
+References: [PONS: ich](https://de.pons.com/übersetzung/deutsch-griechisch/ich); [PONS: du](https://de.pons.com/übersetzung/deutsch-griechisch/du); [PONS: was](https://de.pons.com/übersetzung/deutsch-griechisch/was); [PONS: zu](https://de.pons.com/übersetzung/deutsch-griechisch/zu).
+
+| Core | er | αυτός | PONS personal pronoun entry gives *αυτός*. | Keep. |
+| Core | in | σε, μέσα σε | PONS preposition entry gives *σε* for place/direction/time; examples show context-dependent forms. | Keep *σε*; treat *μέσα σε* as a contextual paraphrase, not universal. |
+| Core | dass | ότι | PONS conjunction entry lists *ότι*, *πως*, *που*, *να*. | Keep primary gloss; note the alternatives depend on syntax. |
+| Core | aber | αλλά | PONS conjunction entry gives *αλλά*, *όμως*; particle uses can be *μα*. | Keep primary gloss; note alternatives depend on use. |
+
+References: [PONS: er](https://de.pons.com/übersetzung/deutsch-griechisch/er); [PONS: in](https://de.pons.com/übersetzung/deutsch-griechisch/in); [PONS: dass](https://de.pons.com/übersetzung/deutsch-griechisch/dass); [PONS: aber](https://de.pons.com/übersetzung/deutsch-griechisch/aber).
+
+| Everyday B1 | Nagel (der), plural Nägel | νύχι | PONS distinguishes the metal nail (*καρφί*) from fingernail/toenail (*νύχι*); noun is masculine, plural *Nägel*. | Keep body-part gloss *νύχι* and metadata. |
+Reference: [PONS: Nagel](https://de.pons.com/übersetzung/deutsch-griechisch/Nagel).
+
+## Medical vocabulary checks (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Verstauchung (die), plural Verstauchungen | διάστρεμμα | PONS lists feminine *Verstauchung*, plural *-en*, as *στραμπούληγμα*. | Keep the standard medical equivalent and add PONS's everyday equivalent. |
+| Everyday B1 | Entzündung (die), plural Entzündungen | φλεγμονή | PONS medical entry lists feminine *Entzündung*, plural *-en*, as *φλεγμονή*. | Keep translation and noun metadata. |
+
+References: [PONS: Verstauchung](https://de.pons.com/übersetzung/deutsch-griechisch/Verstauchung); [PONS: Entzündung](https://de.pons.com/übersetzung/deutsch-griechisch/Entzündung).
+
+## Additional individually inspected PONS entries (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Bericht (der), plural Berichte | PONS gives *αναφορά* for an oral report, *έκθεση* and *δελτίο* for written report, and *ανταπόκριση* for reportage. | Keep *αναφορά* as one sense; add *έκθεση* and *δελτίο* as sense-specific accepted alternatives. |
+| Everyday B1 | Gewerkschaft (die), plural Gewerkschaften | PONS: feminine, plural *-en*; *συνδικάτο*. | Keep translation and noun metadata. |
+| Everyday B1 | Streik (der), plural Streiks | PONS: masculine; *απεργία*. | Keep translation and noun metadata. |
+| Everyday B1 | Freiberufler (der) | PONS lists *Freiberufler(in)* with Greek *ελεύθερος επαγγελματίας* (masculine) and *ελεύθερη επαγγελματίας* (feminine). | Keep male form; note app should represent feminine counterpart separately if desired. |
+
+References: [PONS: Bericht](https://de.pons.com/übersetzung/deutsch-griechisch/Bericht); [PONS: Gewerkschaft](https://de.pons.com/übersetzung/deutsch-griechisch/Gewerkschaft); [PONS: Streik](https://de.pons.com/übersetzung/deutsch-griechisch/Streik); [PONS: Freiberufler](https://de.pons.com/übersetzung/deutsch-griechisch/Freiberufler); [PONS: Geschäftsreise](https://de.pons.com/übersetzung/deutsch-griechisch/Geschäftsreise).
+
+## Additional PONS lookup results (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | selbstständig | PONS distinguishes *unabhängig* = *ανεξάρτητος*, *beruflich* = *ελεύθερος*, *eigenständig* = *αυτόνομος*, and *allein* = *μόνος μου*. | Kept *αυτοαπασχολούμενος* for the intended employment sense and added the verified adjective senses as alternatives. |
+| Core | Arbeit (die), plural Arbeiten | PONS gives *δουλειά/εργασία* for activity, *δουλειά/θέση* for job, *έργο* for a work/product, and *κόπος* for effort. | Current multi-sense card remains context-dependent; its glosses are valid but incomplete for all senses. |
+| Everyday B1 | Lebenslauf (der), plural Lebensläufe | PONS separates *βιογραφία* (life story) from *βιογραφικό σημείωμα* (job CV). | Confirmed that the app's *βιογραφικό* is correct for job application context. |
+
+References: [PONS: selbstständig](https://de.pons.com/übersetzung/deutsch-griechisch/selbst%C3%A4ndige); [PONS: Arbeit](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeit); [PONS: Lebenslauf](https://de.pons.com/übersetzung/deutsch-griechisch/Lebenslauf).
+
+## Housing and work headwords checked directly on PONS (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Praktikant (der), plural Praktikanten | PONS entry is *Praktikant(in)*, m(f), plural *-en*; *ασκούμενος* m / *ασκούμενη* f. | Kept masculine form and added *Praktikantin* as the feminine counterpart. |
+| Everyday B1 | Mieter (der) | PONS: masculine; *ενοικιαστής* and *ένοικος*. It has a separate feminine *Mieterin*. | Kept *ενοικιαστής* and added *ένοικος*. |
+| Everyday B1 | Nebenkosten (plural-only, neuter plural) | PONS: *Zusatzkosten* = *πρόσθετα έξοδα*; rental ancillary costs = *κοινόχρηστα*. | Corrected primary housing gloss to *κοινόχρηστα*; retained broader additional-cost meanings as alternatives. |
+| Everyday B1 | Zähler (der) | PONS: instrument sense *μετρητής*; mathematical sense *αριθμητής*. | Keep current household meter translation. |
+
+References: [PONS: Praktikant](https://de.pons.com/übersetzung/deutsch-griechisch/Praktikant); [PONS: Mieter](https://de.pons.com/übersetzung/deutsch-griechisch/Mieter); [PONS: Nebenkosten](https://de.pons.com/übersetzung/deutsch-griechisch/Nebenkosten); [PONS: Zähler](https://de.pons.com/übersetzung/deutsch-griechisch/Zähler).
+
+## Additional household PONS checks (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Wohnzimmer (das), plural Wohnzimmer | PONS: *καθιστικό* and *σαλόνι*. | Keep *σαλόνι*; existing alternative *καθιστικό* matches PONS. |
+| Everyday B1 | Esszimmer (das), plural Esszimmer | PONS: *τραπεζαρία*. | Keep translation and neuter metadata. |
+| Everyday B1 | Wohnraum (der), plural Wohnräume | PONS distinguishes *δωμάτιο* (room) and *κατοικίες* (housing/accommodation). | Kept current housing-context gloss and added PONS equivalents for the distinct senses. |
+| Everyday B1 | Bügeleisen (das), plural Bügeleisen | PONS: *σίδερο*. | Keep translation and noun metadata. |
+| Everyday B1 | Heizgerät (das), plural Heizgeräte | PONS: *θερμάστρα*, *σόμπα*. | Keep *θερμάστρα*; both PONS senses match the intended device. |
+| Everyday B1 | Heizkörper (der), no plural marker in PONS | PONS: *σώμα (του καλοριφέρ)*. | Keep colloquial *καλοριφέρ* and the added full equivalent. |
+
+References: [PONS: Wohnzimmer](https://de.pons.com/übersetzung/deutsch-griechisch/Wohnzimmer); [PONS: Esszimmer](https://de.pons.com/übersetzung/deutsch-griechisch/Esszimmer); [PONS: Wohnraum](https://de.pons.com/übersetzung/deutsch-griechisch/Wohnraum); [PONS: Bügeleisen](https://de.pons.com/übersetzung/deutsch-griechisch/Bügeleisen); [PONS: Heizgerät](https://de.pons.com/übersetzung/deutsch-griechisch/Heizgerät); [PONS: Heizkörper](https://de.pons.com/übersetzung/deutsch-griechisch/Heizkörper).
+
+## Tool and household repair vocabulary checks (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Zange (die), plural Zangen | PONS gives *λαβίδα*, *πένσα*, *τανάλια* for the tool sense, and *τσιμπίδα* for a serving/fire tong. | Kept *πένσα* and added the other tool equivalents. |
+| Everyday B1 | Schraubenschlüssel (der) | PONS gives generic *κλειδί* and *γερμανικό κλειδί* for the basic wrench. | Kept *γαλλικό κλειδί* for the common wrench sense and added the broader equivalents. |
+| Everyday B1 | Klebeband (das), plural Klebebänder | PONS gives *κολλητική ταινία* and *σελοτέιπ*. | Kept colloquial *σελοτέιπ* and added the full equivalent. |
+
+References: [PONS: Zange](https://de.pons.com/übersetzung/deutsch-griechisch/Zange); [PONS: Schraubenschlüssel](https://de.pons.com/übersetzung/deutsch-griechisch/Schraubenschlüssel); [PONS: Klebeband](https://de.pons.com/übersetzung/deutsch-griechisch/Klebeband); [PONS: Säge](https://de.pons.com/übersetzung/deutsch-griechisch/Säge).
