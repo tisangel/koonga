@@ -149,3 +149,16 @@ References: [PONS: selbstständig](https://de.pons.com/übersetzung/deutsch-grie
 | Everyday B1 | Zähler (der) | PONS: instrument sense *μετρητής*; mathematical sense *αριθμητής*. | Keep current household meter translation. |
 
 References: [PONS: Praktikant](https://de.pons.com/übersetzung/deutsch-griechisch/Praktikant); [PONS: Mieter](https://de.pons.com/übersetzung/deutsch-griechisch/Mieter); [PONS: Nebenkosten](https://de.pons.com/übersetzung/deutsch-griechisch/Nebenkosten); [PONS: Zähler](https://de.pons.com/übersetzung/deutsch-griechisch/Zähler).
+
+## Additional household PONS checks (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Wohnzimmer (das), plural Wohnzimmer | PONS: *καθιστικό* and *σαλόνι*. | Keep *σαλόνι*; existing alternative *καθιστικό* matches PONS. |
+| Everyday B1 | Esszimmer (das), plural Esszimmer | PONS: *τραπεζαρία*. | Keep translation and neuter metadata. |
+| Everyday B1 | Wohnraum (der), plural Wohnräume | PONS distinguishes *δωμάτιο* (room) and *κατοικίες* (housing/accommodation). | Kept current housing-context gloss and added PONS equivalents for the distinct senses. |
+| Everyday B1 | Bügeleisen (das), plural Bügeleisen | PONS: *σίδερο*. | Keep translation and noun metadata. |
+| Everyday B1 | Heizgerät (das), plural Heizgeräte | PONS: *θερμάστρα*, *σόμπα*. | Keep *θερμάστρα*; both PONS senses match the intended device. |
+| Everyday B1 | Heizkörper (der), no plural marker in PONS | PONS: *σώμα (του καλοριφέρ)*. | Keep colloquial *καλοριφέρ* and the added full equivalent. |
+
+References: [PONS: Wohnzimmer](https://de.pons.com/übersetzung/deutsch-griechisch/Wohnzimmer); [PONS: Esszimmer](https://de.pons.com/übersetzung/deutsch-griechisch/Esszimmer); [PONS: Wohnraum](https://de.pons.com/übersetzung/deutsch-griechisch/Wohnraum); [PONS: Bügeleisen](https://de.pons.com/übersetzung/deutsch-griechisch/Bügeleisen); [PONS: Heizgerät](https://de.pons.com/übersetzung/deutsch-griechisch/Heizgerät); [PONS: Heizkörper](https://de.pons.com/übersetzung/deutsch-griechisch/Heizkörper).
