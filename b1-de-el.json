@@ -5090,6 +5090,346 @@
       "exampleEl": "Το ψωμί κοστίζει διακόσια ντραμ.",
       "topic": "money",
       "pos": "noun"
+    },
+    {
+      "de": "Einschreiben",
+      "article": "das",
+      "plural": "Einschreiben",
+      "el": "συστημένη επιστολή",
+      "exampleDe": "Ich habe den Vertrag als Einschreiben geschickt.",
+      "exampleEl": "Έστειλα το συμβόλαιο με συστημένη επιστολή.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Absender",
+      "article": "der",
+      "plural": "Absender",
+      "el": "αποστολέας",
+      "exampleDe": "Der Absender hat seinen Namen auf die Rückseite geschrieben.",
+      "exampleEl": "Ο αποστολέας έγραψε το όνομά του στο πίσω μέρος.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Empfänger",
+      "article": "der",
+      "plural": "Empfänger",
+      "el": "παραλήπτης",
+      "exampleDe": "Der Empfänger muss das Paket quittieren.",
+      "exampleEl": "Ο παραλήπτης πρέπει να υπογράψει για το δέμα.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Postleitzahl",
+      "article": "die",
+      "plural": "Postleitzahlen",
+      "el": "ταχυδρομικός κώδικας",
+      "exampleDe": "Wie lautet deine Postleitzahl?",
+      "exampleEl": "Ποιος είναι ο ταχυδρομικός κώδικας της διεύθυνσής σου;",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Kurier",
+      "article": "der",
+      "plural": "Kuriere",
+      "el": "κούριερ",
+      "exampleDe": "Der Kurier hat das Paket vor die Tür gestellt.",
+      "exampleEl": "Ο κούριερ άφησε το κουτί στην πόρτα.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Sendungsnummer",
+      "article": "die",
+      "plural": "Sendungsnummern",
+      "el": "αριθμός παρακολούθησης",
+      "exampleDe": "Hier ist deine Sendungsnummer.",
+      "exampleEl": "Ορίστε ο αριθμός παρακολούθησης του δέματός σου.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Abholstelle",
+      "article": "die",
+      "plural": "Abholstellen",
+      "el": "σημείο παραλαβής",
+      "exampleDe": "Mein Paket wartet an der Abholstelle.",
+      "exampleEl": "Το δέμα μου περιμένει στο σημείο παραλαβής.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Handytarif",
+      "article": "der",
+      "plural": "Handytarife",
+      "el": "πρόγραμμα κινητής τηλεφωνίας",
+      "exampleDe": "Ich suche einen günstigeren Handytarif.",
+      "exampleEl": "Ψάχνω ένα φθηνότερο πρόγραμμα κινητής τηλεφωνίας.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "prepaid",
+      "article": "",
+      "plural": "",
+      "el": "προπληρωμένος",
+      "exampleDe": "Ich habe ein Prepaid-Handy.",
+      "exampleEl": "Έχω ένα προπληρωμένο κινητό.",
+      "topic": "telecom",
+      "pos": "adj"
+    },
+    {
+      "de": "SIM-Karte",
+      "article": "die",
+      "plural": "SIM-Karten",
+      "el": "κάρτα SIM",
+      "exampleDe": "Ich brauche eine neue SIM-Karte.",
+      "exampleEl": "Χρειάζομαι μια καινούργια κάρτα SIM.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "aufladen",
+      "article": "",
+      "plural": "",
+      "el": "ανανεώνω",
+      "exampleDe": "Ich muss mein Guthaben aufladen.",
+      "exampleEl": "Πρέπει να ανανεώσω το κινητό μου.",
+      "topic": "telecom",
+      "pos": "verb"
+    },
+    {
+      "de": "mobile Daten",
+      "article": "die",
+      "plural": "",
+      "el": "δεδομένα κινητής τηλεφωνίας",
+      "exampleDe": "Mir sind heute die mobilen Daten ausgegangen.",
+      "exampleEl": "Σήμερα τελείωσαν τα δεδομένα κινητής τηλεφωνίας μου.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Roaming",
+      "article": "das",
+      "plural": "",
+      "el": "περιαγωγή",
+      "exampleDe": "Roaming ist in manchen Ländern sehr teuer.",
+      "exampleEl": "Η περιαγωγή είναι πολύ ακριβή σε μερικές χώρες.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Empfang",
+      "article": "der",
+      "plural": "",
+      "el": "σήμα",
+      "exampleDe": "In diesem Raum gibt es keinen Empfang.",
+      "exampleEl": "Δεν υπάρχει σήμα σε αυτό το δωμάτιο.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Mailbox",
+      "article": "die",
+      "plural": "Mailboxen",
+      "el": "φωνητικό μήνυμα",
+      "exampleDe": "Ich habe dir heute Morgen auf die Mailbox gesprochen.",
+      "exampleEl": "Σου άφησα ένα φωνητικό μήνυμα σήμερα το πρωί.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "verpasster Anruf",
+      "article": "der",
+      "plural": "verpasste Anrufe",
+      "el": "αναπάντητη κλήση",
+      "exampleDe": "Ich habe einen verpassten Anruf von meiner Mutter gesehen.",
+      "exampleEl": "Είδα μια αναπάντητη κλήση από τη μητέρα μου.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Kontakt",
+      "article": "der",
+      "plural": "Kontakte",
+      "el": "επαφή",
+      "exampleDe": "Ich habe sie zu meinen Kontakten hinzugefügt.",
+      "exampleEl": "Την πρόσθεσα στις επαφές μου.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Mobilfunkanbieter",
+      "article": "der",
+      "plural": "Mobilfunkanbieter",
+      "el": "πάροχος τηλεφωνίας",
+      "exampleDe": "Welchen Mobilfunkanbieter hast du?",
+      "exampleEl": "Ποιον πάροχο τηλεφωνίας χρησιμοποιείς;",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Router",
+      "article": "der",
+      "plural": "Router",
+      "el": "ρούτερ",
+      "exampleDe": "Schalte den Router aus und wieder ein.",
+      "exampleEl": "Κλείσε το ρούτερ και άνοιξέ το ξανά.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Internetverbindung",
+      "article": "die",
+      "plural": "Internetverbindungen",
+      "el": "σύνδεση στο διαδίκτυο",
+      "exampleDe": "Ich habe eine sehr langsame Internetverbindung.",
+      "exampleEl": "Έχω πολύ αργή σύνδεση στο διαδίκτυο.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "hochladen",
+      "article": "",
+      "plural": "",
+      "el": "ανεβάζω",
+      "exampleDe": "Ich muss diese Fotos hochladen.",
+      "exampleEl": "Πρέπει να ανεβάσω αυτές τις φωτογραφίες.",
+      "topic": "telecom",
+      "pos": "verb"
+    },
+    {
+      "de": "sich einloggen",
+      "article": "",
+      "plural": "",
+      "el": "συνδέομαι",
+      "exampleDe": "Ich kann mich nicht in mein Konto einloggen.",
+      "exampleEl": "Δεν μπορώ να συνδεθώ στον λογαριασμό μου.",
+      "topic": "telecom",
+      "pos": "verb"
+    },
+    {
+      "de": "sich ausloggen",
+      "article": "",
+      "plural": "",
+      "el": "αποσυνδέομαι",
+      "exampleDe": "Vergiss nicht, dich am öffentlichen Computer auszuloggen.",
+      "exampleEl": "Μην ξεχάσεις να αποσυνδεθείς σε δημόσιο υπολογιστή.",
+      "topic": "telecom",
+      "pos": "verb"
+    },
+    {
+      "de": "Benutzername",
+      "article": "der",
+      "plural": "Benutzernamen",
+      "el": "όνομα χρήστη",
+      "exampleDe": "Bitte gib deinen Benutzernamen und dein Passwort ein.",
+      "exampleEl": "Παρακαλώ εισαγάγετε το όνομα χρήστη και τον κωδικό σας.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "E-Mail-Adresse",
+      "article": "die",
+      "plural": "E-Mail-Adressen",
+      "el": "διεύθυνση ηλεκτρονικού ταχυδρομείου",
+      "exampleDe": "Wie lautet deine E-Mail-Adresse?",
+      "exampleEl": "Ποια είναι η διεύθυνση ηλεκτρονικού ταχυδρομείου σου;",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Anhang",
+      "article": "der",
+      "plural": "Anhänge",
+      "el": "συνημμένο",
+      "exampleDe": "Ich habe dir den Bericht als Anhang geschickt.",
+      "exampleEl": "Σου έστειλα την αναφορά ως συνημμένο.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Spam",
+      "article": "der",
+      "plural": "",
+      "el": "ανεπιθύμητα μηνύματα",
+      "exampleDe": "Ich bekomme jeden Tag viel Spam.",
+      "exampleEl": "Κάθε μέρα παίρνω πολλά ανεπιθύμητα μηνύματα.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "soziales Netzwerk",
+      "article": "das",
+      "plural": "soziale Netzwerke",
+      "el": "κοινωνικό δίκτυο",
+      "exampleDe": "Meine Schwester verbringt Stunden in jedem sozialen Netzwerk.",
+      "exampleEl": "Η αδελφή μου περνά ώρες σε κάθε κοινωνικό δίκτυο.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Videoanruf",
+      "article": "der",
+      "plural": "Videoanrufe",
+      "el": "βιντεοκλήση",
+      "exampleDe": "Lass uns heute Abend einen Videoanruf machen.",
+      "exampleEl": "Ας κάνουμε μια βιντεοκλήση απόψε.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Link",
+      "article": "der",
+      "plural": "Links",
+      "el": "σύνδεσμος",
+      "exampleDe": "Ich schicke dir den Link per E-Mail.",
+      "exampleEl": "Θα σου στείλω τον σύνδεσμο με ηλεκτρονικό ταχυδρομείο.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "QR-Code",
+      "article": "der",
+      "plural": "QR-Codes",
+      "el": "κωδικός QR",
+      "exampleDe": "Scanne den QR-Code mit deinem Handy.",
+      "exampleEl": "Σάρωσε τον κωδικό QR με το κινητό σου.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Benachrichtigung",
+      "article": "die",
+      "plural": "Benachrichtigungen",
+      "el": "ειδοποίηση",
+      "exampleDe": "Ich habe eine Benachrichtigung von der Bank bekommen.",
+      "exampleEl": "Πήρα μια ειδοποίηση από την τράπεζα.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Festnetztelefon",
+      "article": "das",
+      "plural": "Festnetztelefone",
+      "el": "σταθερό τηλέφωνο",
+      "exampleDe": "Meine Oma hat nur ein Festnetztelefon.",
+      "exampleEl": "Η γιαγιά μου έχει μόνο σταθερό τηλέφωνο.",
+      "topic": "telecom",
+      "pos": "noun"
+    },
+    {
+      "de": "Postbote",
+      "article": "der",
+      "plural": "Postboten",
+      "el": "ταχυδρόμος",
+      "exampleDe": "Der Postbote kommt jeden Morgen um zehn.",
+      "exampleEl": "Ο ταχυδρόμος έρχεται κάθε πρωί στις δέκα.",
+      "topic": "telecom",
+      "pos": "noun"
     }
   ]
 }
