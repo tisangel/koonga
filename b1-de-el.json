@@ -9,7 +9,11 @@
       "exampleDe": "Ich habe gestern Abend meinen Lebenslauf aktualisiert.",
       "exampleEl": "Ενημέρωσα το βιογραφικό μου χθες το βράδυ.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "βιογραφικό σημείωμα"
+      ]
     },
     {
       "de": "freie Stelle",
@@ -19,7 +23,9 @@
       "exampleDe": "Die Firma hat dieses Jahr nur eine freie Stelle.",
       "exampleEl": "Η εταιρεία έχει δύο κενές θέσεις στο λογιστήριο.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Jobangebot",
@@ -29,7 +35,11 @@
       "exampleDe": "Sie hat das Jobangebot am Montag angenommen.",
       "exampleEl": "Δέχτηκε την πρόταση εργασίας τη Δευτέρα.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "προσφορά εργασίας"
+      ]
     },
     {
       "de": "Vollzeit",
@@ -39,7 +49,9 @@
       "exampleDe": "Sie arbeitet Vollzeit bei der Bank.",
       "exampleEl": "Έχει δουλειά πλήρους απασχόλησης στην τράπεζα.",
       "topic": "work",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Teilzeit",
@@ -49,7 +61,9 @@
       "exampleDe": "Ich arbeite in Teilzeit in einer Buchhandlung.",
       "exampleEl": "Έχω δουλειά μερικής απασχόλησης σε ένα βιβλιοπωλείο.",
       "topic": "work",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Überstunden",
@@ -59,7 +73,9 @@
       "exampleDe": "Ich habe gestern zwei Überstunden gemacht.",
       "exampleEl": "Έκανα χθες δύο ώρες υπερωρία.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Krankschreibung",
@@ -69,7 +85,9 @@
       "exampleDe": "Er hat diese Woche eine Krankschreibung.",
       "exampleEl": "Είναι σε αναρρωτική άδεια αυτή την εβδομάδα.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mutterschutz",
@@ -79,7 +97,9 @@
       "exampleDe": "Sie ist bis zum nächsten Frühling im Mutterschutz.",
       "exampleEl": "Είναι σε άδεια μητρότητας μέχρι την επόμενη άνοιξη.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "kündigen",
@@ -89,7 +109,9 @@
       "exampleDe": "Er beschloss nach dem Streit zu kündigen.",
       "exampleEl": "Αποφάσισε να παραιτηθεί μετά τον καβγά.",
       "topic": "work",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "in Rente gehen",
@@ -99,7 +121,13 @@
       "exampleDe": "Mein Vater wird nächstes Jahr in Rente gehen.",
       "exampleEl": "Ο πατέρας μου θα συνταξιοδοτηθεί του χρόνου.",
       "topic": "work",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "in den Ruhestand gehen"
+      ],
+      "altEl": [
+        "βγαίνω στη σύνταξη"
+      ]
     },
     {
       "de": "Beförderung",
@@ -109,7 +137,9 @@
       "exampleDe": "Er hat nach zwei Jahren eine Beförderung bekommen.",
       "exampleEl": "Πήρε προαγωγή μετά από δύο χρόνια.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gehaltserhöhung",
@@ -119,7 +149,13 @@
       "exampleDe": "Ich habe meinen Chef um eine Gehaltserhöhung gebeten.",
       "exampleEl": "Ζήτησα από το αφεντικό μου αύξηση μισθού.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Lohnerhöhung"
+      ],
+      "altEl": [
+        "αύξηση"
+      ]
     },
     {
       "de": "Bonus",
@@ -129,7 +165,9 @@
       "exampleDe": "Wir bekommen alle am Jahresende einen Bonus.",
       "exampleEl": "Όλοι παίρνουμε μπόνους στο τέλος της χρονιάς.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Qualifikation",
@@ -139,7 +177,9 @@
       "exampleDe": "Welche Qualifikationen braucht man für diese Stelle?",
       "exampleEl": "Τι προσόντα χρειάζεται αυτή η δουλειά;",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Personal",
@@ -149,7 +189,11 @@
       "exampleDe": "Das Personal in diesem Restaurant ist sehr freundlich.",
       "exampleEl": "Το προσωπικό αυτού του εστιατορίου είναι πολύ φιλικό.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Belegschaft"
+      ],
+      "altEl": []
     },
     {
       "de": "Abteilung",
@@ -159,7 +203,9 @@
       "exampleDe": "Sie arbeitet in der Abteilung für Marketing.",
       "exampleEl": "Δουλεύει στο τμήμα μάρκετινγκ.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Arbeitsplatz",
@@ -169,7 +215,11 @@
       "exampleDe": "Sicherheit ist an jedem Arbeitsplatz wichtig.",
       "exampleEl": "Η ασφάλεια είναι σημαντική σε κάθε χώρο εργασίας.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "εργασιακός χώρος"
+      ]
     },
     {
       "de": "Präsentation",
@@ -179,7 +229,11 @@
       "exampleDe": "Ich muss morgen eine Präsentation halten.",
       "exampleEl": "Πρέπει να κάνω μια παρουσίαση αύριο.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Vortrag"
+      ],
+      "altEl": []
     },
     {
       "de": "Bericht",
@@ -189,7 +243,9 @@
       "exampleDe": "Ich muss diesen Bericht bis Freitag fertigstellen.",
       "exampleEl": "Πρέπει να τελειώσω αυτή την αναφορά μέχρι την Παρασκευή.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Konferenz",
@@ -199,7 +255,11 @@
       "exampleDe": "Sie nimmt an einer Konferenz in Chicago teil.",
       "exampleEl": "Παρακολουθεί ένα συνέδριο στο Σικάγο.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Tagung"
+      ],
+      "altEl": []
     },
     {
       "de": "Geschäftsreise",
@@ -209,7 +269,11 @@
       "exampleDe": "Er ist diese Woche auf Geschäftsreise.",
       "exampleEl": "Είναι σε επαγγελματικό ταξίδι αυτή την εβδομάδα.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Dienstreise"
+      ],
+      "altEl": []
     },
     {
       "de": "Auftraggeber",
@@ -219,7 +283,11 @@
       "exampleDe": "Um zehn habe ich einen Termin mit einem Auftraggeber.",
       "exampleEl": "Έχω συνάντηση με έναν πελάτη στις δέκα.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Klient"
+      ],
+      "altEl": []
     },
     {
       "de": "Gewerkschaft",
@@ -229,7 +297,11 @@
       "exampleDe": "Er ist Mitglied in einer Gewerkschaft.",
       "exampleEl": "Είναι μέλος ενός συνδικάτου.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σωματείο"
+      ]
     },
     {
       "de": "Streik",
@@ -239,7 +311,9 @@
       "exampleDe": "Die Busfahrer sind heute im Streik.",
       "exampleEl": "Οι οδηγοί των λεωφορείων κάνουν απεργία σήμερα.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Arbeitslosigkeit",
@@ -249,7 +323,9 @@
       "exampleDe": "In dieser Region ist die Arbeitslosigkeit hoch.",
       "exampleEl": "Η ανεργία είναι υψηλή σε αυτή την περιοχή.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Jobcenter",
@@ -259,7 +335,13 @@
       "exampleDe": "Ich war im Jobcenter, um Arbeit zu suchen.",
       "exampleEl": "Πήγα στο γραφείο απασχόλησης για να ψάξω δουλειά.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Arbeitsagentur"
+      ],
+      "altEl": [
+        "ΔΥΠΑ"
+      ]
     },
     {
       "de": "Freiberufler",
@@ -269,7 +351,13 @@
       "exampleDe": "Sie arbeitet als Freiberuflerin für mehrere Zeitschriften.",
       "exampleEl": "Δουλεύει ως ελεύθερη επαγγελματίας για αρκετά περιοδικά.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Freelancer"
+      ],
+      "altEl": [
+        "φρίλανσερ"
+      ]
     },
     {
       "de": "selbstständig",
@@ -279,7 +367,11 @@
       "exampleDe": "Meine Schwester ist selbstständig.",
       "exampleEl": "Η αδελφή μου είναι αυτοαπασχολούμενη.",
       "topic": "work",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "selbständig"
+      ],
+      "altEl": []
     },
     {
       "de": "Unternehmer",
@@ -289,7 +381,9 @@
       "exampleDe": "Sie ist eine junge Unternehmerin mit drei Läden.",
       "exampleEl": "Είναι μια νέα επιχειρηματίας με τρία καταστήματα.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Praktikant",
@@ -299,7 +393,11 @@
       "exampleDe": "Er arbeitet als Praktikant in einer Anwaltskanzlei.",
       "exampleEl": "Δουλεύει ως ασκούμενος σε ένα δικηγορικό γραφείο.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "πρακτικάριος"
+      ]
     },
     {
       "de": "Homeoffice",
@@ -309,7 +407,13 @@
       "exampleDe": "Das Homeoffice spart mir zwei Stunden Pendeln.",
       "exampleEl": "Η τηλεργασία μου γλιτώνει δύο ώρες μετακίνησης.",
       "topic": "work",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "mobiles Arbeiten"
+      ],
+      "altEl": [
+        "εργασία από το σπίτι"
+      ]
     },
     {
       "de": "Vermieter",
@@ -319,7 +423,11 @@
       "exampleDe": "Unser Vermieter wohnt im Nachbarhaus.",
       "exampleEl": "Ο ιδιοκτήτης μας μένει στην πολυκατοικία δίπλα.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σπιτονοικοκύρης"
+      ]
     },
     {
       "de": "Mieter",
@@ -329,7 +437,11 @@
       "exampleDe": "Der neue Mieter zieht am Samstag ein.",
       "exampleEl": "Ο νέος ενοικιαστής μπαίνει το Σάββατο.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "νοικάρης"
+      ]
     },
     {
       "de": "Miete",
@@ -339,7 +451,11 @@
       "exampleDe": "Die Miete beträgt achthundert Euro im Monat.",
       "exampleEl": "Το ενοίκιο είναι οκτακόσια ευρώ τον μήνα.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "νοίκι"
+      ]
     },
     {
       "de": "Kaution",
@@ -349,7 +465,9 @@
       "exampleDe": "Wir haben eine Kaution von einer Monatsmiete gezahlt.",
       "exampleEl": "Πληρώσαμε εγγύηση ίση με ένα ενοίκιο.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Nebenkosten",
@@ -359,7 +477,13 @@
       "exampleDe": "Sind die Nebenkosten in der Miete enthalten?",
       "exampleEl": "Συμπεριλαμβάνονται οι παροχές στο ενοίκιο;",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Betriebskosten"
+      ],
+      "altEl": [
+        "λογαριασμοί"
+      ]
     },
     {
       "de": "Zähler",
@@ -369,7 +493,9 @@
       "exampleDe": "Der Zähler ist im Keller.",
       "exampleEl": "Ο μετρητής είναι στο υπόγειο.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Makler",
@@ -379,7 +505,13 @@
       "exampleDe": "Unser Makler hat uns heute drei Wohnungen gezeigt.",
       "exampleEl": "Ο μεσίτης μας έδειξε σήμερα τρία διαμερίσματα.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Immobilienmakler"
+      ],
+      "altEl": [
+        "κτηματομεσίτης"
+      ]
     },
     {
       "de": "Einzimmerwohnung",
@@ -389,7 +521,11 @@
       "exampleDe": "Er wohnt in einer kleinen Einzimmerwohnung in der Nähe des Bahnhofs.",
       "exampleEl": "Μένει σε μια μικρή γκαρσονιέρα κοντά στον σταθμό.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Apartment"
+      ],
+      "altEl": []
     },
     {
       "de": "möbliert",
@@ -399,7 +535,9 @@
       "exampleDe": "Wir haben für den Sommer eine möblierte Wohnung gemietet.",
       "exampleEl": "Νοικιάσαμε ένα επιπλωμένο διαμέρισμα για το καλοκαίρι.",
       "topic": "housing",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dachboden",
@@ -409,7 +547,11 @@
       "exampleDe": "Wir bewahren alte Kisten auf dem Dachboden auf.",
       "exampleEl": "Κρατάμε παλιά κουτιά στη σοφίτα.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Speicher"
+      ],
+      "altEl": []
     },
     {
       "de": "Garten",
@@ -419,7 +561,9 @@
       "exampleDe": "Die Kinder spielen im Garten.",
       "exampleEl": "Τα παιδιά παίζουν στην αυλή.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hypothek",
@@ -429,7 +573,13 @@
       "exampleDe": "Sie haben eine Hypothek aufgenommen, um das Haus zu kaufen.",
       "exampleEl": "Πήραν στεγαστικό δάνειο για να αγοράσουν το σπίτι.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Immobilienkredit"
+      ],
+      "altEl": [
+        "στεγαστικό"
+      ]
     },
     {
       "de": "einziehen",
@@ -439,7 +589,11 @@
       "exampleDe": "Wir wollen nächste Woche einziehen.",
       "exampleEl": "Μετακομίζουμε την επόμενη εβδομάδα.",
       "topic": "housing",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "εγκαθίσταμαι"
+      ]
     },
     {
       "de": "ausziehen",
@@ -449,7 +603,11 @@
       "exampleDe": "Wir müssen bis Ende des Monats ausziehen.",
       "exampleEl": "Πρέπει να φύγουμε από το σπίτι μέχρι το τέλος του μήνα.",
       "topic": "housing",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "αδειάζω το σπίτι"
+      ]
     },
     {
       "de": "Besichtigung",
@@ -459,7 +617,11 @@
       "exampleDe": "Wir haben morgen um zehn Uhr eine Besichtigung.",
       "exampleEl": "Έχουμε επίσκεψη στο ακίνητο αύριο στις δέκα.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Wohnungsbesichtigung"
+      ],
+      "altEl": []
     },
     {
       "de": "Quadratmeter",
@@ -469,7 +631,11 @@
       "exampleDe": "Das Zimmer hat zwanzig Quadratmeter.",
       "exampleEl": "Το δωμάτιο είναι είκοσι τετραγωνικά μέτρα.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "τετραγωνικό"
+      ]
     },
     {
       "de": "Schlafzimmer",
@@ -479,7 +645,11 @@
       "exampleDe": "Unsere Wohnung hat zwei Schlafzimmer.",
       "exampleEl": "Το διαμέρισμά μας έχει δύο υπνοδωμάτια.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κρεβατοκάμαρα"
+      ]
     },
     {
       "de": "Wohnzimmer",
@@ -489,7 +659,11 @@
       "exampleDe": "Wir sehen im Wohnzimmer fern.",
       "exampleEl": "Βλέπουμε τηλεόραση στο σαλόνι.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "καθιστικό"
+      ]
     },
     {
       "de": "Esszimmer",
@@ -499,7 +673,9 @@
       "exampleDe": "Das Abendessen steht im Esszimmer bereit.",
       "exampleEl": "Το δείπνο είναι έτοιμο στην τραπεζαρία.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gegensprechanlage",
@@ -509,7 +685,11 @@
       "exampleDe": "Drück den Knopf an der Gegensprechanlage.",
       "exampleEl": "Πάτησε το κουμπί στο θυροτηλέφωνο.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Sprechanlage"
+      ],
+      "altEl": []
     },
     {
       "de": "Grundriss",
@@ -519,7 +699,9 @@
       "exampleDe": "Kann ich den Grundriss der Wohnung sehen?",
       "exampleEl": "Μπορώ να δω την κάτοψη του διαμερίσματος;",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wohnraum",
@@ -529,7 +711,11 @@
       "exampleDe": "Wohnraum ist in dieser Stadt sehr teuer.",
       "exampleEl": "Η στέγαση είναι πολύ ακριβή σε αυτή την πόλη.",
       "topic": "housing",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Unterkunft"
+      ],
+      "altEl": []
     },
     {
       "de": "Waschmaschine",
@@ -539,7 +725,11 @@
       "exampleDe": "Ich lege die schmutzige Wäsche in die Waschmaschine.",
       "exampleEl": "Βάζω τα βρόμικα ρούχα στο πλυντήριο.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "πλυντήριο ρούχων"
+      ]
     },
     {
       "de": "Wäschetrockner",
@@ -549,7 +739,13 @@
       "exampleDe": "Bitte leg die nassen Handtücher in den Trockner.",
       "exampleEl": "Βάλε τις βρεγμένες πετσέτες στο στεγνωτήριο, σε παρακαλώ.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Trockner"
+      ],
+      "altEl": [
+        "στεγνωτήριο ρούχων"
+      ]
     },
     {
       "de": "Staubsauger",
@@ -559,7 +755,9 @@
       "exampleDe": "Wir haben einen neuen Staubsauger gekauft.",
       "exampleEl": "Αγοράσαμε μια καινούργια ηλεκτρική σκούπα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bügeleisen",
@@ -569,7 +767,9 @@
       "exampleDe": "Vorsicht, das Bügeleisen ist sehr heiß.",
       "exampleEl": "Πρόσεχε, το σίδερο είναι πολύ ζεστό.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Föhn",
@@ -579,7 +779,11 @@
       "exampleDe": "Sie benutzt jeden Morgen einen Föhn.",
       "exampleEl": "Χρησιμοποιεί σεσουάρ κάθε πρωί.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Haartrockner"
+      ],
+      "altEl": []
     },
     {
       "de": "Klimaanlage",
@@ -589,7 +793,11 @@
       "exampleDe": "Schalte die Klimaanlage ein, es ist zu heiß.",
       "exampleEl": "Άνοιξε το κλιματιστικό, κάνει πολλή ζέστη.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Klimagerät"
+      ],
+      "altEl": []
     },
     {
       "de": "Ventilator",
@@ -599,7 +807,9 @@
       "exampleDe": "Kannst du den Ventilator anmachen?",
       "exampleEl": "Μπορείς να ανάψεις τον ανεμιστήρα;",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Heizgerät",
@@ -609,7 +819,11 @@
       "exampleDe": "Das Heizgerät hält mein Zimmer warm.",
       "exampleEl": "Η θερμάστρα κρατά ζεστό το δωμάτιό μου.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Heizlüfter"
+      ],
+      "altEl": []
     },
     {
       "de": "Heizkörper",
@@ -619,7 +833,9 @@
       "exampleDe": "Der Heizkörper unter dem Fenster ist heiß.",
       "exampleEl": "Το καλοριφέρ κάτω από το παράθυρο είναι ζεστό.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Boiler",
@@ -629,7 +845,11 @@
       "exampleDe": "Der Boiler steht im Keller.",
       "exampleEl": "Ο θερμοσίφωνας είναι στο υπόγειο.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Warmwasserbereiter"
+      ],
+      "altEl": []
     },
     {
       "de": "Glühbirne",
@@ -639,7 +859,11 @@
       "exampleDe": "Ich muss die Glühbirne wechseln.",
       "exampleEl": "Πρέπει να αλλάξω τον λαμπτήρα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "λάμπα"
+      ]
     },
     {
       "de": "Steckdose",
@@ -649,7 +873,9 @@
       "exampleDe": "In diesem Zimmer gibt es nur eine Steckdose.",
       "exampleEl": "Σε αυτό το δωμάτιο υπάρχει μόνο μία πρίζα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Verlängerungskabel",
@@ -659,7 +885,11 @@
       "exampleDe": "Ich brauche ein Verlängerungskabel für den Drucker.",
       "exampleEl": "Χρειάζομαι μια μπαλαντέζα για τον εκτυπωτή.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "προέκταση ρεύματος"
+      ]
     },
     {
       "de": "Fernbedienung",
@@ -669,7 +899,9 @@
       "exampleDe": "Wo ist die Fernbedienung?",
       "exampleEl": "Πού είναι το τηλεχειριστήριο;",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rauchmelder",
@@ -679,7 +911,11 @@
       "exampleDe": "Der Rauchmelder hat nachts angefangen zu piepen.",
       "exampleEl": "Ο ανιχνευτής καπνού άρχισε να χτυπά τη νύχτα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Rauchwarnmelder"
+      ],
+      "altEl": []
     },
     {
       "de": "Sicherung",
@@ -689,7 +925,9 @@
       "exampleDe": "Die Sicherung ist durchgebrannt und das Licht ging aus.",
       "exampleEl": "Έπεσε η ασφάλεια και έσβησαν τα φώτα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Besen",
@@ -699,7 +937,9 @@
       "exampleDe": "Kehr den Küchenboden mit dem Besen.",
       "exampleEl": "Καθάρισε το πάτωμα της κουζίνας με τη σκούπα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wischmopp",
@@ -709,7 +949,11 @@
       "exampleDe": "Ich habe den Boden mit einem Wischmopp gewischt.",
       "exampleEl": "Καθάρισα το πάτωμα με τη σφουγγαρίστρα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Mopp"
+      ],
+      "altEl": []
     },
     {
       "de": "Schwamm",
@@ -719,7 +963,9 @@
       "exampleDe": "Wasch das Geschirr mit einem Schwamm ab.",
       "exampleEl": "Πλύνε τα πιάτα με ένα σφουγγάρι.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Lappen",
@@ -729,7 +975,14 @@
       "exampleDe": "Er wischte sich das Öl mit einem Lappen von den Händen.",
       "exampleEl": "Σκούπισε το λάδι από τα χέρια του με ένα πανί.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Putzlappen",
+        "Putztuch"
+      ],
+      "altEl": [
+        "πανάκι"
+      ]
     },
     {
       "de": "Waschmittel",
@@ -739,7 +992,11 @@
       "exampleDe": "Uns ist das Waschmittel ausgegangen.",
       "exampleEl": "Μας τελείωσε το απορρυπαντικό.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Waschpulver"
+      ],
+      "altEl": []
     },
     {
       "de": "Bleichmittel",
@@ -749,7 +1006,9 @@
       "exampleDe": "Mische Bleichmittel nicht mit anderen Reinigern.",
       "exampleEl": "Μην αναμιγνύεις τη χλωρίνη με άλλα καθαριστικά.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Müllbeutel",
@@ -759,7 +1018,14 @@
       "exampleDe": "Bitte tu den Müll in einen Müllbeutel.",
       "exampleEl": "Βάλε τα σκουπίδια σε μια σακούλα σκουπιδιών, σε παρακαλώ.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Müllsack",
+        "Mülltüte"
+      ],
+      "altEl": [
+        "σακούλα απορριμμάτων"
+      ]
     },
     {
       "de": "staubsaugen",
@@ -769,7 +1035,11 @@
       "exampleDe": "Ich sauge jeden Samstag das Wohnzimmer.",
       "exampleEl": "Περνάω ηλεκτρική σκούπα στο σαλόνι κάθε Σάββατο.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "saugen"
+      ],
+      "altEl": []
     },
     {
       "de": "fegen",
@@ -779,7 +1049,11 @@
       "exampleDe": "Bitte fege den Küchenboden.",
       "exampleEl": "Σκούπισε το πάτωμα της κουζίνας, σε παρακαλώ.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "kehren"
+      ],
+      "altEl": []
     },
     {
       "de": "bügeln",
@@ -789,7 +1063,9 @@
       "exampleDe": "Ich muss mein Hemd vor der Arbeit bügeln.",
       "exampleEl": "Πρέπει να σιδερώσω το πουκάμισό μου πριν από τη δουλειά.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wäsche waschen",
@@ -799,7 +1075,11 @@
       "exampleDe": "Jeden Sonntag wasche ich Wäsche.",
       "exampleEl": "Πλένω ρούχα κάθε Κυριακή.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "βάζω πλυντήριο"
+      ]
     },
     {
       "de": "schrubben",
@@ -809,7 +1089,9 @@
       "exampleDe": "Schrubbe die Pfanne mit heißem Wasser und Seife.",
       "exampleEl": "Τρίψε το τηγάνι με ζεστό νερό και σαπούνι.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "spülen",
@@ -819,7 +1101,11 @@
       "exampleDe": "Du solltest das Geschirr abspülen, bevor du es wegräumst.",
       "exampleEl": "Ξέπλυνε τα πιάτα πριν τα μαζέψεις.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "abspülen"
+      ],
+      "altEl": []
     },
     {
       "de": "trocknen",
@@ -829,7 +1115,11 @@
       "exampleDe": "Bitte trockne dir die Hände mit diesem Handtuch ab.",
       "exampleEl": "Στέγνωσε τα χέρια σου με αυτή την πετσέτα, σε παρακαλώ.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "abtrocknen"
+      ],
+      "altEl": []
     },
     {
       "de": "Waschbecken",
@@ -839,7 +1129,13 @@
       "exampleDe": "Das schmutzige Geschirr steht in der Spüle.",
       "exampleEl": "Τα βρόμικα πιάτα είναι στον νεροχύτη.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Spüle"
+      ],
+      "altEl": [
+        "νιπτήρας"
+      ]
     },
     {
       "de": "Wasserhahn",
@@ -849,7 +1145,9 @@
       "exampleDe": "Dreh bitte den Wasserhahn zu.",
       "exampleEl": "Κλείσε τη βρύση, σε παρακαλώ.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Badewanne",
@@ -859,7 +1157,9 @@
       "exampleDe": "Sie hat die Badewanne mit warmem Wasser gefüllt.",
       "exampleEl": "Γέμισε τη μπανιέρα με ζεστό νερό.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Toilettenpapier",
@@ -869,7 +1169,13 @@
       "exampleDe": "Uns ist das Toilettenpapier ausgegangen.",
       "exampleEl": "Μας τελείωσε το χαρτί υγείας.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Klopapier"
+      ],
+      "altEl": [
+        "χαρτί τουαλέτας"
+      ]
     },
     {
       "de": "Zahnbürste",
@@ -879,7 +1185,9 @@
       "exampleDe": "Vergiss deine Zahnbürste nicht.",
       "exampleEl": "Μην ξεχάσεις να πάρεις την οδοντόβουρτσα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zahnpasta",
@@ -889,7 +1197,11 @@
       "exampleDe": "Ich muss Zahnpasta kaufen.",
       "exampleEl": "Πρέπει να αγοράσω οδοντόπαστα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zahncreme"
+      ],
+      "altEl": []
     },
     {
       "de": "Shampoo",
@@ -899,7 +1211,9 @@
       "exampleDe": "Dieses Shampoo riecht nach Äpfeln.",
       "exampleEl": "Αυτό το σαμπουάν μυρίζει μήλο.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rasierer",
@@ -909,7 +1223,11 @@
       "exampleDe": "Er hat sich mit dem Rasierer geschnitten.",
       "exampleEl": "Κόπηκε με το ξυράφι.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ξυριστική μηχανή"
+      ]
     },
     {
       "de": "Abfluss",
@@ -919,7 +1237,11 @@
       "exampleDe": "Der Abfluss in der Dusche ist verstopft.",
       "exampleEl": "Το σιφόνι του ντους είναι βουλωμένο.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "αποχέτευση"
+      ]
     },
     {
       "de": "Schraubenzieher",
@@ -929,7 +1251,11 @@
       "exampleDe": "Ich brauche einen Schraubenzieher, um die Kiste zu öffnen.",
       "exampleEl": "Χρειάζομαι ένα κατσαβίδι για να ανοίξω το κουτί.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schraubendreher"
+      ],
+      "altEl": []
     },
     {
       "de": "Schraube",
@@ -939,7 +1265,9 @@
       "exampleDe": "Eine Schraube ist locker.",
       "exampleEl": "Μία βίδα είναι χαλαρή.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bohrmaschine",
@@ -949,7 +1277,11 @@
       "exampleDe": "Er hat mit einer Bohrmaschine ein Loch gebohrt.",
       "exampleEl": "Χρησιμοποίησε ένα ηλεκτρικό δράπανο για να ανοίξει μια τρύπα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bohrer"
+      ],
+      "altEl": []
     },
     {
       "de": "Säge",
@@ -959,7 +1291,9 @@
       "exampleDe": "Schneide das Brett mit einer Säge zu.",
       "exampleEl": "Κόψε τη σανίδα με ένα πριόνι.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zange",
@@ -969,7 +1303,9 @@
       "exampleDe": "Halte den Draht mit einer Zange fest.",
       "exampleEl": "Κράτα το σύρμα με την πένσα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schraubenschlüssel",
@@ -979,7 +1315,11 @@
       "exampleDe": "Zieh die Mutter mit einem Schraubenschlüssel fest.",
       "exampleEl": "Χρησιμοποίησε ένα γαλλικό κλειδί για να σφίξεις το παξιμάδι.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Maulschlüssel"
+      ],
+      "altEl": []
     },
     {
       "de": "Maßband",
@@ -989,7 +1329,9 @@
       "exampleDe": "Miss die Breite mit einem Maßband nach.",
       "exampleEl": "Χρησιμοποίησε μια μετροταινία για να ελέγξεις το πλάτος.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Klebeband",
@@ -999,7 +1341,13 @@
       "exampleDe": "Ich brauche Klebeband, um das Geschenk einzupacken.",
       "exampleEl": "Χρειάζομαι σελοτέιπ για να τυλίξω αυτό το δώρο.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Klebestreifen"
+      ],
+      "altEl": [
+        "κολλητική ταινία"
+      ]
     },
     {
       "de": "Klebstoff",
@@ -1009,7 +1357,11 @@
       "exampleDe": "Gib ein bisschen Klebstoff auf den Rand.",
       "exampleEl": "Βάλε λίγη κόλλα στην άκρη.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kleber"
+      ],
+      "altEl": []
     },
     {
       "de": "Farbe",
@@ -1019,7 +1371,11 @@
       "exampleDe": "Wir haben weiße Farbe für die Wände gewählt.",
       "exampleEl": "Διαλέξαμε λευκή μπογιά για τους τοίχους.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "χρώμα"
+      ]
     },
     {
       "de": "Draht",
@@ -1029,7 +1385,11 @@
       "exampleDe": "Der Draht verbindet die Lampe mit der Wand.",
       "exampleEl": "Το καλώδιο συνδέει τη λάμπα με την πρίζα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σύρμα"
+      ]
     },
     {
       "de": "Leck",
@@ -1039,7 +1399,9 @@
       "exampleDe": "Unter der Küchenspüle gibt es ein Leck.",
       "exampleEl": "Υπάρχει μια διαρροή κάτω από τον νεροχύτη.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "lecken",
@@ -1049,7 +1411,9 @@
       "exampleDe": "Das Dach leckt, wenn es regnet.",
       "exampleEl": "Η στέγη στάζει όταν βρέχει.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Riss",
@@ -1059,7 +1423,11 @@
       "exampleDe": "In der Wand ist ein Riss.",
       "exampleEl": "Υπάρχει μια ρωγμή στον τοίχο.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ράγισμα"
+      ]
     },
     {
       "de": "Schimmel",
@@ -1069,7 +1437,9 @@
       "exampleDe": "An der Badezimmerwand ist Schimmel.",
       "exampleEl": "Υπάρχει μούχλα στον τοίχο του μπάνιου.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Türklinke",
@@ -1079,7 +1449,13 @@
       "exampleDe": "Die Türklinke ist abgegangen.",
       "exampleEl": "Το πόμολο της πόρτας έπεσε.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Türgriff"
+      ],
+      "altEl": [
+        "χερούλι"
+      ]
     },
     {
       "de": "bohren",
@@ -1089,7 +1465,9 @@
       "exampleDe": "Er hat ein Loch in die Wand gebohrt.",
       "exampleEl": "Τρύπησε τον τοίχο με το δράπανο.",
       "topic": "household",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Klempner",
@@ -1099,7 +1477,11 @@
       "exampleDe": "Wir haben einen Klempner gerufen, um das Rohr zu reparieren.",
       "exampleEl": "Φωνάξαμε έναν υδραυλικό να φτιάξει τον σωλήνα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Installateur"
+      ],
+      "altEl": []
     },
     {
       "de": "Elektriker",
@@ -1109,7 +1491,9 @@
       "exampleDe": "Der Elektriker hat die Leitungen geprüft.",
       "exampleEl": "Ο ηλεκτρολόγος έλεγξε την καλωδίωση.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Handwerker",
@@ -1119,7 +1503,11 @@
       "exampleDe": "Wir haben einen Handwerker für den Zaun engagiert.",
       "exampleEl": "Προσλάβαμε έναν μάστορα να φτιάξει τον φράχτη.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "πολυτεχνίτης"
+      ]
     },
     {
       "de": "Matratze",
@@ -1129,7 +1517,9 @@
       "exampleDe": "Diese Matratze ist zu hart.",
       "exampleEl": "Αυτό το στρώμα είναι πολύ σκληρό.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kleiderbügel",
@@ -1139,7 +1529,11 @@
       "exampleDe": "Häng deine Jacke auf einen Kleiderbügel.",
       "exampleEl": "Βάλε το μπουφάν σου σε μια κρεμάστρα.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bügel"
+      ],
+      "altEl": []
     },
     {
       "de": "Stromausfall",
@@ -1149,7 +1543,11 @@
       "exampleDe": "Letzte Nacht gab es einen Stromausfall.",
       "exampleEl": "Χθες βράδυ έγινε διακοπή ρεύματος.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "μπλακάουτ"
+      ]
     },
     {
       "de": "Recycling",
@@ -1159,7 +1557,11 @@
       "exampleDe": "Das Recycling stellen wir dienstags raus.",
       "exampleEl": "Βγάζουμε την ανακύκλωση έξω την Τρίτη.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Wiederverwertung"
+      ],
+      "altEl": []
     },
     {
       "de": "Mülleimer",
@@ -1169,7 +1571,14 @@
       "exampleDe": "Wirf es in den Mülleimer.",
       "exampleEl": "Πέτα το στον κάδο σκουπιδιών.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Abfalleimer",
+        "Mülltonne"
+      ],
+      "altEl": [
+        "σκουπιδοτενεκές"
+      ]
     },
     {
       "de": "Haushaltsarbeit",
@@ -1179,7 +1588,13 @@
       "exampleDe": "Wir teilen die Haushaltsarbeit gerecht auf.",
       "exampleEl": "Μοιραζόμαστε τις δουλειές του σπιτιού εξίσου.",
       "topic": "household",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hausarbeiten"
+      ],
+      "altEl": [
+        "οικιακές εργασίες"
+      ]
     },
     {
       "de": "Stirn",
