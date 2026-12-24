@@ -5630,6 +5630,836 @@
       "exampleEl": "Μένουν στα περίχωρα της πόλης.",
       "topic": "city",
       "pos": "noun"
+    },
+    {
+      "de": "Kirsche",
+      "article": "die",
+      "plural": "Kirschen",
+      "el": "κεράσι",
+      "exampleDe": "Sie legte eine Kirsche auf die Torte.",
+      "exampleEl": "Έβαλε ένα κεράσι πάνω από την τούρτα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Pfirsich",
+      "article": "der",
+      "plural": "Pfirsiche",
+      "el": "ροδάκινο",
+      "exampleDe": "Dieser Pfirsich ist süß und saftig.",
+      "exampleEl": "Αυτό το ροδάκινο είναι γλυκό και ζουμερό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Pflaume",
+      "article": "die",
+      "plural": "Pflaumen",
+      "el": "δαμάσκηνο",
+      "exampleDe": "Nach dem Mittagessen aß ich eine reife Pflaume.",
+      "exampleEl": "Έφαγα ένα ώριμο δαμάσκηνο μετά το μεσημεριανό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Wassermelone",
+      "article": "die",
+      "plural": "Wassermelonen",
+      "el": "καρπούζι",
+      "exampleDe": "Wir haben am Strand Wassermelone gegessen.",
+      "exampleEl": "Φάγαμε καρπούζι στην παραλία.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Melone",
+      "article": "die",
+      "plural": "Melonen",
+      "el": "πεπόνι",
+      "exampleDe": "Die Melone ist kalt aus dem Kühlschrank.",
+      "exampleEl": "Το πεπόνι είναι κρύο από το ψυγείο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Ananas",
+      "article": "die",
+      "plural": "Ananas",
+      "el": "ανανάς",
+      "exampleDe": "Ich mag keine Ananas auf der Pizza.",
+      "exampleEl": "Δεν μου αρέσει ο ανανάς στην πίτσα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Mango",
+      "article": "die",
+      "plural": "Mangos",
+      "el": "μάνγκο",
+      "exampleDe": "Diese Mango ist weich und sehr süß.",
+      "exampleEl": "Αυτό το μάνγκο είναι μαλακό και πολύ γλυκό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Kiwi",
+      "article": "die",
+      "plural": "Kiwis",
+      "el": "ακτινίδιο",
+      "exampleDe": "Schäl die Kiwi, bevor du sie isst.",
+      "exampleEl": "Ξεφλούδισε το ακτινίδιο πριν το φας.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Aprikose",
+      "article": "die",
+      "plural": "Aprikosen",
+      "el": "βερίκοκο",
+      "exampleDe": "Sie bestrich ihren Toast mit Aprikosenmarmelade.",
+      "exampleEl": "Άλειψε μαρμελάδα βερίκοκο στο ψωμί της.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Himbeere",
+      "article": "die",
+      "plural": "Himbeeren",
+      "el": "σμέουρο",
+      "exampleDe": "Ich hätte gern einen Himbeerjoghurt, bitte.",
+      "exampleEl": "Θα ήθελα ένα γιαούρτι με σμέουρο, παρακαλώ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Granatapfel",
+      "article": "der",
+      "plural": "Granatäpfel",
+      "el": "ρόδι",
+      "exampleDe": "Er schnitt den Granatapfel in der Mitte durch.",
+      "exampleEl": "Έκοψε το ρόδι στη μέση.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Avocado",
+      "article": "die",
+      "plural": "Avocados",
+      "el": "αβοκάντο",
+      "exampleDe": "Ich hatte zum Frühstück Toast mit Avocado.",
+      "exampleEl": "Έφαγα τοστ με αβοκάντο για πρωινό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Kohl",
+      "article": "der",
+      "plural": "",
+      "el": "λάχανο",
+      "exampleDe": "Meine Oma kocht Suppe mit Kohl.",
+      "exampleEl": "Η γιαγιά μου φτιάχνει σούπα με λάχανο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Paprika",
+      "article": "die",
+      "plural": "Paprikas",
+      "el": "πιπεριά",
+      "exampleDe": "Gib eine rote Paprika in den Salat.",
+      "exampleEl": "Πρόσθεσε μια κόκκινη πιπεριά στη σαλάτα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Aubergine",
+      "article": "die",
+      "plural": "Auberginen",
+      "el": "μελιτζάνα",
+      "exampleDe": "Er grillte Scheiben von Aubergine.",
+      "exampleEl": "Έψησε στη σχάρα φέτες μελιτζάνα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Zucchini",
+      "article": "die",
+      "plural": "Zucchini",
+      "el": "κολοκυθάκι",
+      "exampleDe": "Ich habe Zucchini in Olivenöl gebraten.",
+      "exampleEl": "Τηγάνισα κολοκυθάκια σε ελαιόλαδο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Brokkoli",
+      "article": "der",
+      "plural": "Brokkoli",
+      "el": "μπρόκολο",
+      "exampleDe": "Kinder mögen oft keinen Brokkoli.",
+      "exampleEl": "Στα παιδιά συχνά δεν αρέσει το μπρόκολο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Kopfsalat",
+      "article": "der",
+      "plural": "Kopfsalate",
+      "el": "μαρούλι",
+      "exampleDe": "Bitte gib Kopfsalat und Tomate auf mein Sandwich.",
+      "exampleEl": "Βάλε, παρακαλώ, μαρούλι και ντομάτα στο σάντουιτς μου.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Spinat",
+      "article": "der",
+      "plural": "",
+      "el": "σπανάκι",
+      "exampleDe": "Spinat enthält viel Eisen.",
+      "exampleEl": "Το σπανάκι είναι γεμάτο σίδηρο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Erbsen",
+      "article": "die",
+      "plural": "",
+      "el": "αρακάς",
+      "exampleDe": "Möchtest du Erbsen zu deinem Fisch?",
+      "exampleEl": "Θα ήθελες λίγο αρακά με το ψάρι σου;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Bohnen",
+      "article": "die",
+      "plural": "",
+      "el": "φασόλια",
+      "exampleDe": "Zum Abendessen gab es Reis und Bohnen.",
+      "exampleEl": "Φάγαμε ρύζι και φασόλια για βραδινό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Mais",
+      "article": "der",
+      "plural": "",
+      "el": "καλαμπόκι",
+      "exampleDe": "Wir haben Mais auf dem Grill gegrillt.",
+      "exampleEl": "Ψήσαμε καλαμπόκι στο μπάρμπεκιου.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Kürbis",
+      "article": "der",
+      "plural": "Kürbisse",
+      "el": "κολοκύθα",
+      "exampleDe": "Wir haben zu Halloween einen Kürbis geschnitzt.",
+      "exampleEl": "Σκαλίσαμε μια κολοκύθα για το Χάλοουιν.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Rote Bete",
+      "article": "die",
+      "plural": "Rote Beten",
+      "el": "παντζάρι",
+      "exampleDe": "Die Suppe ist wegen der Roten Beten rot.",
+      "exampleEl": "Η σούπα είναι κόκκινη εξαιτίας των παντζαριών.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Olive",
+      "article": "die",
+      "plural": "Oliven",
+      "el": "ελιά",
+      "exampleDe": "Möchtest du eine Olive zu deinem Getränk?",
+      "exampleEl": "Θα ήθελες μια ελιά με το ποτό σου;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Kräuter",
+      "article": "die",
+      "plural": "",
+      "el": "μυρωδικά",
+      "exampleDe": "Ich ziehe Kräuter auf meiner Küchenfensterbank.",
+      "exampleEl": "Καλλιεργώ μυρωδικά στο περβάζι της κουζίνας μου.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Petersilie",
+      "article": "die",
+      "plural": "",
+      "el": "μαϊντανός",
+      "exampleDe": "Streu etwas Petersilie über die Kartoffeln.",
+      "exampleEl": "Πασπάλισε λίγο μαϊντανό στις πατάτες.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Dill",
+      "article": "der",
+      "plural": "",
+      "el": "άνηθος",
+      "exampleDe": "Lachs schmeckt mit Dill hervorragend.",
+      "exampleEl": "Ο σολομός είναι υπέροχος με άνηθο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Ingwer",
+      "article": "der",
+      "plural": "",
+      "el": "τζίντζερ",
+      "exampleDe": "Gib ein wenig Ingwer in die Pfanne.",
+      "exampleEl": "Πρόσθεσε λίγο τζίντζερ στο σοτέ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Müsli",
+      "article": "das",
+      "plural": "Müslis",
+      "el": "δημητριακά",
+      "exampleDe": "Ich esse jeden Morgen Müsli mit Milch.",
+      "exampleEl": "Τρώω δημητριακά με γάλα κάθε πρωί.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Haferbrei",
+      "article": "der",
+      "plural": "",
+      "el": "χυλός βρώμης",
+      "exampleDe": "Ich hatte Haferbrei mit Honig und Beeren.",
+      "exampleEl": "Έφαγα χυλό βρώμης με μέλι και μούρα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Buchweizen",
+      "article": "der",
+      "plural": "",
+      "el": "φαγόπυρο",
+      "exampleDe": "Zum Abendessen gab es Buchweizen mit Pilzen.",
+      "exampleEl": "Φάγαμε φαγόπυρο με μανιτάρια για βραδινό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Brötchen",
+      "article": "das",
+      "plural": "Brötchen",
+      "el": "ψωμάκι",
+      "exampleDe": "Kann ich ein Brötchen zur Suppe haben?",
+      "exampleEl": "Μπορώ να έχω ένα ψωμάκι με τη σούπα μου;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Toast",
+      "article": "der",
+      "plural": "Toasts",
+      "el": "φρυγανισμένο ψωμί",
+      "exampleDe": "Ich hätte gern Toast und Eier, bitte.",
+      "exampleEl": "Θα ήθελα αυγά και φρυγανισμένο ψωμί, παρακαλώ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Teigtaschen",
+      "article": "die",
+      "plural": "",
+      "el": "ντάμπλινγκς",
+      "exampleDe": "Wir haben zum Feiertag Teigtaschen gemacht.",
+      "exampleEl": "Φτιάξαμε ντάμπλινγκς για τις γιορτές.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Pfannkuchen",
+      "article": "der",
+      "plural": "Pfannkuchen",
+      "el": "τηγανίτα",
+      "exampleDe": "Papa macht sonntagmorgens Pfannkuchen.",
+      "exampleEl": "Ο μπαμπάς φτιάχνει τηγανίτες τις Κυριακές το πρωί.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Tofu",
+      "article": "der",
+      "plural": "",
+      "el": "τόφου",
+      "exampleDe": "Sie briet den Tofu, bis er goldbraun war.",
+      "exampleEl": "Τηγάνισε το τόφου μέχρι να γίνει χρυσαφί.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Sojasauce",
+      "article": "die",
+      "plural": "Sojasaucen",
+      "el": "σάλτσα σόγιας",
+      "exampleDe": "Reichst du mir bitte die Sojasauce?",
+      "exampleEl": "Δώσε μου, παρακαλώ, τη σάλτσα σόγιας.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Essig",
+      "article": "der",
+      "plural": "Essige",
+      "el": "ξίδι",
+      "exampleDe": "Mische Öl und Essig für das Salatdressing.",
+      "exampleEl": "Ανακάτεψε λάδι και ξίδι για το ντρέσινγκ της σαλάτας.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Ketchup",
+      "article": "das",
+      "plural": "Ketchups",
+      "el": "κέτσαπ",
+      "exampleDe": "Möchtest du Ketchup auf deine Pommes?",
+      "exampleEl": "Θέλεις κέτσαπ στις πατάτες σου;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Senf",
+      "article": "der",
+      "plural": "",
+      "el": "μουστάρδα",
+      "exampleDe": "Ich mag Senf auf meinem Würstchen.",
+      "exampleEl": "Μου αρέσει η μουστάρδα στο χοτ ντογκ μου.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Sahne",
+      "article": "die",
+      "plural": "",
+      "el": "κρέμα γάλακτος",
+      "exampleDe": "Möchten Sie Sahne in Ihrem Kaffee?",
+      "exampleEl": "Θα ήθελες κρέμα γάλακτος στον καφέ σου;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "saure Sahne",
+      "article": "die",
+      "plural": "",
+      "el": "ξινή κρέμα",
+      "exampleDe": "Borschtsch schmeckt gut mit saurer Sahne.",
+      "exampleEl": "Το μπορς είναι νόστιμο με ξινή κρέμα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Quark",
+      "article": "der",
+      "plural": "",
+      "el": "τυρί κότατζ",
+      "exampleDe": "Sie isst zum Frühstück Quark mit Obst.",
+      "exampleEl": "Τρώει τυρί κότατζ με φρούτα για πρωινό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Lammfleisch",
+      "article": "das",
+      "plural": "",
+      "el": "αρνί",
+      "exampleDe": "Zu Ostern gab es gebratenes Lammfleisch.",
+      "exampleEl": "Φάγαμε ψητό αρνί για το Πασχαλινό τραπέζι.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Putenfleisch",
+      "article": "das",
+      "plural": "",
+      "el": "γαλοπούλα",
+      "exampleDe": "Wir essen an Thanksgiving Truthahn.",
+      "exampleEl": "Τρώμε γαλοπούλα για την Ημέρα των Ευχαριστιών.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Schinken",
+      "article": "der",
+      "plural": "Schinken",
+      "el": "ζαμπόν",
+      "exampleDe": "Ich hätte gern ein Sandwich mit Schinken und Käse.",
+      "exampleEl": "Θα ήθελα ένα σάντουιτς με ζαμπόν και τυρί.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Speck",
+      "article": "der",
+      "plural": "",
+      "el": "μπέικον",
+      "exampleDe": "Ich rieche Speck in der Küche.",
+      "exampleEl": "Μυρίζω μπέικον στην κουζίνα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Steak",
+      "article": "das",
+      "plural": "Steaks",
+      "el": "μπριζόλα",
+      "exampleDe": "Wie möchten Sie Ihr Steak?",
+      "exampleEl": "Πώς θα θέλατε την μπριζόλα σας;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Hackfleisch",
+      "article": "das",
+      "plural": "",
+      "el": "κιμάς",
+      "exampleDe": "Brate das Hackfleisch in einer großen Pfanne an.",
+      "exampleEl": "Σοτάρισε τον κιμά σε ένα μεγάλο τηγάνι.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Lachs",
+      "article": "der",
+      "plural": "Lachse",
+      "el": "σολομός",
+      "exampleDe": "Ich nehme bitte den gegrillten Lachs.",
+      "exampleEl": "Θα πάρω τον ψητό σολομό, παρακαλώ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Thunfisch",
+      "article": "der",
+      "plural": "Thunfische",
+      "el": "τόνος",
+      "exampleDe": "Sie machte sich ein Sandwich mit Thunfisch.",
+      "exampleEl": "Έφτιαξε σάντουιτς με τόνο για μεσημεριανό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Garnele",
+      "article": "die",
+      "plural": "Garnelen",
+      "el": "γαρίδα",
+      "exampleDe": "Wir haben frittierte Garnelen als Vorspeise bestellt.",
+      "exampleEl": "Παραγγείλαμε τηγανητές γαρίδες για ορεκτικό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Meeresfrüchte",
+      "article": "die",
+      "plural": "",
+      "el": "θαλασσινά",
+      "exampleDe": "Dieses Restaurant serviert frische Meeresfrüchte.",
+      "exampleEl": "Αυτό το εστιατόριο σερβίρει φρέσκα θαλασσινά.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Sushi",
+      "article": "das",
+      "plural": "",
+      "el": "σούσι",
+      "exampleDe": "Lass uns heute Abend Sushi essen.",
+      "exampleEl": "Ας φάμε σούσι για βραδινό απόψε.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Burger",
+      "article": "der",
+      "plural": "Burger",
+      "el": "μπέργκερ",
+      "exampleDe": "Ich nehme einen Burger und eine Limo.",
+      "exampleEl": "Θα πάρω ένα μπέργκερ και ένα αναψυκτικό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Pommes frites",
+      "article": "die",
+      "plural": "",
+      "el": "τηγανητές πατάτες",
+      "exampleDe": "Möchten Sie Pommes frites dazu?",
+      "exampleEl": "Θα θέλατε τηγανητές πατάτες μαζί;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Omelett",
+      "article": "das",
+      "plural": "Omeletts",
+      "el": "ομελέτα",
+      "exampleDe": "Ich hätte gern ein Omelett mit Käse, bitte.",
+      "exampleEl": "Θα ήθελα μια ομελέτα με τυρί, παρακαλώ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Eintopf",
+      "article": "der",
+      "plural": "Eintöpfe",
+      "el": "στιφάδο",
+      "exampleDe": "Mein Opa kocht einen tollen Rindereintopf.",
+      "exampleEl": "Ο παππούς μου φτιάχνει υπέροχο μοσχαρίσιο στιφάδο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Barbecue",
+      "article": "das",
+      "plural": "Barbecues",
+      "el": "μπάρμπεκιου",
+      "exampleDe": "Wir veranstalten am Samstag ein Barbecue im Garten.",
+      "exampleEl": "Το Σάββατο κάνουμε μπάρμπεκιου στην αυλή.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Curry",
+      "article": "das",
+      "plural": "Currys",
+      "el": "κάρι",
+      "exampleDe": "Ich habe zum Abendessen Hähnchen-Curry gemacht.",
+      "exampleEl": "Έφτιαξα κοτόπουλο κάρι για βραδινό.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Pie",
+      "article": "der",
+      "plural": "Pies",
+      "el": "πίτα",
+      "exampleDe": "Oma hat einen Apfel-Pie gebacken.",
+      "exampleEl": "Η γιαγιά έψησε μια πίτα με μήλα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Mineralwasser",
+      "article": "das",
+      "plural": "Mineralwasser",
+      "el": "μεταλλικό νερό",
+      "exampleDe": "Ich hätte gern eine Flasche Mineralwasser, bitte.",
+      "exampleEl": "Θα πάρω ένα μπουκάλι μεταλλικό νερό, παρακαλώ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Limonade",
+      "article": "die",
+      "plural": "Limonaden",
+      "el": "λεμονάδα",
+      "exampleDe": "Die Kinder verkauften an der Ecke Limonade.",
+      "exampleEl": "Τα παιδιά πουλούσαν λεμονάδα στη γωνία.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Cocktail",
+      "article": "der",
+      "plural": "Cocktails",
+      "el": "κοκτέιλ",
+      "exampleDe": "Sie bestellte an der Bar einen Cocktail.",
+      "exampleEl": "Παρήγγειλε ένα κοκτέιλ στο μπαρ.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Wodka",
+      "article": "der",
+      "plural": "Wodkas",
+      "el": "βότκα",
+      "exampleDe": "Er schenkte ein Glas Wodka ein.",
+      "exampleEl": "Έβαλε ένα ποτήρι βότκα.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Kakao",
+      "article": "der",
+      "plural": "",
+      "el": "κακάο",
+      "exampleDe": "In kalten Winternächten trinke ich Kakao.",
+      "exampleEl": "Πίνω κακάο τις κρύες χειμωνιάτικες νύχτες.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Portion",
+      "article": "die",
+      "plural": "Portionen",
+      "el": "μερίδα",
+      "exampleDe": "Die Portionen in diesem Restaurant sind riesig.",
+      "exampleEl": "Οι μερίδες σε αυτό το εστιατόριο είναι τεράστιες.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Essen zum Mitnehmen",
+      "article": "das",
+      "plural": "",
+      "el": "πακέτο",
+      "exampleDe": "Lass uns heute Abend Essen zum Mitnehmen bestellen.",
+      "exampleEl": "Ας παραγγείλουμε πακέτο απόψε.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Essenslieferung",
+      "article": "die",
+      "plural": "Essenslieferungen",
+      "el": "ντελίβερι",
+      "exampleDe": "An stressigen Tagen nutze ich eine Essenslieferungs-App.",
+      "exampleEl": "Χρησιμοποιώ εφαρμογή για ντελίβερι τις πολυάσχολες μέρες.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "vegetarisch",
+      "article": "",
+      "plural": "",
+      "el": "χορτοφάγος",
+      "exampleDe": "Meine Schwester isst vegetarisch.",
+      "exampleEl": "Η αδελφή μου είναι χορτοφάγος.",
+      "topic": "food",
+      "pos": "adj"
+    },
+    {
+      "de": "vegan",
+      "article": "",
+      "plural": "",
+      "el": "βίγκαν",
+      "exampleDe": "Er hat sich letztes Jahr vegan ernährt.",
+      "exampleEl": "Έγινε βίγκαν πέρσι.",
+      "topic": "food",
+      "pos": "adj"
+    },
+    {
+      "de": "glutenfrei",
+      "article": "",
+      "plural": "",
+      "el": "χωρίς γλουτένη",
+      "exampleDe": "Sie isst nur glutenfreies Brot.",
+      "exampleEl": "Τρώει μόνο ψωμί χωρίς γλουτένη.",
+      "topic": "food",
+      "pos": "adj"
+    },
+    {
+      "de": "biologisch",
+      "article": "",
+      "plural": "",
+      "el": "βιολογικός",
+      "exampleDe": "Wir kaufen biologisches Gemüse auf dem Wochenmarkt.",
+      "exampleEl": "Αγοράζουμε βιολογικά λαχανικά στη λαϊκή αγορά.",
+      "topic": "food",
+      "pos": "adj"
+    },
+    {
+      "de": "Kalorie",
+      "article": "die",
+      "plural": "Kalorien",
+      "el": "θερμίδα",
+      "exampleDe": "Dieses Dessert hat vierhundert Kalorien.",
+      "exampleEl": "Αυτό το επιδόρπιο έχει τετρακόσιες θερμίδες.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Vitamin",
+      "article": "das",
+      "plural": "Vitamine",
+      "el": "βιταμίνη",
+      "exampleDe": "Orangen sind reich an Vitamin C.",
+      "exampleEl": "Τα πορτοκάλια είναι πλούσια σε βιταμίνες.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Diät",
+      "article": "die",
+      "plural": "Diäten",
+      "el": "διατροφή",
+      "exampleDe": "Eine gesunde Diät enthält viel Gemüse.",
+      "exampleEl": "Η υγιεινή διατροφή περιλαμβάνει πολλά λαχανικά.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Appetit",
+      "article": "der",
+      "plural": "",
+      "el": "όρεξη",
+      "exampleDe": "Als ich krank war, verlor ich meinen Appetit.",
+      "exampleEl": "Έχασα την όρεξή μου όταν ήμουν άρρωστος.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Scheibe",
+      "article": "die",
+      "plural": "Scheiben",
+      "el": "φέτα",
+      "exampleDe": "Kann ich eine Scheibe Brot haben?",
+      "exampleEl": "Μπορώ να έχω μια φέτα ψωμί;",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Glas",
+      "article": "das",
+      "plural": "Gläser",
+      "el": "βάζο",
+      "exampleDe": "Sie bewahrt die Marmelade in einem Glas auf.",
+      "exampleEl": "Φυλάει τη μαρμελάδα σε ένα βάζο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Picknick",
+      "article": "das",
+      "plural": "Picknicks",
+      "el": "πικνίκ",
+      "exampleDe": "Wir haben am See ein Picknick gemacht.",
+      "exampleEl": "Κάναμε πικνίκ δίπλα στη λίμνη.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Metzgerei",
+      "article": "die",
+      "plural": "Metzgereien",
+      "el": "κρεοπωλείο",
+      "exampleDe": "Ich habe die Würstchen in der Metzgerei gekauft.",
+      "exampleEl": "Αγόρασα τα λουκάνικα από το κρεοπωλείο.",
+      "topic": "food",
+      "pos": "noun"
+    },
+    {
+      "de": "Lebensmittelgeschäft",
+      "article": "das",
+      "plural": "Lebensmittelgeschäfte",
+      "el": "μπακάλικο",
+      "exampleDe": "Ich gehe nach der Arbeit ins Lebensmittelgeschäft.",
+      "exampleEl": "Θα πάω στο μπακάλικο μετά τη δουλειά.",
+      "topic": "food",
+      "pos": "noun"
     }
   ]
 }
