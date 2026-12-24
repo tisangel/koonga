@@ -55,7 +55,7 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 
 <section id="study" class="view">
   <button class="back" onclick="leaveStudy()">‹ Exit study</button>
-  <div class="studyhead"><span id="studyDeck">Study</span><span id="studyCount">1 / 1</span></div><div class="progress"><i id="progressBar"></i></div>
+  <div class="studyhead"><span id="studyDeck">Study</span><span id="studyCount">1 / 1</span><span id="studyScore">0 correct · 0 wrong</span></div><div class="progress"><i id="progressBar"></i></div>
   <div class="formbox" style="padding:12px"><label class="field" style="margin:0"><span>Practice style</span><select id="practiceMode" onchange="changePracticeMode()" style="width:100%;padding:11px;border:1px solid var(--line);border-radius:12px;background:white"><option value="mixed">Mixed practice (all styles)</option><option value="flash">Flashcards</option><option value="choice">Multiple choice</option><option value="gap">Fill in the gap</option></select></label></div>
   <div class="flash" id="flash" onclick="flipCard()"><div class="hint" id="faceHint">QUESTION</div><div class="content" id="faceText">Your question</div><div class="tap" id="tapHint">Tap card to reveal answer</div></div>
   <div id="quizArea" class="formbox" style="display:none"></div>
@@ -135,7 +135,7 @@ function cardExtra(c){
  return plural+examples;
 }
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||seed()}catch(e){return seed()}}
-function save(){localStorage.setItem(KEY,JSON.stringify(data));renderHome()}
+function save(){localStorage.setItem(KEY,JSON.stringify(data));renderHome();const score=document.getElementById('studyScore');if(score)score.textContent=(data.score?.correct||0)+' correct · '+(data.score?.wrong||0)+' wrong'}
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
