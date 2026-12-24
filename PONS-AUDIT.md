@@ -108,3 +108,12 @@ References: [PONS: er](https://de.pons.com/übersetzung/deutsch-griechisch/er); 
 
 | Everyday B1 | Nagel (der), plural Nägel | νύχι | PONS distinguishes the metal nail (*καρφί*) from fingernail/toenail (*νύχι*); noun is masculine, plural *Nägel*. | Keep body-part gloss *νύχι* and metadata. |
 Reference: [PONS: Nagel](https://de.pons.com/übersetzung/deutsch-griechisch/Nagel).
+
+## Medical vocabulary checks (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Verstauchung (die), plural Verstauchungen | διάστρεμμα | PONS lists feminine *Verstauchung*, plural *-en*, as *στραμπούληγμα*. | Keep the standard medical equivalent and add PONS's everyday equivalent. |
+| Everyday B1 | Entzündung (die), plural Entzündungen | φλεγμονή | PONS medical entry lists feminine *Entzündung*, plural *-en*, as *φλεγμονή*. | Keep translation and noun metadata. |
+
+References: [PONS: Verstauchung](https://de.pons.com/übersetzung/deutsch-griechisch/Verstauchung); [PONS: Entzündung](https://de.pons.com/übersetzung/deutsch-griechisch/Entzündung).
