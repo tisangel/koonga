@@ -4720,6 +4720,376 @@
       "exampleEl": "Η χώρα θέλει να χρησιμοποιεί περισσότερη ανανεώσιμη ενέργεια.",
       "topic": "nature",
       "pos": "noun"
+    },
+    {
+      "de": "Geldautomat",
+      "article": "der",
+      "plural": "Geldautomaten",
+      "el": "ΑΤΜ",
+      "exampleDe": "Neben dem Supermarkt gibt es einen Geldautomaten.",
+      "exampleEl": "Υπάρχει ένα ΑΤΜ δίπλα στο σούπερ μάρκετ.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "PIN",
+      "article": "die",
+      "plural": "PINs",
+      "el": "ΠΙΝ",
+      "exampleDe": "Bitte geben Sie Ihre PIN ein.",
+      "exampleEl": "Παρακαλώ πληκτρολογήστε το ΠΙΝ σας.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Währung",
+      "article": "die",
+      "plural": "Währungen",
+      "el": "νόμισμα",
+      "exampleDe": "Was ist die Währung in Mexiko?",
+      "exampleEl": "Ποιο είναι το νόμισμα του Μεξικού;",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Wechselkurs",
+      "article": "der",
+      "plural": "Wechselkurse",
+      "el": "ισοτιμία",
+      "exampleDe": "Der Wechselkurs ist bei der Bank besser.",
+      "exampleEl": "Η ισοτιμία είναι καλύτερη στην τράπεζα.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Wechselstube",
+      "article": "die",
+      "plural": "Wechselstuben",
+      "el": "ανταλλακτήριο συναλλάγματος",
+      "exampleDe": "Am Flughafen gibt es eine Wechselstube.",
+      "exampleEl": "Υπάρχει ένα ανταλλακτήριο συναλλάγματος στο αεροδρόμιο.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Überweisung",
+      "article": "die",
+      "plural": "Überweisungen",
+      "el": "τραπεζική μεταφορά",
+      "exampleDe": "Sie können per Überweisung bezahlen.",
+      "exampleEl": "Μπορείς να πληρώσεις με τραπεζική μεταφορά.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "überweisen",
+      "article": "",
+      "plural": "",
+      "el": "μεταφέρω χρήματα",
+      "exampleDe": "Ich muss meiner Schwester Geld überweisen.",
+      "exampleEl": "Πρέπει να μεταφέρω χρήματα στην αδελφή μου.",
+      "topic": "money",
+      "pos": "verb"
+    },
+    {
+      "de": "einzahlen",
+      "article": "",
+      "plural": "",
+      "el": "καταθέτω χρήματα",
+      "exampleDe": "Ich möchte Geld auf mein Konto einzahlen.",
+      "exampleEl": "Θέλω να καταθέσω χρήματα στον λογαριασμό μου.",
+      "topic": "money",
+      "pos": "verb"
+    },
+    {
+      "de": "Kontostand",
+      "article": "der",
+      "plural": "Kontostände",
+      "el": "υπόλοιπο",
+      "exampleDe": "Kannst du meinen Kontostand prüfen?",
+      "exampleEl": "Μπορείς να ελέγξεις το υπόλοιπο του λογαριασμού μου;",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Zinssatz",
+      "article": "der",
+      "plural": "Zinssätze",
+      "el": "επιτόκιο",
+      "exampleDe": "Der Zinssatz für diesen Kredit ist sehr hoch.",
+      "exampleEl": "Το επιτόκιο σε αυτό το δάνειο είναι πολύ υψηλό.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Ersparnisse",
+      "article": "die",
+      "plural": "",
+      "el": "οικονομίες",
+      "exampleDe": "Ich halte meine Ersparnisse auf einem eigenen Konto.",
+      "exampleEl": "Κρατάω τις οικονομίες μου σε ξεχωριστό λογαριασμό.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Rate",
+      "article": "die",
+      "plural": "Raten",
+      "el": "δόση",
+      "exampleDe": "Ich zahle das Auto in monatlichen Raten.",
+      "exampleEl": "Πληρώνω το αυτοκίνητο με μηνιαίες δόσεις.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Zahlung",
+      "article": "die",
+      "plural": "Zahlungen",
+      "el": "πληρωμή",
+      "exampleDe": "Wir haben Ihre Zahlung gestern erhalten.",
+      "exampleEl": "Λάβαμε την πληρωμή σας χθες.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Onlinebanking",
+      "article": "das",
+      "plural": "",
+      "el": "ηλεκτρονική τραπεζική",
+      "exampleDe": "Ich bezahle meine Rechnungen mit Onlinebanking.",
+      "exampleEl": "Χρησιμοποιώ την ηλεκτρονική τραπεζική για να πληρώνω τους λογαριασμούς μου.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "IBAN",
+      "article": "die",
+      "plural": "IBANs",
+      "el": "ΙΒΑΝ",
+      "exampleDe": "Bitte schick mir deine IBAN.",
+      "exampleEl": "Στείλε μου, παρακαλώ, τον ΙΒΑΝ σου.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Kontoauszug",
+      "article": "der",
+      "plural": "Kontoauszüge",
+      "el": "αντίγραφο λογαριασμού",
+      "exampleDe": "Ich brauche einen Kontoauszug für mein Visum.",
+      "exampleEl": "Χρειάζομαι ένα αντίγραφο λογαριασμού για τη βίζα μου.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Steuererklärung",
+      "article": "die",
+      "plural": "Steuererklärungen",
+      "el": "φορολογική δήλωση",
+      "exampleDe": "Ich muss meine Steuererklärung bis April abgeben.",
+      "exampleEl": "Πρέπει να υποβάλω τη φορολογική δήλωση μέχρι τον Απρίλιο.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Mehrwertsteuer",
+      "article": "die",
+      "plural": "",
+      "el": "ΦΠΑ",
+      "exampleDe": "Der Preis enthält die Mehrwertsteuer.",
+      "exampleEl": "Η τιμή περιλαμβάνει ΦΠΑ.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Budget",
+      "article": "das",
+      "plural": "Budgets",
+      "el": "προϋπολογισμός",
+      "exampleDe": "Wir haben ein kleines Budget für die Reise.",
+      "exampleEl": "Έχουμε έναν μικρό προϋπολογισμό για το ταξίδι.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Ausgabe",
+      "article": "die",
+      "plural": "Ausgaben",
+      "el": "έξοδο",
+      "exampleDe": "Die Miete ist unsere größte Ausgabe.",
+      "exampleEl": "Το ενοίκιο είναι το μεγαλύτερο έξοδό μας.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Gewinn",
+      "article": "der",
+      "plural": "Gewinne",
+      "el": "κέρδος",
+      "exampleDe": "Der Laden hat dieses Jahr einen kleinen Gewinn gemacht.",
+      "exampleEl": "Το μαγαζί έκανε μικρό κέρδος φέτος.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Investition",
+      "article": "die",
+      "plural": "Investitionen",
+      "el": "επένδυση",
+      "exampleDe": "Ein Hauskauf ist eine große Investition.",
+      "exampleEl": "Η αγορά σπιτιού είναι μεγάλη επένδυση.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Aktien",
+      "article": "die",
+      "plural": "",
+      "el": "μετοχές",
+      "exampleDe": "Er hat Aktien eines Technologieunternehmens gekauft.",
+      "exampleEl": "Αγόρασε μετοχές σε μια εταιρεία τεχνολογίας.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Inflation",
+      "article": "die",
+      "plural": "",
+      "el": "πληθωρισμός",
+      "exampleDe": "Die Inflation macht alles teurer.",
+      "exampleEl": "Ο πληθωρισμός κάνει τα πάντα πιο ακριβά.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Betrug",
+      "article": "der",
+      "plural": "",
+      "el": "απάτη",
+      "exampleDe": "Er musste wegen Betrugs ins Gefängnis.",
+      "exampleEl": "Πήγε φυλακή για απάτη.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Filiale",
+      "article": "die",
+      "plural": "Filialen",
+      "el": "υποκατάστημα τράπεζας",
+      "exampleDe": "Die nächste Filiale ist in der Hauptstraße.",
+      "exampleEl": "Το πλησιέστερο υποκατάστημα τράπεζας είναι στην Κεντρική οδό.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Euro",
+      "article": "der",
+      "plural": "Euro",
+      "el": "ευρώ",
+      "exampleDe": "Der Kaffee kostet zwei Euro.",
+      "exampleEl": "Ο καφές κοστίζει δύο ευρώ.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Dollar",
+      "article": "der",
+      "plural": "Dollar",
+      "el": "δολάριο",
+      "exampleDe": "Das Ticket kostet zehn Dollar.",
+      "exampleEl": "Το εισιτήριο κοστίζει δέκα δολάρια.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Pfund Sterling",
+      "article": "das",
+      "plural": "Pfund",
+      "el": "λίρα στερλίνα",
+      "exampleDe": "Eine Tasse Tee kostet zwei Pfund.",
+      "exampleEl": "Ένα τσάι κοστίζει δύο λίρες στερλίνες.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Rubel",
+      "article": "der",
+      "plural": "Rubel",
+      "el": "ρούβλι",
+      "exampleDe": "Das Brot kostet vierzig Rubel.",
+      "exampleEl": "Το ψωμί κοστίζει σαράντα ρούβλια.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Dinar",
+      "article": "der",
+      "plural": "Dinare",
+      "el": "δηνάριο",
+      "exampleDe": "Das Taxi hat fünfhundert Dinar gekostet.",
+      "exampleEl": "Το ταξί κόστισε πεντακόσια δηνάρια.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Yen",
+      "article": "der",
+      "plural": "Yen",
+      "el": "γιεν",
+      "exampleDe": "Die Fahrkarte kostet tausend Yen.",
+      "exampleEl": "Το εισιτήριο κοστίζει χίλια γιεν.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Yuan",
+      "article": "der",
+      "plural": "Yuan",
+      "el": "γουάν",
+      "exampleDe": "Diese Tasche kostet zweihundert Yuan.",
+      "exampleEl": "Αυτή η τσάντα κοστίζει διακόσια γουάν.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Zloty",
+      "article": "der",
+      "plural": "Zloty",
+      "el": "ζλότι",
+      "exampleDe": "Das Mittagessen hat dreißig Zloty gekostet.",
+      "exampleEl": "Το γεύμα κόστισε τριάντα ζλότι.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Won",
+      "article": "der",
+      "plural": "Won",
+      "el": "γουόν",
+      "exampleDe": "Die Busfahrkarte kostet tausend Won.",
+      "exampleEl": "Το εισιτήριο του λεωφορείου κοστίζει χίλια γουόν.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Lira",
+      "article": "die",
+      "plural": "Lira",
+      "el": "λίρα",
+      "exampleDe": "Der Tee kostet zwanzig Lira.",
+      "exampleEl": "Το τσάι κοστίζει είκοσι λίρες.",
+      "topic": "money",
+      "pos": "noun"
+    },
+    {
+      "de": "Dram",
+      "article": "der",
+      "plural": "Dram",
+      "el": "ντραμ",
+      "exampleDe": "Das Brot kostet zweihundert Dram.",
+      "exampleEl": "Το ψωμί κοστίζει διακόσια ντραμ.",
+      "topic": "money",
+      "pos": "noun"
     }
   ]
 }
