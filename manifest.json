@@ -1,6 +1,6 @@
 {
-  "name": "My Flashcards",
-  "short_name": "My Cards",
+  "name": "koonga",
+  "short_name": "koonga",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f6f5fb",
