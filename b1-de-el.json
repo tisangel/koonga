@@ -409,7 +409,9 @@
       "exampleEl": "Δουλεύει ως ασκούμενος σε ένα δικηγορικό γραφείο.",
       "topic": "work",
       "pos": "noun",
-      "altDe": [],
+      "altDe": [
+        "Praktikantin"
+      ],
       "altEl": [
         "πρακτικάριος"
       ]
@@ -455,7 +457,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "νοικάρης"
+        "νοικάρης",
+        "ένοικος"
       ]
     },
     {
@@ -488,7 +491,7 @@
       "de": "Nebenkosten",
       "article": "die",
       "plural": "Nebenkosten",
-      "el": "παροχές",
+      "el": "κοινόχρηστα",
       "exampleDe": "Sind die Nebenkosten in der Miete enthalten?",
       "exampleEl": "Συμπεριλαμβάνονται οι παροχές στο ενοίκιο;",
       "topic": "housing",
@@ -497,7 +500,9 @@
         "Betriebskosten"
       ],
       "altEl": [
-        "λογαριασμοί"
+        "λογαριασμοί",
+        "πρόσθετα έξοδα",
+        "παροχές"
       ]
     },
     {
