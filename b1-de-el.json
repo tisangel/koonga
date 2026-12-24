@@ -1334,7 +1334,10 @@
       "topic": "household",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "λαβίδα",
+        "τανάλια"
+      ]
     },
     {
       "de": "Schraubenschlüssel",
@@ -1348,7 +1351,10 @@
       "altDe": [
         "Maulschlüssel"
       ],
-      "altEl": []
+      "altEl": [
+        "κλειδί",
+        "γερμανικό κλειδί"
+      ]
     },
     {
       "de": "Maßband",
