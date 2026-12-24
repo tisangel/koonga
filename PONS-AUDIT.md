@@ -373,3 +373,25 @@ PONS references:
 - [PONS: Pflaster](https://en.pons.com/translate/german-greek/pflastern)
 
 **Batch status:** 17 of the 100 unchecked headwords in this batch have exact bilingual PONS entries inspected. The remaining 83 are not marked verified. Search results that led only to spelling/monolingual entries, unrelated language pairs, or index listings were not counted as translation checks. No cookie-popup rejection is claimed; this search interface does not provide reliable popup interaction.
+
+
+## Further PONS checks from the Jobangebot–Reiseziel batch (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS evidence | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Waggon | βαγόνι | PONS lists masculine *Waggon* as *βαγόνι* (neuter). | Confirmed existing translation. |
+| Everyday B1 | Monatskarte | κάρτα απεριορίστων διαδρομών | PONS lists feminine *Monatskarte* as *μηνιαία κάρτα*. | Keep the existing transit-pass gloss and add the direct equivalent *μηνιαία κάρτα*. |
+| Everyday B1 | Fahrkartenschalter | εκδοτήριο εισιτηρίων | PONS lists masculine *Fahrkartenschalter* as *θυρίδα πώλησης εισιτηρίων*. | Keep the natural existing gloss and add the more literal PONS equivalent. |
+| Everyday B1 | Terminal | αεροσταθμός | PONS aviation sense gives *αεροσταθμός (επιβατών)*; the computing sense is *τερματικό*. | Confirmed existing aviation-context translation. |
+| Everyday B1 | erste Klasse | πρώτη θέση | PONS phrase *erste Klasse fahren* is translated as *ταξιδεύω με εισιτήριο πρώτης θέσης*. | Confirms the existing travel-context gloss. |
+| Everyday B1 | Bordkarte | κάρτα επιβίβασης | PONS Greek–German OpenDict entry *κάρτα επιβίβασης* maps to *Bordkarte* (feminine). | Confirms existing translation. |
+
+PONS references:
+- [PONS: Waggon](https://en.pons.com/translate/german-greek/Waggon)
+- [PONS: Monatskarte](https://en.pons.com/translate/german-greek/Monatskarte)
+- [PONS: Fahrkartenschalter](https://en.pons.com/translate/german-greek/Fahrkartenschalter)
+- [PONS: Terminal](https://en.pons.com/translate/german-greek/Terminal)
+- [PONS: erste Klasse](https://en.pons.com/translate/german-greek/klasse)
+- [PONS: Bordkarte](https://en.pons.com/translate/german-greek/%CE%BA%CE%AC%CF%81%CF%84%CE%B1)
+
+**Updated batch status:** 23 of 100 headwords have exact bilingual PONS entries inspected. The remaining 77 are not marked verified. Entries found only in monolingual spelling pages, unrelated language pairs, or dictionary index listings were not counted.
