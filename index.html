@@ -173,17 +173,18 @@ function begin(cards,label){
  ]);
  const shuffle=a=>a.sort(()=>Math.random()-.5);
  shuffle(regular);shuffle(gaps);
- queue=[];let lastId=null,gapRun=0;
+ queue=[];let lastId=null;
  const takeDifferent=(list)=>{
   let at=list.findIndex(t=>t.id!==lastId);
   if(at<0)at=0;
-  return list.splice(at,1)[0];
+  const task=list.splice(at,1)[0];lastId=task.id;return task;
  };
- while(regular.length||gaps.length){
-  const forceRegular=gapRun>=2&&regular.length>0;
-  const chooseGap=gaps.length>0&&(forceRegular?false:!regular.length||Math.random()<gaps.length/(gaps.length+regular.length));
-  const task=takeDifferent(chooseGap?gaps:regular);
-  queue.push(task);lastId=task.id;gapRun=chooseGap?gapRun+1:0;
+ // Two randomly ordered gap prompts, then one non-gap prompt: every card gets
+ // both gap directions, but the session never becomes one uninterrupted gap drill.
+ while(regular.length){
+  queue.push(takeDifferent(gaps));
+  queue.push(takeDifferent(gaps));
+  queue.push(takeDifferent(regular));
  }
  index=0;flipped=false;answered=false;
  document.getElementById('studyDeck').textContent=label;
