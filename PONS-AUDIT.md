@@ -64,3 +64,5 @@ The checks above are individually inspected PONS entries. They do **not** consti
 | Everyday B1 | Arbeitsplatz (der), plural Arbeitsplätze | χώρος εργασίας | PONS distinguishes *χώρος εργασίας* (workplace/site) and *θέση εργασίας* (job position). | Kept current site/workplace sense; added *θέση εργασίας* as an accepted alternative. |
 
 References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griechisch/Mutterschutz); [PONS: Konferenz](https://de.pons.com/übersetzung/deutsch-griechisch/Konferenz); [PONS: Arbeitsplatz](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeitsplätze).
+
+| Everyday B1 | Geschäftsreise (die), plural Geschäftsreisen | επαγγελματικό ταξίδι | PONS lists *Geschäftsreise* (feminine, plural *-n*) as *επαγγελματικό ταξίδι*. | Keep translation and noun metadata. |
