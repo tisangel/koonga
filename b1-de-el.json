@@ -9470,6 +9470,546 @@
       "exampleEl": "Αγόρασε ένα κιτ μοντελισμού ενός παλιού αεροπλάνου.",
       "topic": "hobbies",
       "pos": "noun"
+    },
+    {
+      "de": "Fußball",
+      "article": "der",
+      "plural": "",
+      "el": "ποδόσφαιρο",
+      "exampleDe": "Viele Kinder in Europa spielen gern Fußball.",
+      "exampleEl": "Πολλά παιδιά στην Ευρώπη αγαπούν να παίζουν ποδόσφαιρο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Basketball",
+      "article": "der",
+      "plural": "",
+      "el": "μπάσκετ",
+      "exampleDe": "Er ist sehr groß und spielt Basketball.",
+      "exampleEl": "Είναι πολύ ψηλός και παίζει μπάσκετ.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Volleyball",
+      "article": "der",
+      "plural": "",
+      "el": "βόλεϊ",
+      "exampleDe": "Wir haben am Strand Volleyball gespielt.",
+      "exampleEl": "Παίξαμε βόλεϊ στην παραλία.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Tennis",
+      "article": "das",
+      "plural": "",
+      "el": "τένις",
+      "exampleDe": "Willst du am Wochenende Tennis spielen?",
+      "exampleEl": "Θέλεις να παίξουμε τένις αυτό το Σαββατοκύριακο;",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Tischtennis",
+      "article": "das",
+      "plural": "",
+      "el": "πινγκ πονγκ",
+      "exampleDe": "Wir spielen im Keller oft Tischtennis.",
+      "exampleEl": "Έχουμε τραπέζι του πινγκ πονγκ στο υπόγειο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Handball",
+      "article": "der",
+      "plural": "",
+      "el": "χάντμπολ",
+      "exampleDe": "Handball ist in vielen europäischen Ländern beliebt.",
+      "exampleEl": "Το χάντμπολ είναι δημοφιλές σε πολλές ευρωπαϊκές χώρες.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Eishockey",
+      "article": "das",
+      "plural": "",
+      "el": "χόκεϊ επί πάγου",
+      "exampleDe": "Eishockey ist in Kanada sehr beliebt.",
+      "exampleEl": "Το χόκεϊ επί πάγου είναι πολύ δημοφιλές στον Καναδά.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Golf",
+      "article": "das",
+      "plural": "",
+      "el": "γκολφ",
+      "exampleDe": "Mein Vater spielt sonntags Golf.",
+      "exampleEl": "Ο πατέρας μου παίζει γκολφ τις Κυριακές.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Boxen",
+      "article": "das",
+      "plural": "",
+      "el": "πυγμαχία",
+      "exampleDe": "Er hat mit zwölf mit dem Boxen angefangen.",
+      "exampleEl": "Άρχισε πυγμαχία όταν ήταν δώδεκα χρονών.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Ringen",
+      "article": "das",
+      "plural": "",
+      "el": "πάλη",
+      "exampleDe": "In der Schule war er in der Mannschaft für Ringen.",
+      "exampleEl": "Ήταν στην ομάδα πάλης στο λύκειο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Kampfsport",
+      "article": "der",
+      "plural": "Kampfsportarten",
+      "el": "πολεμικές τέχνες",
+      "exampleDe": "Sie betreibt seit fünf Jahren Kampfsport.",
+      "exampleEl": "Σπουδάζει πολεμικές τέχνες εδώ και πέντε χρόνια.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Leichtathletik",
+      "article": "die",
+      "plural": "",
+      "el": "στίβος",
+      "exampleDe": "Sie gehört zum Team für Leichtathletik.",
+      "exampleEl": "Είναι στην ομάδα στίβου.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Marathon",
+      "article": "der",
+      "plural": "Marathons",
+      "el": "μαραθώνιος",
+      "exampleDe": "Er ist letztes Jahr seinen ersten Marathon gelaufen.",
+      "exampleEl": "Έτρεξε τον πρώτο του μαραθώνιο πέρσι.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Radsport",
+      "article": "der",
+      "plural": "",
+      "el": "ποδηλασία",
+      "exampleDe": "Radfahren ist gutes Training.",
+      "exampleEl": "Η ποδηλασία είναι καλή άσκηση.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Skifahren",
+      "article": "das",
+      "plural": "",
+      "el": "σκι",
+      "exampleDe": "Wir gehen jeden Winter in den Bergen skifahren.",
+      "exampleEl": "Τον χειμώνα πηγαίνουμε για σκι στο βουνό.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Snowboarden",
+      "article": "das",
+      "plural": "",
+      "el": "σνόουμπορντ",
+      "exampleDe": "Er hat letzten Winter Snowboarden gelernt.",
+      "exampleEl": "Έμαθε σνόουμπορντ τον περασμένο χειμώνα.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Eislaufen",
+      "article": "das",
+      "plural": "",
+      "el": "πατινάζ στον πάγο",
+      "exampleDe": "Wir waren auf dem zugefrorenen See eislaufen.",
+      "exampleEl": "Πήγαμε για πατινάζ στον πάγο στην παγωμένη λίμνη.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Surfen",
+      "article": "das",
+      "plural": "",
+      "el": "σέρφινγκ",
+      "exampleDe": "Er geht jeden Morgen vor der Arbeit surfen.",
+      "exampleEl": "Κάνει σέρφινγκ κάθε πρωί πριν από τη δουλειά.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Segeln",
+      "article": "das",
+      "plural": "",
+      "el": "ιστιοπλοΐα",
+      "exampleDe": "Wir waren letztes Wochenende auf dem See segeln.",
+      "exampleEl": "Πήγαμε για ιστιοπλοΐα στη λίμνη το περασμένο Σαββατοκύριακο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Rudern",
+      "article": "das",
+      "plural": "",
+      "el": "κωπηλασία",
+      "exampleDe": "Rudern ist ein gutes Training für den Rücken.",
+      "exampleEl": "Η κωπηλασία είναι ωραία άσκηση για την πλάτη.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Yoga",
+      "article": "das",
+      "plural": "",
+      "el": "γιόγκα",
+      "exampleDe": "Ich mache jeden Morgen Yoga.",
+      "exampleEl": "Κάνω γιόγκα κάθε πρωί.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Fitness",
+      "article": "die",
+      "plural": "",
+      "el": "φυσική κατάσταση",
+      "exampleDe": "Sie arbeitet hart an ihrer Fitness.",
+      "exampleEl": "Δουλεύει σκληρά για τη φυσική της κατάσταση.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Turnen",
+      "article": "das",
+      "plural": "",
+      "el": "γυμναστική",
+      "exampleDe": "Sie macht seit ihrem fünften Lebensjahr Turnen.",
+      "exampleEl": "Κάνει γυμναστική από πέντε χρονών.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Schiedsrichter",
+      "article": "der",
+      "plural": "Schiedsrichter",
+      "el": "διαιτητής",
+      "exampleDe": "Der Schiedsrichter pfiff.",
+      "exampleEl": "Ο διαιτητής σφύριξε.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Meisterschaft",
+      "article": "die",
+      "plural": "Meisterschaften",
+      "el": "πρωτάθλημα",
+      "exampleDe": "Unsere Mannschaft hat dieses Jahr die Meisterschaft gewonnen.",
+      "exampleEl": "Η ομάδα μας κέρδισε το πρωτάθλημα φέτος.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Turnier",
+      "article": "das",
+      "plural": "Turniere",
+      "el": "τουρνουά",
+      "exampleDe": "Am Wochenende findet in der Stadt ein Turnier im Schach statt.",
+      "exampleEl": "Αυτό το Σαββατοκύριακο γίνεται τουρνουά σκακιού στην πόλη.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Liga",
+      "article": "die",
+      "plural": "Ligen",
+      "el": "λίγκα",
+      "exampleDe": "Unsere Mannschaft ist Erster der Liga.",
+      "exampleEl": "Η ομάδα μας είναι πρώτη στη λίγκα.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Olympische Spiele",
+      "article": "die",
+      "plural": "",
+      "el": "Ολυμπιακοί Αγώνες",
+      "exampleDe": "Die Olympischen Spiele finden alle vier Jahre statt.",
+      "exampleEl": "Οι Ολυμπιακοί Αγώνες γίνονται κάθε τέσσερα χρόνια.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Medaille",
+      "article": "die",
+      "plural": "Medaillen",
+      "el": "μετάλλιο",
+      "exampleDe": "Sie hat im Schwimmen eine goldene Medaille gewonnen.",
+      "exampleEl": "Κέρδισε χρυσό μετάλλιο στην κολύμβηση.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Unentschieden",
+      "article": "das",
+      "plural": "Unentschieden",
+      "el": "ισοπαλία",
+      "exampleDe": "Das Spiel endete mit einem Unentschieden.",
+      "exampleEl": "Το παιχνίδι έληξε με ισοπαλία.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Halbzeit",
+      "article": "die",
+      "plural": "Halbzeiten",
+      "el": "ημίχρονο",
+      "exampleDe": "Zur Halbzeit stand es 1:0.",
+      "exampleEl": "Το σκορ ήταν 1–0 στο ημίχρονο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Elfmeter",
+      "article": "der",
+      "plural": "Elfmeter",
+      "el": "πέναλτι",
+      "exampleDe": "Er hat per Elfmeter getroffen.",
+      "exampleEl": "Σκόραρε με πέναλτι.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Foul",
+      "article": "das",
+      "plural": "Fouls",
+      "el": "φάουλ",
+      "exampleDe": "Der Schiedsrichter pfiff ein Foul.",
+      "exampleEl": "Ο διαιτητής σφύριξε φάουλ.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "passen",
+      "article": "",
+      "plural": "",
+      "el": "πασάρω",
+      "exampleDe": "Pass den Ball zu mir!",
+      "exampleEl": "Πάσαρε την μπάλα σε μένα!",
+      "topic": "sports",
+      "pos": "verb"
+    },
+    {
+      "de": "Netz",
+      "article": "das",
+      "plural": "Netze",
+      "el": "δίχτυ",
+      "exampleDe": "Der Ball traf das Netz.",
+      "exampleEl": "Η μπάλα χτύπησε στο δίχτυ.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Schläger",
+      "article": "der",
+      "plural": "Schläger",
+      "el": "ρακέτα",
+      "exampleDe": "Ich habe mir einen neuen Schläger gekauft.",
+      "exampleEl": "Αγόρασα μια καινούρια ρακέτα τένις.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Spielfeld",
+      "article": "das",
+      "plural": "Spielfelder",
+      "el": "γήπεδο",
+      "exampleDe": "Die Spieler liefen auf das Spielfeld.",
+      "exampleEl": "Οι παίκτες έτρεξαν στο γήπεδο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Court",
+      "article": "der",
+      "plural": "Courts",
+      "el": "γήπεδο",
+      "exampleDe": "Wir haben für zwei Stunden einen Court zum Tennisspielen gebucht.",
+      "exampleEl": "Κλείσαμε ένα γήπεδο τένις για δύο ώρες.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Laufbahn",
+      "article": "die",
+      "plural": "Laufbahnen",
+      "el": "στίβος",
+      "exampleDe": "Sie lief vier Runden auf der Laufbahn.",
+      "exampleEl": "Έτρεξε τέσσερις γύρους γύρω από τον στίβο.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "sich aufwärmen",
+      "article": "",
+      "plural": "",
+      "el": "κάνω προθέρμανση",
+      "exampleDe": "Du solltest dich immer aufwärmen, bevor du läufst.",
+      "exampleEl": "Κάνε προθέρμανση πάντα πριν τρέξεις.",
+      "topic": "sports",
+      "pos": "verb"
+    },
+    {
+      "de": "dehnen",
+      "article": "",
+      "plural": "",
+      "el": "τεντώνω",
+      "exampleDe": "Dehn deine Beine, bevor du läufst.",
+      "exampleEl": "Τέντωσε τα πόδια σου πριν τρέξεις.",
+      "topic": "sports",
+      "pos": "verb"
+    },
+    {
+      "de": "fit",
+      "article": "",
+      "plural": "",
+      "el": "γυμνασμένος",
+      "exampleDe": "Er hält sich fit, indem er jeden Tag läuft.",
+      "exampleEl": "Παραμένει σε φόρμα τρέχοντας κάθε μέρα.",
+      "topic": "sports",
+      "pos": "adj"
+    },
+    {
+      "de": "Sportler",
+      "article": "der",
+      "plural": "Sportler",
+      "el": "αθλητής",
+      "exampleDe": "Sie ist eine professionelle Sportlerin.",
+      "exampleEl": "Είναι επαγγελματίας αθλητής.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Meister",
+      "article": "der",
+      "plural": "Meister",
+      "el": "πρωταθλητής",
+      "exampleDe": "Er ist zum dritten Mal deutscher Meister geworden.",
+      "exampleEl": "Είναι ο παγκόσμιος πρωταθλητής.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Rekord",
+      "article": "der",
+      "plural": "Rekorde",
+      "el": "ρεκόρ",
+      "exampleDe": "Er hat einen neuen Rekord über 100 Meter aufgestellt.",
+      "exampleEl": "Έσπασε το παγκόσμιο ρεκόρ στα 100 μέτρα.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Gegner",
+      "article": "der",
+      "plural": "Gegner",
+      "el": "αντίπαλος",
+      "exampleDe": "Unser Gegner war sehr stark.",
+      "exampleEl": "Ο αντίπαλος ήταν πολύ δυνατός.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Sieg",
+      "article": "der",
+      "plural": "Siege",
+      "el": "νίκη",
+      "exampleDe": "Die Mannschaft feierte ihren Sieg.",
+      "exampleEl": "Η ομάδα γιόρτασε τη νίκη της.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Niederlage",
+      "article": "die",
+      "plural": "Niederlagen",
+      "el": "ήττα",
+      "exampleDe": "Die Mannschaft akzeptierte ihre Niederlage.",
+      "exampleEl": "Η ομάδα δέχτηκε την ήττα της.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "besiegen",
+      "article": "",
+      "plural": "",
+      "el": "νικάω",
+      "exampleDe": "Wir haben sie mit drei zu eins besiegt.",
+      "exampleEl": "Τους νικήσαμε τρία-ένα.",
+      "topic": "sports",
+      "pos": "verb"
+    },
+    {
+      "de": "anfeuern",
+      "article": "",
+      "plural": "",
+      "el": "επευφημώ",
+      "exampleDe": "Die Fans wollen ihre Mannschaft anfeuern.",
+      "exampleEl": "Οι οπαδοί επευφημούν την ομάδα τους.",
+      "topic": "sports",
+      "pos": "verb"
+    },
+    {
+      "de": "Schwimmen",
+      "article": "das",
+      "plural": "",
+      "el": "κολύμπι",
+      "exampleDe": "Schwimmen ist gut für den ganzen Körper.",
+      "exampleEl": "Το κολύμπι κάνει καλό σε όλο το σώμα.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Laufen",
+      "article": "das",
+      "plural": "",
+      "el": "τρέξιμο",
+      "exampleDe": "Laufen hilft mir, den Kopf freizubekommen.",
+      "exampleEl": "Το τρέξιμο με βοηθά να καθαρίζω το μυαλό μου.",
+      "topic": "sports",
+      "pos": "noun"
+    },
+    {
+      "de": "Ski fahren",
+      "article": "",
+      "plural": "",
+      "el": "κάνω σκι",
+      "exampleDe": "Wir wollen jeden Winter in den Bergen Ski fahren.",
+      "exampleEl": "Κάνουμε σκι κάθε χειμώνα στα βουνά.",
+      "topic": "sports",
+      "pos": "verb"
+    },
+    {
+      "de": "Schlittschuh laufen",
+      "article": "",
+      "plural": "",
+      "el": "πατινάρω",
+      "exampleDe": "Die Kinder gehen auf dem zugefrorenen Teich Schlittschuh laufen.",
+      "exampleEl": "Τα παιδιά πατινάρουν στην παγωμένη λίμνη.",
+      "topic": "sports",
+      "pos": "verb"
     }
   ]
 }
