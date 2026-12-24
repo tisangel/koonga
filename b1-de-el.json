@@ -2065,7 +2065,9 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "οίδημα"
+        "οίδημα",
+        "διόγκωση",
+        "εξόγκωμα"
       ]
     },
     {
@@ -2468,13 +2470,15 @@
       "de": "Tropfen",
       "article": "der",
       "plural": "Tropfen",
-      "el": "σταγόνες",
+      "el": "σταγόνα",
       "exampleDe": "Gib drei Tropfen in jedes Ohr.",
       "exampleEl": "Βάλε τρεις σταγόνες σε κάθε αυτί.",
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "σταγόνες"
+      ]
     },
     {
       "de": "Salbe",
