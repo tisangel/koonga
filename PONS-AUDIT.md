@@ -138,3 +138,14 @@ References: [PONS: Bericht](https://de.pons.com/übersetzung/deutsch-griechisch/
 | Everyday B1 | Lebenslauf (der), plural Lebensläufe | PONS separates *βιογραφία* (life story) from *βιογραφικό σημείωμα* (job CV). | Confirmed that the app's *βιογραφικό* is correct for job application context. |
 
 References: [PONS: selbstständig](https://de.pons.com/übersetzung/deutsch-griechisch/selbst%C3%A4ndige); [PONS: Arbeit](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeit); [PONS: Lebenslauf](https://de.pons.com/übersetzung/deutsch-griechisch/Lebenslauf).
+
+## Housing and work headwords checked directly on PONS (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Praktikant (der), plural Praktikanten | PONS entry is *Praktikant(in)*, m(f), plural *-en*; *ασκούμενος* m / *ασκούμενη* f. | Kept masculine form and added *Praktikantin* as the feminine counterpart. |
+| Everyday B1 | Mieter (der) | PONS: masculine; *ενοικιαστής* and *ένοικος*. It has a separate feminine *Mieterin*. | Kept *ενοικιαστής* and added *ένοικος*. |
+| Everyday B1 | Nebenkosten (plural-only, neuter plural) | PONS: *Zusatzkosten* = *πρόσθετα έξοδα*; rental ancillary costs = *κοινόχρηστα*. | Corrected primary housing gloss to *κοινόχρηστα*; retained broader additional-cost meanings as alternatives. |
+| Everyday B1 | Zähler (der) | PONS: instrument sense *μετρητής*; mathematical sense *αριθμητής*. | Keep current household meter translation. |
+
+References: [PONS: Praktikant](https://de.pons.com/übersetzung/deutsch-griechisch/Praktikant); [PONS: Mieter](https://de.pons.com/übersetzung/deutsch-griechisch/Mieter); [PONS: Nebenkosten](https://de.pons.com/übersetzung/deutsch-griechisch/Nebenkosten); [PONS: Zähler](https://de.pons.com/übersetzung/deutsch-griechisch/Zähler).
