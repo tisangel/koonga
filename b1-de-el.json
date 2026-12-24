@@ -3540,6 +3540,356 @@
       "exampleEl": "Προσπάθησε να παρηγορήσει το παιδί που έκλαιγε.",
       "topic": "feelings",
       "pos": "verb"
+    },
+    {
+      "de": "Grundschule",
+      "article": "die",
+      "plural": "Grundschulen",
+      "el": "δημοτικό σχολείο",
+      "exampleDe": "Meine kleine Schwester geht in die Grundschule.",
+      "exampleEl": "Η μικρή μου αδερφή πηγαίνει στο δημοτικό σχολείο.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "weiterführende Schule",
+      "article": "die",
+      "plural": "weiterführende Schulen",
+      "el": "λύκειο",
+      "exampleDe": "Welche weiterführende Schule besuchst du?",
+      "exampleEl": "Παίζει μπάσκετ στην ομάδα του λυκείου.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Fakultät",
+      "article": "die",
+      "plural": "Fakultäten",
+      "el": "σχολή",
+      "exampleDe": "Sie arbeitet an der medizinischen Fakultät.",
+      "exampleEl": "Εργάζεται στην ιατρική σχολή.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Schüler",
+      "article": "der",
+      "plural": "Schüler",
+      "el": "μαθητής",
+      "exampleDe": "Jeder Schüler bekommt ein neues Buch.",
+      "exampleEl": "Κάθε μαθητής παίρνει ένα καινούργιο βιβλίο.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Mitschüler",
+      "article": "der",
+      "plural": "Mitschüler",
+      "el": "συμμαθητής",
+      "exampleDe": "Ein Mitschüler hat mir einen Stift geliehen.",
+      "exampleEl": "Ο συμμαθητής μου μού δάνεισε ένα στυλό.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Schulleiter",
+      "article": "der",
+      "plural": "Schulleiter",
+      "el": "διευθυντής",
+      "exampleDe": "Der Schulleiter sprach mit den Eltern.",
+      "exampleEl": "Ο διευθυντής μίλησε στους γονείς.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Professor",
+      "article": "der",
+      "plural": "Professoren",
+      "el": "καθηγητής",
+      "exampleDe": "Der Professor hielt eine interessante Vorlesung.",
+      "exampleEl": "Ο καθηγητής έκανε μια ενδιαφέρουσα διάλεξη.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Nachhilfelehrer",
+      "article": "der",
+      "plural": "Nachhilfelehrer",
+      "el": "ιδιαίτερος καθηγητής",
+      "exampleDe": "Ich habe einen Nachhilfelehrer für Mathe.",
+      "exampleEl": "Έχω ιδιαίτερο καθηγητή στα μαθηματικά.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Klassenzimmer",
+      "article": "das",
+      "plural": "Klassenzimmer",
+      "el": "αίθουσα διδασκαλίας",
+      "exampleDe": "Das Klassenzimmer war still.",
+      "exampleEl": "Η τάξη ήταν ήσυχη.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Tafel",
+      "article": "die",
+      "plural": "Tafeln",
+      "el": "μαυροπίνακας",
+      "exampleDe": "Die Lehrerin schrieb das Datum an die Tafel.",
+      "exampleEl": "Ο δάσκαλος έγραψε την ημερομηνία στον μαυροπίνακα.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Radiergummi",
+      "article": "der",
+      "plural": "Radiergummis",
+      "el": "γόμα",
+      "exampleDe": "Kann ich deinen Radiergummi leihen?",
+      "exampleEl": "Μπορώ να δανειστώ τη γόμα σου;",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Lineal",
+      "article": "das",
+      "plural": "Lineale",
+      "el": "χάρακας",
+      "exampleDe": "Zieh mit einem Lineal eine gerade Linie.",
+      "exampleEl": "Χρησιμοποίησε έναν χάρακα για να τραβήξεις μια ευθεία γραμμή.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Semester",
+      "article": "das",
+      "plural": "Semester",
+      "el": "εξάμηνο",
+      "exampleDe": "Das Semester beginnt im Oktober.",
+      "exampleEl": "Το χειμερινό εξάμηνο αρχίζει τον Σεπτέμβριο.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Schuljahr",
+      "article": "das",
+      "plural": "Schuljahre",
+      "el": "σχολική χρονιά",
+      "exampleDe": "Das Schuljahr endet im Juni.",
+      "exampleEl": "Η σχολική χρονιά τελειώνει τον Ιούνιο.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Einschreibung",
+      "article": "die",
+      "plural": "Einschreibungen",
+      "el": "εγγραφή",
+      "exampleDe": "Die Einschreibung für den Kurs beginnt am Montag.",
+      "exampleEl": "Η εγγραφή στο μάθημα ξεκινά τη Δευτέρα.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Studiengebühr",
+      "article": "die",
+      "plural": "Studiengebühren",
+      "el": "δίδακτρα",
+      "exampleDe": "Die Studiengebühren sind sehr hoch.",
+      "exampleEl": "Τα δίδακτρα είναι πολύ υψηλά.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Stipendium",
+      "article": "das",
+      "plural": "Stipendien",
+      "el": "υποτροφία",
+      "exampleDe": "Sie hat ein Stipendium für ein Studium in Kanada gewonnen.",
+      "exampleEl": "Κέρδισε μια υποτροφία για να σπουδάσει στον Καναδά.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Bachelor",
+      "article": "der",
+      "plural": "Bachelors",
+      "el": "πτυχίο",
+      "exampleDe": "Sie hat einen Bachelor in Biologie.",
+      "exampleEl": "Έχει πτυχίο στη βιολογία.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Master",
+      "article": "der",
+      "plural": "Master",
+      "el": "μεταπτυχιακό",
+      "exampleDe": "Er möchte einen Master in Wirtschaft machen.",
+      "exampleEl": "Θέλει να κάνει μεταπτυχιακό στα οικονομικά.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Promotion",
+      "article": "die",
+      "plural": "Promotionen",
+      "el": "διδακτορικό",
+      "exampleDe": "Sie arbeitet an ihrer Promotion in Chemie.",
+      "exampleEl": "Κάνει το διδακτορικό της στη χημεία.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Diplom",
+      "article": "das",
+      "plural": "Diplome",
+      "el": "δίπλωμα",
+      "exampleDe": "Sie hat ihr Diplom an die Wand gehängt.",
+      "exampleEl": "Κρέμασε το δίπλωμα στον τοίχο.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Zertifikat",
+      "article": "das",
+      "plural": "Zertifikate",
+      "el": "πιστοποιητικό",
+      "exampleDe": "Nach dem Kurs habe ich ein Zertifikat bekommen.",
+      "exampleEl": "Πήρα πιστοποιητικό μετά το μάθημα.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "abschließen",
+      "article": "",
+      "plural": "",
+      "el": "αποφοιτώ",
+      "exampleDe": "Ich werde nächsten Juni mein Studium abschließen.",
+      "exampleEl": "Θα αποφοιτήσω από το πανεπιστήμιο τον επόμενο Ιούνιο.",
+      "topic": "education",
+      "pos": "verb"
+    },
+    {
+      "de": "Abschlussarbeit",
+      "article": "die",
+      "plural": "Abschlussarbeiten",
+      "el": "διπλωματική εργασία",
+      "exampleDe": "Sie schreibt ihre Abschlussarbeit über den Klimawandel.",
+      "exampleEl": "Γράφει τη διπλωματική εργασία της για την κλιματική αλλαγή.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Aufsatz",
+      "article": "der",
+      "plural": "Aufsätze",
+      "el": "έκθεση",
+      "exampleDe": "Wir müssen als Hausaufgabe einen Aufsatz schreiben.",
+      "exampleEl": "Πρέπει να γράψουμε μια έκθεση για το σπίτι.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Geografie",
+      "article": "die",
+      "plural": "",
+      "el": "γεωγραφία",
+      "exampleDe": "Geografie ist mein Lieblingsfach.",
+      "exampleEl": "Η γεωγραφία είναι το αγαπημένο μου μάθημα.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Physik",
+      "article": "die",
+      "plural": "",
+      "el": "φυσική",
+      "exampleDe": "Physik erklärt, warum Dinge fallen.",
+      "exampleEl": "Η φυσική εξηγεί γιατί πέφτουν τα πράγματα.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Chemie",
+      "article": "die",
+      "plural": "",
+      "el": "χημεία",
+      "exampleDe": "In Chemie haben wir heute ein Experiment gemacht.",
+      "exampleEl": "Κάναμε ένα πείραμα στη χημεία σήμερα.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Biologie",
+      "article": "die",
+      "plural": "",
+      "el": "βιολογία",
+      "exampleDe": "In Biologie haben wir Zellen durchgenommen.",
+      "exampleEl": "Μελετήσαμε τα κύτταρα στο μάθημα της βιολογίας.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Literatur",
+      "article": "die",
+      "plural": "",
+      "el": "λογοτεχνία",
+      "exampleDe": "Sie studiert englische Literatur.",
+      "exampleEl": "Σπουδάζει αγγλική λογοτεχνία.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Sportunterricht",
+      "article": "der",
+      "plural": "",
+      "el": "γυμναστική",
+      "exampleDe": "Wir haben mittwochs Sportunterricht.",
+      "exampleEl": "Έχουμε γυμναστική κάθε Τετάρτη.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Informatik",
+      "article": "die",
+      "plural": "",
+      "el": "πληροφορική",
+      "exampleDe": "Sie studiert Informatik.",
+      "exampleEl": "Σπουδάζει πληροφορική στο κολέγιο.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Philosophie",
+      "article": "die",
+      "plural": "",
+      "el": "φιλοσοφία",
+      "exampleDe": "Er liest ein Buch über Philosophie.",
+      "exampleEl": "Διαβάζει ένα βιβλίο για τη φιλοσοφία.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Studentenwohnheim",
+      "article": "das",
+      "plural": "Studentenwohnheime",
+      "el": "φοιτητική εστία",
+      "exampleDe": "Ich wohne in einem Studentenwohnheim auf dem Campus.",
+      "exampleEl": "Μένω σε φοιτητική εστία στην πανεπιστημιούπολη.",
+      "topic": "education",
+      "pos": "noun"
+    },
+    {
+      "de": "Spickzettel",
+      "article": "der",
+      "plural": "Spickzettel",
+      "el": "σκονάκι",
+      "exampleDe": "Er hat einen Spickzettel im Ärmel versteckt.",
+      "exampleEl": "Έκρυψε ένα σκονάκι στο μανίκι του.",
+      "topic": "education",
+      "pos": "noun"
     }
   ]
 }
