@@ -1,5 +1,5 @@
 {
-  "attribution": "Adapted from Ankenning (https://github.com/xenohunter/ankenning), CC BY-SA 4.0.",
+  "attribution": "Vocabulary content adapted from Ankenning (https://github.com/xenohunter/ankenning), CC BY-SA 4.0. German and Greek forms, noun gender, plural forms and example sentences are drawn from its language and example files; duplicates against the existing 1,000-word core deck have been removed.",
   "entries": [
     {
       "de": "Lebenslauf",
@@ -54,7 +54,7 @@
     {
       "de": "Überstunden",
       "article": "die",
-      "plural": "",
+      "plural": "Überstunden",
       "el": "υπερωρία",
       "exampleDe": "Ich habe gestern zwei Überstunden gemacht.",
       "exampleEl": "Έκανα χθες δύο ώρες υπερωρία.",
@@ -304,7 +304,7 @@
     {
       "de": "Homeoffice",
       "article": "das",
-      "plural": "",
+      "plural": "Homeoffices",
       "el": "τηλεργασία",
       "exampleDe": "Das Homeoffice spart mir zwei Stunden Pendeln.",
       "exampleEl": "Η τηλεργασία μου γλιτώνει δύο ώρες μετακίνησης.",
@@ -354,7 +354,7 @@
     {
       "de": "Nebenkosten",
       "article": "die",
-      "plural": "",
+      "plural": "Nebenkosten",
       "el": "παροχές",
       "exampleDe": "Sind die Nebenkosten in der Miete enthalten?",
       "exampleEl": "Συμπεριλαμβάνονται οι παροχές στο ενοίκιο;",
@@ -524,7 +524,7 @@
     {
       "de": "Wohnraum",
       "article": "der",
-      "plural": "",
+      "plural": "Wohnräume",
       "el": "στέγαση",
       "exampleDe": "Wohnraum ist in dieser Stadt sehr teuer.",
       "exampleEl": "Η στέγαση είναι πολύ ακριβή σε αυτή την πόλη.",
@@ -1384,7 +1384,7 @@
     {
       "de": "Zahnschmerzen",
       "article": "die",
-      "plural": "",
+      "plural": "Zahnschmerzen",
       "el": "πονόδοντος",
       "exampleDe": "Wegen meiner Zahnschmerzen konnte ich nicht schlafen.",
       "exampleEl": "Δεν μπορούσα να κοιμηθώ από τον πονόδοντο.",
@@ -1394,7 +1394,7 @@
     {
       "de": "Bauchschmerzen",
       "article": "die",
-      "plural": "",
+      "plural": "Bauchschmerzen",
       "el": "στομαχόπονος",
       "exampleDe": "Ich habe Bauchschmerzen, weil ich zu viel gegessen habe.",
       "exampleEl": "Έχω στομαχόπονο επειδή έφαγα πολύ.",
@@ -1404,7 +1404,7 @@
     {
       "de": "Halsschmerzen",
       "article": "die",
-      "plural": "",
+      "plural": "Halsschmerzen",
       "el": "πονόλαιμος",
       "exampleDe": "Ich habe Halsschmerzen und Husten.",
       "exampleEl": "Έχω πονόλαιμο και βήχα.",
@@ -1994,7 +1994,7 @@
     {
       "de": "Kontaktlinsen",
       "article": "die",
-      "plural": "",
+      "plural": "Kontaktlinsen",
       "el": "φακοί επαφής",
       "exampleDe": "Ich trage Kontaktlinsen statt einer Brille.",
       "exampleEl": "Φοράω φακούς επαφής αντί για γυαλιά.",
@@ -2014,7 +2014,7 @@
     {
       "de": "Krücken",
       "article": "die",
-      "plural": "",
+      "plural": "Krücken",
       "el": "πατερίτσες",
       "exampleDe": "Nach dem Unfall ging er an Krücken.",
       "exampleEl": "Περπατούσε με πατερίτσες μετά το ατύχημα.",
@@ -2154,7 +2154,7 @@
     {
       "de": "erste Klasse",
       "article": "die",
-      "plural": "",
+      "plural": "erste Klassen",
       "el": "πρώτη θέση",
       "exampleDe": "Wir sind in der ersten Klasse gereist.",
       "exampleEl": "Ταξιδέψαμε στην πρώτη θέση.",
@@ -2424,7 +2424,7 @@
     {
       "de": "Jetlag",
       "article": "der",
-      "plural": "",
+      "plural": "Jetlags",
       "el": "τζετ λαγκ",
       "exampleDe": "Ich hatte nach der Reise einen schlimmen Jetlag.",
       "exampleEl": "Είχα φοβερό τζετ λαγκ μετά το ταξίδι.",
@@ -2574,7 +2574,7 @@
     {
       "de": "Öffnungszeiten",
       "article": "die",
-      "plural": "",
+      "plural": "Öffnungszeiten",
       "el": "ωράριο λειτουργίας",
       "exampleDe": "Wie sind die Öffnungszeiten am Sonntag?",
       "exampleEl": "Ποιο είναι το ωράριο λειτουργίας την Κυριακή;",
@@ -2634,7 +2634,7 @@
     {
       "de": "Shorts",
       "article": "die",
-      "plural": "",
+      "plural": "Shorts",
       "el": "σορτς",
       "exampleDe": "Es ist heiß, deshalb trage ich Shorts.",
       "exampleEl": "Κάνει ζέστη, γι' αυτό φοράω σορτς.",
@@ -2684,7 +2684,7 @@
     {
       "de": "Hausschuhe",
       "article": "die",
-      "plural": "",
+      "plural": "Hausschuhe",
       "el": "παντόφλες",
       "exampleDe": "Zieh deine Schuhe aus und die Hausschuhe an.",
       "exampleEl": "Βγάλε τα παπούτσια σου και φόρεσε παντόφλες.",
@@ -2694,7 +2694,7 @@
     {
       "de": "Sandalen",
       "article": "die",
-      "plural": "",
+      "plural": "Sandalen",
       "el": "σανδάλια",
       "exampleDe": "Im Sommer trage ich Sandalen.",
       "exampleEl": "Το καλοκαίρι φοράω σανδάλια.",
@@ -2784,7 +2784,7 @@
     {
       "de": "Ohrringe",
       "article": "die",
-      "plural": "",
+      "plural": "Ohrringe",
       "el": "σκουλαρίκια",
       "exampleDe": "Sie trug kleine goldene Ohrringe.",
       "exampleEl": "Φορούσε μικρά χρυσά σκουλαρίκια.",
@@ -2842,32 +2842,12 @@
       "pos": "noun"
     },
     {
-      "de": "klein",
-      "article": "",
-      "plural": "",
-      "el": "μικρός",
-      "exampleDe": "Haben Sie dieses Hemd in Größe S?",
-      "exampleEl": "Έχετε αυτό το πουκάμισο σε μικρό;",
-      "topic": "shopping",
-      "pos": "adj"
-    },
-    {
       "de": "mittelgroß",
       "article": "",
       "plural": "",
       "el": "μεσαίος",
       "exampleDe": "Ich brauche M in Blau.",
       "exampleEl": "Χρειάζομαι ένα μεσαίο σε μπλε.",
-      "topic": "shopping",
-      "pos": "adj"
-    },
-    {
-      "de": "groß",
-      "article": "",
-      "plural": "",
-      "el": "μεγάλος",
-      "exampleDe": "Er trägt bei dieser Marke L.",
-      "exampleEl": "Φοράει μεγάλο σε αυτή τη μάρκα.",
       "topic": "shopping",
       "pos": "adj"
     },
@@ -2894,7 +2874,7 @@
     {
       "de": "Großeltern",
       "article": "die",
-      "plural": "",
+      "plural": "Großeltern",
       "el": "παππούδες",
       "exampleDe": "Meine Großeltern wohnen in der Nähe des Meeres.",
       "exampleEl": "Οι παππούδες μου ζουν κοντά στη θάλασσα.",
@@ -3134,7 +3114,7 @@
     {
       "de": "Freude",
       "article": "die",
-      "plural": "",
+      "plural": "Freuden",
       "el": "χαρά",
       "exampleDe": "Die Kinder schrien vor Freude, als sie den Schnee sahen.",
       "exampleEl": "Τα παιδιά φώναξαν από χαρά όταν είδαν το χιόνι.",
@@ -3174,20 +3154,10 @@
     {
       "de": "Schuld",
       "article": "die",
-      "plural": "",
+      "plural": "Schulden",
       "el": "ενοχή",
       "exampleDe": "Nachdem ich ihren Geburtstag vergessen hatte, plagte mich die Schuld.",
       "exampleEl": "Ένιωσα μεγάλη ενοχή όταν ξέχασα τα γενέθλιά της.",
-      "topic": "feelings",
-      "pos": "noun"
-    },
-    {
-      "de": "Stolz",
-      "article": "der",
-      "plural": "",
-      "el": "περηφάνια",
-      "exampleDe": "Er sah seine Tochter voller Stolz an.",
-      "exampleEl": "Κοίταξε την κόρη του με περηφάνια.",
       "topic": "feelings",
       "pos": "noun"
     },
@@ -3222,16 +3192,6 @@
       "pos": "noun"
     },
     {
-      "de": "wütend",
-      "article": "",
-      "plural": "",
-      "el": "έξαλλος",
-      "exampleDe": "Mein Vater war wütend, als er das kaputte Fenster sah.",
-      "exampleEl": "Ο πατέρας μου ήταν έξαλλος όταν είδε το σπασμένο τζάμι.",
-      "topic": "feelings",
-      "pos": "adj"
-    },
-    {
       "de": "fröhlich",
       "article": "",
       "plural": "",
@@ -3248,26 +3208,6 @@
       "el": "καταθλιπτικός",
       "exampleDe": "Er war deprimiert, nachdem er seine Arbeit verloren hatte.",
       "exampleEl": "Ένιωσε καταθλιπτικός αφού έχασε τη δουλειά του.",
-      "topic": "feelings",
-      "pos": "adj"
-    },
-    {
-      "de": "entspannt",
-      "article": "",
-      "plural": "",
-      "el": "χαλαρός",
-      "exampleDe": "Im Urlaub fühle ich mich sehr entspannt.",
-      "exampleEl": "Νιώθω πολύ χαλαρός στις διακοπές.",
-      "topic": "feelings",
-      "pos": "adj"
-    },
-    {
-      "de": "gestresst",
-      "article": "",
-      "plural": "",
-      "el": "αγχωμένος",
-      "exampleDe": "Ich bin wegen der Prüfungen gestresst.",
-      "exampleEl": "Είμαι αγχωμένος εξαιτίας των εξετάσεων.",
       "topic": "feelings",
       "pos": "adj"
     },
@@ -3392,16 +3332,6 @@
       "pos": "adj"
     },
     {
-      "de": "verantwortlich",
-      "article": "",
-      "plural": "",
-      "el": "υπεύθυνος",
-      "exampleDe": "Sie ist eine sehr verantwortungsbewusste Schülerin.",
-      "exampleEl": "Είναι μια πολύ υπεύθυνη μαθήτρια.",
-      "topic": "feelings",
-      "pos": "adj"
-    },
-    {
       "de": "zuverlässig",
       "article": "",
       "plural": "",
@@ -3418,16 +3348,6 @@
       "el": "φιλόδοξος",
       "exampleDe": "Sie ist eine junge, ehrgeizige Anwältin.",
       "exampleEl": "Είναι μια νέα και φιλόδοξη δικηγόρος.",
-      "topic": "feelings",
-      "pos": "adj"
-    },
-    {
-      "de": "bescheiden",
-      "article": "",
-      "plural": "",
-      "el": "σεμνός",
-      "exampleDe": "Er ist sehr bescheiden, was seinen Erfolg angeht.",
-      "exampleEl": "Είναι πολύ σεμνός για την επιτυχία του.",
       "topic": "feelings",
       "pos": "adj"
     },
@@ -3834,7 +3754,7 @@
     {
       "de": "Literatur",
       "article": "die",
-      "plural": "",
+      "plural": "Literaturen",
       "el": "λογοτεχνία",
       "exampleDe": "Sie studiert englische Literatur.",
       "exampleEl": "Σπουδάζει αγγλική λογοτεχνία.",
@@ -3864,7 +3784,7 @@
     {
       "de": "Philosophie",
       "article": "die",
-      "plural": "",
+      "plural": "Philosophien",
       "el": "φιλοσοφία",
       "exampleDe": "Er liest ein Buch über Philosophie.",
       "exampleEl": "Διαβάζει ένα βιβλίο για τη φιλοσοφία.",
@@ -4174,7 +4094,7 @@
     {
       "de": "Künstliche Intelligenz",
       "article": "die",
-      "plural": "",
+      "plural": "Künstliche Intelligenzen",
       "el": "τεχνητή νοημοσύνη",
       "exampleDe": "Künstliche Intelligenz kann Sprachen schnell übersetzen.",
       "exampleEl": "Η τεχνητή νοημοσύνη μπορεί να μεταφράζει γλώσσες γρήγορα.",
@@ -4824,7 +4744,7 @@
     {
       "de": "Ersparnisse",
       "article": "die",
-      "plural": "",
+      "plural": "Ersparnisse",
       "el": "οικονομίες",
       "exampleDe": "Ich halte meine Ersparnisse auf einem eigenen Konto.",
       "exampleEl": "Κρατάω τις οικονομίες μου σε ξεχωριστό λογαριασμό.",
@@ -4944,7 +4864,7 @@
     {
       "de": "Aktien",
       "article": "die",
-      "plural": "",
+      "plural": "Aktien",
       "el": "μετοχές",
       "exampleDe": "Er hat Aktien eines Technologieunternehmens gekauft.",
       "exampleEl": "Αγόρασε μετοχές σε μια εταιρεία τεχνολογίας.",
@@ -4954,7 +4874,7 @@
     {
       "de": "Inflation",
       "article": "die",
-      "plural": "",
+      "plural": "Inflationen",
       "el": "πληθωρισμός",
       "exampleDe": "Die Inflation macht alles teurer.",
       "exampleEl": "Ο πληθωρισμός κάνει τα πάντα πιο ακριβά.",
@@ -4964,7 +4884,7 @@
     {
       "de": "Betrug",
       "article": "der",
-      "plural": "",
+      "plural": "Betrügereien",
       "el": "απάτη",
       "exampleDe": "Er musste wegen Betrugs ins Gefängnis.",
       "exampleEl": "Πήγε φυλακή για απάτη.",
@@ -5204,7 +5124,7 @@
     {
       "de": "mobile Daten",
       "article": "die",
-      "plural": "",
+      "plural": "mobile Daten",
       "el": "δεδομένα κινητής τηλεφωνίας",
       "exampleDe": "Mir sind heute die mobilen Daten ausgegangen.",
       "exampleEl": "Σήμερα τελείωσαν τα δεδομένα κινητής τηλεφωνίας μου.",
@@ -5824,7 +5744,7 @@
     {
       "de": "Erbsen",
       "article": "die",
-      "plural": "",
+      "plural": "Erbsen",
       "el": "αρακάς",
       "exampleDe": "Möchtest du Erbsen zu deinem Fisch?",
       "exampleEl": "Θα ήθελες λίγο αρακά με το ψάρι σου;",
@@ -5834,7 +5754,7 @@
     {
       "de": "Bohnen",
       "article": "die",
-      "plural": "",
+      "plural": "Bohnen",
       "el": "φασόλια",
       "exampleDe": "Zum Abendessen gab es Reis und Bohnen.",
       "exampleEl": "Φάγαμε ρύζι και φασόλια για βραδινό.",
@@ -5884,7 +5804,7 @@
     {
       "de": "Kräuter",
       "article": "die",
-      "plural": "",
+      "plural": "Kräuter",
       "el": "μυρωδικά",
       "exampleDe": "Ich ziehe Kräuter auf meiner Küchenfensterbank.",
       "exampleEl": "Καλλιεργώ μυρωδικά στο περβάζι της κουζίνας μου.",
@@ -5974,7 +5894,7 @@
     {
       "de": "Teigtaschen",
       "article": "die",
-      "plural": "",
+      "plural": "Teigtaschen",
       "el": "ντάμπλινγκς",
       "exampleDe": "Wir haben zum Feiertag Teigtaschen gemacht.",
       "exampleEl": "Φτιάξαμε ντάμπλινγκς για τις γιορτές.",
@@ -6164,7 +6084,7 @@
     {
       "de": "Meeresfrüchte",
       "article": "die",
-      "plural": "",
+      "plural": "Meeresfrüchte",
       "el": "θαλασσινά",
       "exampleDe": "Dieses Restaurant serviert frische Meeresfrüchte.",
       "exampleEl": "Αυτό το εστιατόριο σερβίρει φρέσκα θαλασσινά.",
@@ -6194,7 +6114,7 @@
     {
       "de": "Pommes frites",
       "article": "die",
-      "plural": "",
+      "plural": "Pommes frites",
       "el": "τηγανητές πατάτες",
       "exampleDe": "Möchten Sie Pommes frites dazu?",
       "exampleEl": "Θα θέλατε τηγανητές πατάτες μαζί;",
@@ -6752,16 +6672,6 @@
       "pos": "verb"
     },
     {
-      "de": "gekocht",
-      "article": "",
-      "plural": "",
-      "el": "μαγειρεμένος",
-      "exampleDe": "Das Hähnchen ist noch nicht gekocht.",
-      "exampleEl": "Το κοτόπουλο δεν είναι ακόμα μαγειρεμένο.",
-      "topic": "cooking",
-      "pos": "adj"
-    },
-    {
       "de": "knusprig",
       "article": "",
       "plural": "",
@@ -7172,26 +7082,6 @@
       "pos": "verb"
     },
     {
-      "de": "gültig",
-      "article": "",
-      "plural": "",
-      "el": "έγκυρος",
-      "exampleDe": "Dein Pass muss noch sechs Monate gültig sein.",
-      "exampleEl": "Το διαβατήριό σου πρέπει να είναι έγκυρο για έξι μήνες.",
-      "topic": "residence",
-      "pos": "adj"
-    },
-    {
-      "de": "ungültig",
-      "article": "",
-      "plural": "",
-      "el": "άκυρος",
-      "exampleDe": "Ohne Unterschrift ist das Formular ungültig.",
-      "exampleEl": "Το έντυπο είναι άκυρο χωρίς υπογραφή.",
-      "topic": "residence",
-      "pos": "adj"
-    },
-    {
       "de": "genehmigen",
       "article": "",
       "plural": "",
@@ -7314,7 +7204,7 @@
     {
       "de": "Asyl",
       "article": "das",
-      "plural": "",
+      "plural": "Asyle",
       "el": "άσυλο",
       "exampleDe": "Sie hat Asyl beantragt, nachdem der Krieg begonnen hatte.",
       "exampleEl": "Έκανε αίτηση για άσυλο όταν ξεκίνησε ο πόλεμος.",
@@ -7674,7 +7564,7 @@
     {
       "de": "Panik",
       "article": "die",
-      "plural": "",
+      "plural": "Panik",
       "el": "πανικός",
       "exampleDe": "Als der Feueralarm losging, brach Panik aus.",
       "exampleEl": "Επικράτησε πανικός όταν χτύπησε ο συναγερμός.",
@@ -8694,7 +8584,7 @@
     {
       "de": "Aussprache",
       "article": "die",
-      "plural": "",
+      "plural": "Aussprachen",
       "el": "προφορά",
       "exampleDe": "Deine Aussprache ist sehr deutlich.",
       "exampleEl": "Η προφορά σου είναι πολύ καθαρή.",
@@ -8734,7 +8624,7 @@
     {
       "de": "Singular",
       "article": "der",
-      "plural": "",
+      "plural": "Singulare",
       "el": "ενικός",
       "exampleDe": "„Kind“ ist die Form im Singular.",
       "exampleEl": "Το «παιδί» είναι στον ενικό αριθμό.",
@@ -8814,7 +8704,7 @@
     {
       "de": "Präsens",
       "article": "das",
-      "plural": "",
+      "plural": "Präsenzen",
       "el": "ενεστώτας",
       "exampleDe": "„Geht“ ist das Präsens von „gehen“ für „sie“.",
       "exampleEl": "Το «πηγαίνει» είναι ο ενεστώτας του «πηγαίνω» για το «αυτή».",
@@ -8954,7 +8844,7 @@
     {
       "de": "Slang",
       "article": "der",
-      "plural": "",
+      "plural": "Slangs",
       "el": "αργκό",
       "exampleDe": "Jugendliche benutzen oft viel Slang.",
       "exampleEl": "Οι έφηβοι χρησιμοποιούν συχνά πολλή αργκό.",
@@ -9080,26 +8970,6 @@
       "exampleEl": "Τα αγγλικά μου είναι σε μεσαίο επίπεδο.",
       "topic": "language-learning",
       "pos": "adj"
-    },
-    {
-      "de": "Lesen",
-      "article": "das",
-      "plural": "",
-      "el": "ανάγνωση",
-      "exampleDe": "Lesen hilft dir, neue Wörter zu lernen.",
-      "exampleEl": "Η ανάγνωση σε βοηθά να μάθεις νέες λέξεις.",
-      "topic": "language-learning",
-      "pos": "noun"
-    },
-    {
-      "de": "Schreiben",
-      "article": "das",
-      "plural": "",
-      "el": "γράψιμο",
-      "exampleDe": "Schreiben auf Englisch fällt mir schwer.",
-      "exampleEl": "Το γράψιμο στα αγγλικά είναι δύσκολο για μένα.",
-      "topic": "language-learning",
-      "pos": "noun"
     },
     {
       "de": "Hörverstehen",
@@ -9314,7 +9184,7 @@
     {
       "de": "Karaoke",
       "article": "das",
-      "plural": "",
+      "plural": "Karaokes",
       "el": "καραόκε",
       "exampleDe": "Am Freitag waren wir in einer Karaoke-Bar.",
       "exampleEl": "Τραγουδήσαμε σε ένα μπαρ με καραόκε την Παρασκευή.",
@@ -9384,7 +9254,7 @@
     {
       "de": "Freizeit",
       "article": "die",
-      "plural": "",
+      "plural": "Freizeiten",
       "el": "ελεύθερος χρόνος",
       "exampleDe": "Was machst du in deiner Freizeit?",
       "exampleEl": "Τι κάνεις στον ελεύθερο χρόνο σου;",
@@ -9474,7 +9344,7 @@
     {
       "de": "Fußball",
       "article": "der",
-      "plural": "",
+      "plural": "Fußbälle",
       "el": "ποδόσφαιρο",
       "exampleDe": "Viele Kinder in Europa spielen gern Fußball.",
       "exampleEl": "Πολλά παιδιά στην Ευρώπη αγαπούν να παίζουν ποδόσφαιρο.",
@@ -9484,7 +9354,7 @@
     {
       "de": "Basketball",
       "article": "der",
-      "plural": "",
+      "plural": "Basketbälle",
       "el": "μπάσκετ",
       "exampleDe": "Er ist sehr groß und spielt Basketball.",
       "exampleEl": "Είναι πολύ ψηλός και παίζει μπάσκετ.",
@@ -9494,7 +9364,7 @@
     {
       "de": "Volleyball",
       "article": "der",
-      "plural": "",
+      "plural": "Volleybälle",
       "el": "βόλεϊ",
       "exampleDe": "Wir haben am Strand Volleyball gespielt.",
       "exampleEl": "Παίξαμε βόλεϊ στην παραλία.",
@@ -9524,7 +9394,7 @@
     {
       "de": "Handball",
       "article": "der",
-      "plural": "",
+      "plural": "Handbälle",
       "el": "χάντμπολ",
       "exampleDe": "Handball ist in vielen europäischen Ländern beliebt.",
       "exampleEl": "Το χάντμπολ είναι δημοφιλές σε πολλές ευρωπαϊκές χώρες.",
@@ -9744,7 +9614,7 @@
     {
       "de": "Olympische Spiele",
       "article": "die",
-      "plural": "",
+      "plural": "Olympische Spiele",
       "el": "Ολυμπιακοί Αγώνες",
       "exampleDe": "Die Olympischen Spiele finden alle vier Jahre statt.",
       "exampleEl": "Οι Ολυμπιακοί Αγώνες γίνονται κάθε τέσσερα χρόνια.",
@@ -9882,16 +9752,6 @@
       "pos": "verb"
     },
     {
-      "de": "fit",
-      "article": "",
-      "plural": "",
-      "el": "γυμνασμένος",
-      "exampleDe": "Er hält sich fit, indem er jeden Tag läuft.",
-      "exampleEl": "Παραμένει σε φόρμα τρέχοντας κάθε μέρα.",
-      "topic": "sports",
-      "pos": "adj"
-    },
-    {
       "de": "Sportler",
       "article": "der",
       "plural": "Sportler",
@@ -9978,16 +9838,6 @@
       "el": "κολύμπι",
       "exampleDe": "Schwimmen ist gut für den ganzen Körper.",
       "exampleEl": "Το κολύμπι κάνει καλό σε όλο το σώμα.",
-      "topic": "sports",
-      "pos": "noun"
-    },
-    {
-      "de": "Laufen",
-      "article": "das",
-      "plural": "",
-      "el": "τρέξιμο",
-      "exampleDe": "Laufen hilft mir, den Kopf freizubekommen.",
-      "exampleEl": "Το τρέξιμο με βοηθά να καθαρίζω το μυαλό μου.",
       "topic": "sports",
       "pos": "noun"
     },
@@ -10148,336 +9998,6 @@
       "el": "ρυθμός",
       "exampleDe": "Ich mag den Rhythmus dieses Liedes.",
       "exampleEl": "Μου αρέσει ο ρυθμός αυτού του τραγουδιού.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Note",
-      "article": "die",
-      "plural": "Noten",
-      "el": "νότα",
-      "exampleDe": "Sie hat die falsche Note gespielt.",
-      "exampleEl": "Έπαιξε λάθος νότα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Akkord",
-      "article": "der",
-      "plural": "Akkorde",
-      "el": "συγχορδία",
-      "exampleDe": "Er hat drei Akkorde auf der Gitarre gelernt.",
-      "exampleEl": "Έμαθε τρεις συγχορδίες στην κιθάρα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Tonleiter",
-      "article": "die",
-      "plural": "Tonleitern",
-      "el": "μουσική κλίμακα",
-      "exampleDe": "Die Schüler üben jeden Morgen eine Tonleiter.",
-      "exampleEl": "Οι μαθητές εξασκούνται σε μια μουσική κλίμακα κάθε πρωί.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Liedtext",
-      "article": "der",
-      "plural": "Liedtexte",
-      "el": "στίχοι",
-      "exampleDe": "Ich verstehe den Liedtext dieses Liedes nicht.",
-      "exampleEl": "Δεν καταλαβαίνω τους στίχους αυτού του τραγουδιού.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Refrain",
-      "article": "der",
-      "plural": "Refrains",
-      "el": "ρεφρέν",
-      "exampleDe": "Alle sangen zusammen den Refrain.",
-      "exampleEl": "Όλοι τραγούδησαν μαζί το ρεφρέν.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Album",
-      "article": "das",
-      "plural": "Alben",
-      "el": "άλμπουμ",
-      "exampleDe": "Ihr neues Album erscheint nächsten Monat.",
-      "exampleEl": "Το νέο τους άλμπουμ κυκλοφορεί τον επόμενο μήνα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Band",
-      "article": "die",
-      "plural": "Bands",
-      "el": "συγκρότημα",
-      "exampleDe": "Meine Freunde und ich haben eine Band gegründet.",
-      "exampleEl": "Εγώ και οι φίλοι μου φτιάξαμε ένα συγκρότημα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Orchester",
-      "article": "das",
-      "plural": "Orchester",
-      "el": "ορχήστρα",
-      "exampleDe": "Das Orchester spielte zwei Stunden lang.",
-      "exampleEl": "Η ορχήστρα έπαιξε για δύο ώρες.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Chor",
-      "article": "der",
-      "plural": "Chöre",
-      "el": "χορωδία",
-      "exampleDe": "Sie singt im Chor der Kirche.",
-      "exampleEl": "Τραγουδά στη χορωδία της εκκλησίας.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Dirigent",
-      "article": "der",
-      "plural": "Dirigenten",
-      "el": "μαέστρος",
-      "exampleDe": "Der Dirigent hob die Hände, und die Musik begann.",
-      "exampleEl": "Ο μαέστρος σήκωσε τα χέρια του και η μουσική άρχισε.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Komponist",
-      "article": "der",
-      "plural": "Komponisten",
-      "el": "συνθέτης",
-      "exampleDe": "Mozart war ein berühmter Komponist.",
-      "exampleEl": "Ο Μότσαρτ ήταν διάσημος συνθέτης.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "DJ",
-      "article": "der",
-      "plural": "DJs",
-      "el": "ντι τζέι",
-      "exampleDe": "Der DJ spielte die ganze Nacht Lieder.",
-      "exampleEl": "Ο ντι τζέι έπαιζε τραγούδια όλη νύχτα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Bühne",
-      "article": "die",
-      "plural": "Bühnen",
-      "el": "σκηνή",
-      "exampleDe": "Die Sängerin ging auf die Bühne.",
-      "exampleEl": "Η τραγουδίστρια ανέβηκε στη σκηνή.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Publikum",
-      "article": "das",
-      "plural": "",
-      "el": "κοινό",
-      "exampleDe": "Das Publikum klatschte lange.",
-      "exampleEl": "Το κοινό χειροκρότησε για πολλή ώρα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Probe",
-      "article": "die",
-      "plural": "Proben",
-      "el": "πρόβα",
-      "exampleDe": "Morgen um fünf haben wir eine Probe.",
-      "exampleEl": "Αύριο στις πέντε έχουμε πρόβα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "komponieren",
-      "article": "",
-      "plural": "",
-      "el": "συνθέτω",
-      "exampleDe": "Er komponiert gern Lieder am Klavier.",
-      "exampleEl": "Του αρέσει να συνθέτει τραγούδια στο πιάνο.",
-      "topic": "music",
-      "pos": "verb"
-    },
-    {
-      "de": "stimmen",
-      "article": "",
-      "plural": "",
-      "el": "κουρδίζω",
-      "exampleDe": "Ich muss meine Gitarre vor dem Auftritt stimmen.",
-      "exampleEl": "Πρέπει να κουρδίσω την κιθάρα μου πριν από την παράσταση.",
-      "topic": "music",
-      "pos": "verb"
-    },
-    {
-      "de": "Noten",
-      "article": "die",
-      "plural": "",
-      "el": "παρτιτούρα",
-      "exampleDe": "Sie legte die Noten aufs Klavier.",
-      "exampleEl": "Έβαλε την παρτιτούρα πάνω στο πιάνο.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Genre",
-      "article": "das",
-      "plural": "Genres",
-      "el": "είδος",
-      "exampleDe": "Welches Genre gefällt dir am besten?",
-      "exampleEl": "Ποιο είδος σου αρέσει περισσότερο;",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "klassische Musik",
-      "article": "die",
-      "plural": "",
-      "el": "κλασική μουσική",
-      "exampleDe": "Meine Eltern lieben klassische Musik.",
-      "exampleEl": "Στους γονείς μου αρέσει η κλασική μουσική.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Popmusik",
-      "article": "die",
-      "plural": "",
-      "el": "ποπ μουσική",
-      "exampleDe": "Sie hört meistens Popmusik.",
-      "exampleEl": "Ακούει κυρίως ποπ μουσική.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Rockmusik",
-      "article": "die",
-      "plural": "",
-      "el": "ροκ μουσική",
-      "exampleDe": "Mein Bruder liebt Rockmusik.",
-      "exampleEl": "Ο αδελφός μου λατρεύει τη ροκ μουσική.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Jazz",
-      "article": "der",
-      "plural": "",
-      "el": "τζαζ",
-      "exampleDe": "Wir hörten Jazz in einem kleinen Café.",
-      "exampleEl": "Ακούσαμε τζαζ σε ένα μικρό καφέ.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Volksmusik",
-      "article": "die",
-      "plural": "",
-      "el": "παραδοσιακή μουσική",
-      "exampleDe": "Volksmusik erzählt oft alte Geschichten.",
-      "exampleEl": "Η παραδοσιακή μουσική λέει συχνά παλιές ιστορίες.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Hip-Hop",
-      "article": "der",
-      "plural": "",
-      "el": "χιπ χοπ",
-      "exampleDe": "Mein Cousin hört den ganzen Tag Hip-Hop.",
-      "exampleEl": "Ο ξάδελφός μου ακούει χιπ χοπ όλη μέρα.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "elektronische Musik",
-      "article": "die",
-      "plural": "",
-      "el": "ηλεκτρονική μουσική",
-      "exampleDe": "Er macht elektronische Musik auf seinem Computer.",
-      "exampleEl": "Φτιάχνει ηλεκτρονική μουσική στον υπολογιστή του.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Oper",
-      "article": "die",
-      "plural": "Opern",
-      "el": "όπερα",
-      "exampleDe": "Wir haben in Rom eine Oper gesehen.",
-      "exampleEl": "Είδαμε μια όπερα στη Ρώμη.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Musical",
-      "article": "das",
-      "plural": "Musicals",
-      "el": "μιούζικαλ",
-      "exampleDe": "Wir haben am Samstag ein Musical gesehen.",
-      "exampleEl": "Το Σάββατο πήγαμε να δούμε ένα μιούζικαλ.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Playlist",
-      "article": "die",
-      "plural": "Playlists",
-      "el": "λίστα αναπαραγωγής",
-      "exampleDe": "Ich habe eine neue Playlist für die Reise gemacht.",
-      "exampleEl": "Έφτιαξα μια νέα λίστα αναπαραγωγής για το ταξίδι.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "pfeifen",
-      "article": "",
-      "plural": "",
-      "el": "σφυρίζω",
-      "exampleDe": "Er pfeift gern bei der Arbeit.",
-      "exampleEl": "Του αρέσει να σφυρίζει όταν δουλεύει.",
-      "topic": "music",
-      "pos": "verb"
-    },
-    {
-      "de": "summen",
-      "article": "",
-      "plural": "",
-      "el": "σιγοτραγουδώ",
-      "exampleDe": "Sie summt gern beim Kochen.",
-      "exampleEl": "Της αρέσει να σιγοτραγουδά όταν μαγειρεύει.",
-      "topic": "music",
-      "pos": "verb"
-    },
-    {
-      "de": "Schallplatte",
-      "article": "die",
-      "plural": "Schallplatten",
-      "el": "δίσκος βινυλίου",
-      "exampleDe": "Mein Vater hat eine große Sammlung von Schallplatten.",
-      "exampleEl": "Ο πατέρας μου έχει μεγάλη συλλογή από δίσκους βινυλίου.",
-      "topic": "music",
-      "pos": "noun"
-    },
-    {
-      "de": "Instrument",
-      "article": "das",
-      "plural": "Instrumente",
-      "el": "όργανο",
-      "exampleDe": "Welches Instrument spielst du?",
-      "exampleEl": "Ποιο όργανο παίζεις;",
       "topic": "music",
       "pos": "noun"
     }
