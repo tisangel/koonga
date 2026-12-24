@@ -244,3 +244,15 @@ References: [PONS: Gehaltserhöhung](https://en.pons.com/translate/german-greek/
 | Everyday B1 | Sicherung | PONS: *ασφάλεια* (electrical fuse); f. | Keep fuse sense for household electricity. |
 | Everyday B1 | fegen | PONS: *σκουπίζω* (sweep); also *σαρώνω*. | Existing translation matches. |
 
+
+
+## Additional PONS lookups from the next unchecked batch (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | bügeln | PONS German–Greek entry: *σιδερώνω*. | Confirms the existing everyday verb translation. |
+| Everyday B1 | Präsentation (die) | PONS Greek–German entry for *παρουσίαση* maps to *Präsentation* (demonstration/presentation sense). | Confirms the existing translation for a presentation. |
+
+References: [PONS: bügeln](https://de.pons.com/übersetzung/deutsch-griechisch/bügeln); [PONS: παρουσίαση](https://de.pons.com/übersetzung/griechisch-deutsch/παρουσίαση).
+
+**Batch limitation:** The next 100 unchecked headwords were identified, but the available PONS search results in this pass exposed only these two exact, word-level entries. The remaining 98 are not marked verified.
