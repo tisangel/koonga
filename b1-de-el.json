@@ -1366,7 +1366,9 @@
       "topic": "household",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "μεζούρα"
+      ]
     },
     {
       "de": "Klebeband",
@@ -1528,7 +1530,9 @@
       "topic": "household",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "ηλεκτροτεχνίτης"
+      ]
     },
     {
       "de": "Handwerker",
@@ -1541,7 +1545,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "πολυτεχνίτης"
+        "πολυτεχνίτης",
+        "τεχνίτης"
       ]
     },
     {
@@ -1825,7 +1830,9 @@
       "altDe": [
         "Po"
       ],
-      "altEl": []
+      "altEl": [
+        "οπίσθια"
+      ]
     },
     {
       "de": "Lunge",
@@ -1838,7 +1845,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "πνευμόνι"
+        "πνευμόνι",
+        "πλεμόνι"
       ]
     },
     {
@@ -1944,7 +1952,7 @@
       "de": "Schnupfen",
       "article": "der",
       "plural": "",
-      "el": "καταρροή",
+      "el": "συνάχι",
       "exampleDe": "Das Baby ist erkältet und hat Schnupfen.",
       "exampleEl": "Το μωρό έχει κρυολόγημα και καταρροή.",
       "topic": "health",
@@ -1952,7 +1960,9 @@
       "altDe": [
         "laufende Nase"
       ],
-      "altEl": []
+      "altEl": [
+        "καταρροή"
+      ]
     },
     {
       "de": "niesen",
@@ -2052,7 +2062,9 @@
       "topic": "health",
       "pos": "verb",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "με τρώει"
+      ]
     },
     {
       "de": "Schwellung",
@@ -2065,7 +2077,9 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "οίδημα"
+        "οίδημα",
+        "διόγκωση",
+        "εξόγκωμα"
       ]
     },
     {
@@ -2081,7 +2095,8 @@
         "blauer Fleck"
       ],
       "altEl": [
-        "μώλωπας"
+        "μώλωπας",
+        "αιμάτωμα"
       ]
     },
     {
@@ -2094,7 +2109,9 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "τραύμα"
+      ]
     },
     {
       "de": "Verbrennung",
@@ -2201,7 +2218,8 @@
         "Hypertonie"
       ],
       "altEl": [
-        "υπέρταση"
+        "υπέρταση",
+        "υψηλή πίεση αίματος"
       ]
     },
     {
@@ -2318,7 +2336,9 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "κύηση"
+      ]
     },
     {
       "de": "Behinderung",
@@ -2468,13 +2488,15 @@
       "de": "Tropfen",
       "article": "der",
       "plural": "Tropfen",
-      "el": "σταγόνες",
+      "el": "σταγόνα",
       "exampleDe": "Gib drei Tropfen in jedes Ohr.",
       "exampleEl": "Βάλε τρεις σταγόνες σε κάθε αυτί.",
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "σταγόνες"
+      ]
     },
     {
       "de": "Salbe",
@@ -2564,7 +2586,11 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "χανζαπλάστ",
+        "τραυμαπλάστ",
+        "έμπλαστρο"
+      ]
     },
     {
       "de": "Thermometer",
@@ -2680,7 +2706,8 @@
         "Vorsorgeuntersuchung"
       ],
       "altEl": [
-        "τσεκάπ"
+        "τσεκάπ",
+        "τσεκ-απ"
       ]
     },
     {
@@ -2729,7 +2756,9 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "αναπηρική καρέκλα"
+      ]
     },
     {
       "de": "Krücken",
@@ -2743,7 +2772,9 @@
       "altDe": [
         "Gehstützen"
       ],
-      "altEl": []
+      "altEl": [
+        "δεκανίκια"
+      ]
     },
     {
       "de": "Patient",
@@ -2909,7 +2940,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "ταμείο"
+        "ταμείο",
+        "θυρίδα πώλησης εισιτηρίων"
       ]
     },
     {
@@ -2946,7 +2978,9 @@
       "topic": "transport",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "χειραποσκευές"
+      ]
     },
     {
       "de": "Check-in",
@@ -3183,7 +3217,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "κυβερνήτης"
+        "κυβερνήτης",
+        "πλοίαρχος"
       ]
     },
     {
@@ -3212,7 +3247,9 @@
       "altDe": [
         "Motorroller"
       ],
-      "altEl": []
+      "altEl": [
+        "βέσπα"
+      ]
     },
     {
       "de": "trampen",
@@ -3291,7 +3328,9 @@
       "topic": "transport",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "τζετ-λάγκ"
+      ]
     },
     {
       "de": "Sightseeing",
