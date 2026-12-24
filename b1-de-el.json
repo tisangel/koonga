@@ -310,6 +310,226 @@
       "exampleEl": "Η τηλεργασία μου γλιτώνει δύο ώρες μετακίνησης.",
       "topic": "work",
       "pos": "noun"
+    },
+    {
+      "de": "Vermieter",
+      "article": "der",
+      "plural": "Vermieter",
+      "el": "ιδιοκτήτης",
+      "exampleDe": "Unser Vermieter wohnt im Nachbarhaus.",
+      "exampleEl": "Ο ιδιοκτήτης μας μένει στην πολυκατοικία δίπλα.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Mieter",
+      "article": "der",
+      "plural": "Mieter",
+      "el": "ενοικιαστής",
+      "exampleDe": "Der neue Mieter zieht am Samstag ein.",
+      "exampleEl": "Ο νέος ενοικιαστής μπαίνει το Σάββατο.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Miete",
+      "article": "die",
+      "plural": "Mieten",
+      "el": "ενοίκιο",
+      "exampleDe": "Die Miete beträgt achthundert Euro im Monat.",
+      "exampleEl": "Το ενοίκιο είναι οκτακόσια ευρώ τον μήνα.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Kaution",
+      "article": "die",
+      "plural": "Kautionen",
+      "el": "εγγύηση",
+      "exampleDe": "Wir haben eine Kaution von einer Monatsmiete gezahlt.",
+      "exampleEl": "Πληρώσαμε εγγύηση ίση με ένα ενοίκιο.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Nebenkosten",
+      "article": "die",
+      "plural": "",
+      "el": "παροχές",
+      "exampleDe": "Sind die Nebenkosten in der Miete enthalten?",
+      "exampleEl": "Συμπεριλαμβάνονται οι παροχές στο ενοίκιο;",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Zähler",
+      "article": "der",
+      "plural": "Zähler",
+      "el": "μετρητής",
+      "exampleDe": "Der Zähler ist im Keller.",
+      "exampleEl": "Ο μετρητής είναι στο υπόγειο.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Makler",
+      "article": "der",
+      "plural": "Makler",
+      "el": "μεσίτης",
+      "exampleDe": "Unser Makler hat uns heute drei Wohnungen gezeigt.",
+      "exampleEl": "Ο μεσίτης μας έδειξε σήμερα τρία διαμερίσματα.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Einzimmerwohnung",
+      "article": "die",
+      "plural": "Einzimmerwohnungen",
+      "el": "γκαρσονιέρα",
+      "exampleDe": "Er wohnt in einer kleinen Einzimmerwohnung in der Nähe des Bahnhofs.",
+      "exampleEl": "Μένει σε μια μικρή γκαρσονιέρα κοντά στον σταθμό.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "möbliert",
+      "article": "",
+      "plural": "",
+      "el": "επιπλωμένος",
+      "exampleDe": "Wir haben für den Sommer eine möblierte Wohnung gemietet.",
+      "exampleEl": "Νοικιάσαμε ένα επιπλωμένο διαμέρισμα για το καλοκαίρι.",
+      "topic": "housing",
+      "pos": "adj"
+    },
+    {
+      "de": "Dachboden",
+      "article": "der",
+      "plural": "Dachböden",
+      "el": "σοφίτα",
+      "exampleDe": "Wir bewahren alte Kisten auf dem Dachboden auf.",
+      "exampleEl": "Κρατάμε παλιά κουτιά στη σοφίτα.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Garten",
+      "article": "der",
+      "plural": "Gärten",
+      "el": "αυλή",
+      "exampleDe": "Die Kinder spielen im Garten.",
+      "exampleEl": "Τα παιδιά παίζουν στην αυλή.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Hypothek",
+      "article": "die",
+      "plural": "Hypotheken",
+      "el": "στεγαστικό δάνειο",
+      "exampleDe": "Sie haben eine Hypothek aufgenommen, um das Haus zu kaufen.",
+      "exampleEl": "Πήραν στεγαστικό δάνειο για να αγοράσουν το σπίτι.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "einziehen",
+      "article": "",
+      "plural": "",
+      "el": "μετακομίζω",
+      "exampleDe": "Wir wollen nächste Woche einziehen.",
+      "exampleEl": "Μετακομίζουμε την επόμενη εβδομάδα.",
+      "topic": "housing",
+      "pos": "verb"
+    },
+    {
+      "de": "ausziehen",
+      "article": "",
+      "plural": "",
+      "el": "φεύγω από το σπίτι",
+      "exampleDe": "Wir müssen bis Ende des Monats ausziehen.",
+      "exampleEl": "Πρέπει να φύγουμε από το σπίτι μέχρι το τέλος του μήνα.",
+      "topic": "housing",
+      "pos": "verb"
+    },
+    {
+      "de": "Besichtigung",
+      "article": "die",
+      "plural": "Besichtigungen",
+      "el": "επίσκεψη στο ακίνητο",
+      "exampleDe": "Wir haben morgen um zehn Uhr eine Besichtigung.",
+      "exampleEl": "Έχουμε επίσκεψη στο ακίνητο αύριο στις δέκα.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Quadratmeter",
+      "article": "der",
+      "plural": "Quadratmeter",
+      "el": "τετραγωνικό μέτρο",
+      "exampleDe": "Das Zimmer hat zwanzig Quadratmeter.",
+      "exampleEl": "Το δωμάτιο είναι είκοσι τετραγωνικά μέτρα.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Schlafzimmer",
+      "article": "das",
+      "plural": "Schlafzimmer",
+      "el": "υπνοδωμάτιο",
+      "exampleDe": "Unsere Wohnung hat zwei Schlafzimmer.",
+      "exampleEl": "Το διαμέρισμά μας έχει δύο υπνοδωμάτια.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Wohnzimmer",
+      "article": "das",
+      "plural": "Wohnzimmer",
+      "el": "σαλόνι",
+      "exampleDe": "Wir sehen im Wohnzimmer fern.",
+      "exampleEl": "Βλέπουμε τηλεόραση στο σαλόνι.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Esszimmer",
+      "article": "das",
+      "plural": "Esszimmer",
+      "el": "τραπεζαρία",
+      "exampleDe": "Das Abendessen steht im Esszimmer bereit.",
+      "exampleEl": "Το δείπνο είναι έτοιμο στην τραπεζαρία.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Gegensprechanlage",
+      "article": "die",
+      "plural": "Gegensprechanlagen",
+      "el": "θυροτηλέφωνο",
+      "exampleDe": "Drück den Knopf an der Gegensprechanlage.",
+      "exampleEl": "Πάτησε το κουμπί στο θυροτηλέφωνο.",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Grundriss",
+      "article": "der",
+      "plural": "Grundrisse",
+      "el": "κάτοψη",
+      "exampleDe": "Kann ich den Grundriss der Wohnung sehen?",
+      "exampleEl": "Μπορώ να δω την κάτοψη του διαμερίσματος;",
+      "topic": "housing",
+      "pos": "noun"
+    },
+    {
+      "de": "Wohnraum",
+      "article": "der",
+      "plural": "",
+      "el": "στέγαση",
+      "exampleDe": "Wohnraum ist in dieser Stadt sehr teuer.",
+      "exampleEl": "Η στέγαση είναι πολύ ακριβή σε αυτή την πόλη.",
+      "topic": "housing",
+      "pos": "noun"
     }
   ]
 }
