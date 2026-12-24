@@ -2470,6 +2470,406 @@
       "exampleEl": "Ο ταξιδιώτης με σακίδιο κοιμήθηκε σε ένα φθηνό χόστελ.",
       "topic": "transport",
       "pos": "noun"
+    },
+    {
+      "de": "Kassierer",
+      "article": "der",
+      "plural": "Kassierer",
+      "el": "ταμίας",
+      "exampleDe": "Der Kassierer gab mir das Wechselgeld.",
+      "exampleEl": "Ο ταμίας μου έδωσε τα ρέστα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Kasse",
+      "article": "die",
+      "plural": "Kassen",
+      "el": "ταμείο",
+      "exampleDe": "Die Schlange an der Kasse war sehr lang.",
+      "exampleEl": "Η ουρά στο ταμείο ήταν πολύ μεγάλη.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Einkaufswagen",
+      "article": "der",
+      "plural": "Einkaufswagen",
+      "el": "καρότσι",
+      "exampleDe": "Er schob den Einkaufswagen durch den Gang.",
+      "exampleEl": "Έσπρωξε το καρότσι στον διάδρομο.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Plastiktüte",
+      "article": "die",
+      "plural": "Plastiktüten",
+      "el": "πλαστική σακούλα",
+      "exampleDe": "Möchten Sie dafür eine Plastiktüte?",
+      "exampleEl": "Θέλετε πλαστική σακούλα γι' αυτό;",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Preisschild",
+      "article": "das",
+      "plural": "Preisschilder",
+      "el": "ετικέτα τιμής",
+      "exampleDe": "An diesem Hemd ist kein Preisschild.",
+      "exampleEl": "Δεν υπάρχει ετικέτα τιμής σε αυτό το πουκάμισο.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Rückerstattung",
+      "article": "die",
+      "plural": "Rückerstattungen",
+      "el": "επιστροφή χρημάτων",
+      "exampleDe": "Ich habe das Geschäft um eine Rückerstattung gebeten.",
+      "exampleEl": "Ζήτησα επιστροφή χρημάτων από το κατάστημα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "zurückgeben",
+      "article": "",
+      "plural": "",
+      "el": "επιστρέφω",
+      "exampleDe": "Ich möchte diese Jacke zurückgeben.",
+      "exampleEl": "Θέλω να επιστρέψω αυτό το μπουφάν.",
+      "topic": "shopping",
+      "pos": "verb"
+    },
+    {
+      "de": "Garantie",
+      "article": "die",
+      "plural": "Garantien",
+      "el": "εγγύηση",
+      "exampleDe": "Dieser Laptop hat zwei Jahre Garantie.",
+      "exampleEl": "Αυτό το λάπτοπ έχει εγγύηση δύο ετών.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Umkleidekabine",
+      "article": "die",
+      "plural": "Umkleidekabinen",
+      "el": "δοκιμαστήριο",
+      "exampleDe": "Kann ich diese Hose in der Umkleidekabine anprobieren?",
+      "exampleEl": "Μπορώ να δοκιμάσω αυτά τα παντελόνια στο δοκιμαστήριο;",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Schaufenster",
+      "article": "das",
+      "plural": "Schaufenster",
+      "el": "βιτρίνα",
+      "exampleDe": "Ich habe einen schönen Mantel im Schaufenster gesehen.",
+      "exampleEl": "Είδα ένα όμορφο παλτό στη βιτρίνα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Öffnungszeiten",
+      "article": "die",
+      "plural": "",
+      "el": "ωράριο λειτουργίας",
+      "exampleDe": "Wie sind die Öffnungszeiten am Sonntag?",
+      "exampleEl": "Ποιο είναι το ωράριο λειτουργίας την Κυριακή;",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Kaufhaus",
+      "article": "das",
+      "plural": "Kaufhäuser",
+      "el": "πολυκατάστημα",
+      "exampleDe": "Wir haben das Geschenk im Kaufhaus gekauft.",
+      "exampleEl": "Αγοράσαμε ένα δώρο στο πολυκατάστημα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Kiosk",
+      "article": "der",
+      "plural": "Kioske",
+      "el": "περίπτερο",
+      "exampleDe": "Ich habe am Kiosk eine Zeitung gekauft.",
+      "exampleEl": "Αγόρασα μια εφημερίδα από το περίπτερο.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Flohmarkt",
+      "article": "der",
+      "plural": "Flohmärkte",
+      "el": "παζάρι",
+      "exampleDe": "Wir haben auf dem Flohmarkt eine alte Lampe gefunden.",
+      "exampleEl": "Βρήκαμε μια παλιά λάμπα στο παζάρι.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Blumengeschäft",
+      "article": "das",
+      "plural": "Blumengeschäfte",
+      "el": "ανθοπωλείο",
+      "exampleDe": "Ich habe Rosen im Blumengeschäft bestellt.",
+      "exampleEl": "Παρήγγειλα τριαντάφυλλα από το ανθοπωλείο.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Lieferung",
+      "article": "die",
+      "plural": "Lieferungen",
+      "el": "παράδοση",
+      "exampleDe": "Die Lieferung kommt morgen früh.",
+      "exampleEl": "Η παράδοση θα γίνει αύριο το πρωί.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Shorts",
+      "article": "die",
+      "plural": "",
+      "el": "σορτς",
+      "exampleDe": "Es ist heiß, deshalb trage ich Shorts.",
+      "exampleEl": "Κάνει ζέστη, γι' αυτό φοράω σορτς.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Krawatte",
+      "article": "die",
+      "plural": "Krawatten",
+      "el": "γραβάτα",
+      "exampleDe": "Er trägt jeden Tag eine Krawatte zur Arbeit.",
+      "exampleEl": "Φοράει γραβάτα στη δουλειά κάθε μέρα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Kappe",
+      "article": "die",
+      "plural": "Kappen",
+      "el": "κασκέτο",
+      "exampleDe": "Er trug eine Kappe, damit ihn die Sonne nicht blendet.",
+      "exampleEl": "Φορούσε κασκέτο για να προστατεύει τα μάτια του από τον ήλιο.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Badeanzug",
+      "article": "der",
+      "plural": "Badeanzüge",
+      "el": "μαγιό",
+      "exampleDe": "Vergiss deinen Badeanzug nicht.",
+      "exampleEl": "Μην ξεχάσεις το μαγιό σου.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Schlafanzug",
+      "article": "der",
+      "plural": "Schlafanzüge",
+      "el": "πιτζάμες",
+      "exampleDe": "Die Kinder sind schon im Schlafanzug.",
+      "exampleEl": "Τα παιδιά είναι ήδη με τις πιτζάμες τους.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Hausschuhe",
+      "article": "die",
+      "plural": "",
+      "el": "παντόφλες",
+      "exampleDe": "Zieh deine Schuhe aus und die Hausschuhe an.",
+      "exampleEl": "Βγάλε τα παπούτσια σου και φόρεσε παντόφλες.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Sandalen",
+      "article": "die",
+      "plural": "",
+      "el": "σανδάλια",
+      "exampleDe": "Im Sommer trage ich Sandalen.",
+      "exampleEl": "Το καλοκαίρι φοράω σανδάλια.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "BH",
+      "article": "der",
+      "plural": "BHs",
+      "el": "σουτιέν",
+      "exampleDe": "Sie hat im Einkaufszentrum einen neuen BH gekauft.",
+      "exampleEl": "Αγόρασε ένα καινούριο σουτιέν στο εμπορικό κέντρο.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Jeans",
+      "article": "die",
+      "plural": "Jeans",
+      "el": "τζιν",
+      "exampleDe": "Ich trage fast jeden Tag Jeans.",
+      "exampleEl": "Φοράω τζιν σχεδόν κάθε μέρα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Bluse",
+      "article": "die",
+      "plural": "Blusen",
+      "el": "μπλούζα",
+      "exampleDe": "Sie trug zum Vorstellungsgespräch eine weiße Bluse.",
+      "exampleEl": "Φόρεσε μια λευκή μπλούζα στη συνέντευξη.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Ärmel",
+      "article": "der",
+      "plural": "Ärmel",
+      "el": "μανίκι",
+      "exampleDe": "Der Ärmel dieses Mantels ist zu kurz.",
+      "exampleEl": "Το μανίκι αυτού του παλτού είναι πολύ κοντό.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Reißverschluss",
+      "article": "der",
+      "plural": "Reißverschlüsse",
+      "el": "φερμουάρ",
+      "exampleDe": "Der Reißverschluss an meiner Jacke ist kaputt.",
+      "exampleEl": "Το φερμουάρ στο μπουφάν μου χάλασε.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Baumwolle",
+      "article": "die",
+      "plural": "",
+      "el": "βαμβάκι",
+      "exampleDe": "Dieses Hemd ist aus Baumwolle.",
+      "exampleEl": "Αυτό το πουκάμισο είναι από βαμβάκι.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Wolle",
+      "article": "die",
+      "plural": "",
+      "el": "μαλλί",
+      "exampleDe": "Dieser Pullover ist aus Wolle.",
+      "exampleEl": "Αυτό το πουλόβερ είναι από μαλλί.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Seide",
+      "article": "die",
+      "plural": "",
+      "el": "μετάξι",
+      "exampleDe": "Sie trug ein Kleid aus Seide.",
+      "exampleEl": "Φορούσε ένα φόρεμα από μετάξι.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Ohrringe",
+      "article": "die",
+      "plural": "",
+      "el": "σκουλαρίκια",
+      "exampleDe": "Sie trug kleine goldene Ohrringe.",
+      "exampleEl": "Φορούσε μικρά χρυσά σκουλαρίκια.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Halskette",
+      "article": "die",
+      "plural": "Halsketten",
+      "el": "κολιέ",
+      "exampleDe": "Sie trug eine Halskette aus Perlen.",
+      "exampleEl": "Φορούσε ένα κολιέ με μαργαριτάρια.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Armband",
+      "article": "das",
+      "plural": "Armbänder",
+      "el": "βραχιόλι",
+      "exampleDe": "Sie hat ein goldenes Armband am Handgelenk.",
+      "exampleEl": "Φοράει ένα χρυσό βραχιόλι στον καρπό της.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Sonnenbrille",
+      "article": "die",
+      "plural": "Sonnenbrillen",
+      "el": "γυαλιά ηλίου",
+      "exampleDe": "Ich habe meine Sonnenbrille zu Hause vergessen.",
+      "exampleEl": "Ξέχασα τα γυαλιά ηλίου μου στο σπίτι.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Parfüm",
+      "article": "das",
+      "plural": "Parfüms",
+      "el": "άρωμα",
+      "exampleDe": "Sie benutzt ein leichtes Parfüm.",
+      "exampleEl": "Φοράει ένα ελαφρύ άρωμα.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "Kosmetik",
+      "article": "die",
+      "plural": "",
+      "el": "καλλυντικά",
+      "exampleDe": "Sie arbeitet in einem Geschäft für Kosmetik.",
+      "exampleEl": "Δουλεύει σε κατάστημα με καλλυντικά.",
+      "topic": "shopping",
+      "pos": "noun"
+    },
+    {
+      "de": "klein",
+      "article": "",
+      "plural": "",
+      "el": "μικρός",
+      "exampleDe": "Haben Sie dieses Hemd in Größe S?",
+      "exampleEl": "Έχετε αυτό το πουκάμισο σε μικρό;",
+      "topic": "shopping",
+      "pos": "adj"
+    },
+    {
+      "de": "mittelgroß",
+      "article": "",
+      "plural": "",
+      "el": "μεσαίος",
+      "exampleDe": "Ich brauche M in Blau.",
+      "exampleEl": "Χρειάζομαι ένα μεσαίο σε μπλε.",
+      "topic": "shopping",
+      "pos": "adj"
+    },
+    {
+      "de": "groß",
+      "article": "",
+      "plural": "",
+      "el": "μεγάλος",
+      "exampleDe": "Er trägt bei dieser Marke L.",
+      "exampleEl": "Φοράει μεγάλο σε αυτή τη μάρκα.",
+      "topic": "shopping",
+      "pos": "adj"
     }
   ]
 }
