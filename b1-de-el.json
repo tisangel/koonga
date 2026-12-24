@@ -95,13 +95,15 @@
       "de": "Mutterschutz",
       "article": "der",
       "plural": "",
-      "el": "άδεια μητρότητας",
+      "el": "προστασία μητρότητας",
       "exampleDe": "Sie ist bis zum nächsten Frühling im Mutterschutz.",
       "exampleEl": "Είναι σε άδεια μητρότητας μέχρι την επόμενη άνοιξη.",
       "topic": "work",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "άδεια μητρότητας"
+      ]
     },
     {
       "de": "kündigen",
@@ -261,7 +263,10 @@
       "altDe": [
         "Tagung"
       ],
-      "altEl": []
+      "altEl": [
+        "διάσκεψη",
+        "συνδιάσκεψη"
+      ]
     },
     {
       "de": "Geschäftsreise",
