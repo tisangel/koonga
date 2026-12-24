@@ -172,3 +172,13 @@ References: [PONS: Wohnzimmer](https://de.pons.com/übersetzung/deutsch-griechis
 | Everyday B1 | Klebeband (das), plural Klebebänder | PONS gives *κολλητική ταινία* and *σελοτέιπ*. | Kept colloquial *σελοτέιπ* and added the full equivalent. |
 
 References: [PONS: Zange](https://de.pons.com/übersetzung/deutsch-griechisch/Zange); [PONS: Schraubenschlüssel](https://de.pons.com/übersetzung/deutsch-griechisch/Schraubenschlüssel); [PONS: Klebeband](https://de.pons.com/übersetzung/deutsch-griechisch/Klebeband); [PONS: Säge](https://de.pons.com/übersetzung/deutsch-griechisch/Säge).
+
+
+## Next verified employment and housing entries (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Gehaltserhöhung (die), plural Gehaltserhöhungen | PONS German–Greek entry gives *αύξηση μισθού*. | Existing translation is accurate; keep. |
+| Everyday B1 | Kaution (die), plural Kautionen | PONS German–Greek entry gives *εγγύηση*; the entry also labels the legal/bail sense. | Existing *εγγύηση* is appropriate for the rental-deposit context; keep. |
+
+References: [PONS: Gehaltserhöhung](https://en.pons.com/translate/german-greek/Gehaltserh%C3%B6hung); [PONS: Kaution](https://en.pons.com/translate/german-greek/Kaution).
