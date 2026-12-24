@@ -530,6 +530,656 @@
       "exampleEl": "Η στέγαση είναι πολύ ακριβή σε αυτή την πόλη.",
       "topic": "housing",
       "pos": "noun"
+    },
+    {
+      "de": "Waschmaschine",
+      "article": "die",
+      "plural": "Waschmaschinen",
+      "el": "πλυντήριο",
+      "exampleDe": "Ich lege die schmutzige Wäsche in die Waschmaschine.",
+      "exampleEl": "Βάζω τα βρόμικα ρούχα στο πλυντήριο.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Wäschetrockner",
+      "article": "der",
+      "plural": "Wäschetrockner",
+      "el": "στεγνωτήριο",
+      "exampleDe": "Bitte leg die nassen Handtücher in den Trockner.",
+      "exampleEl": "Βάλε τις βρεγμένες πετσέτες στο στεγνωτήριο, σε παρακαλώ.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Staubsauger",
+      "article": "der",
+      "plural": "Staubsauger",
+      "el": "ηλεκτρική σκούπα",
+      "exampleDe": "Wir haben einen neuen Staubsauger gekauft.",
+      "exampleEl": "Αγοράσαμε μια καινούργια ηλεκτρική σκούπα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Bügeleisen",
+      "article": "das",
+      "plural": "Bügeleisen",
+      "el": "σίδερο",
+      "exampleDe": "Vorsicht, das Bügeleisen ist sehr heiß.",
+      "exampleEl": "Πρόσεχε, το σίδερο είναι πολύ ζεστό.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Föhn",
+      "article": "der",
+      "plural": "Föhne",
+      "el": "σεσουάρ",
+      "exampleDe": "Sie benutzt jeden Morgen einen Föhn.",
+      "exampleEl": "Χρησιμοποιεί σεσουάρ κάθε πρωί.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Klimaanlage",
+      "article": "die",
+      "plural": "Klimaanlagen",
+      "el": "κλιματιστικό",
+      "exampleDe": "Schalte die Klimaanlage ein, es ist zu heiß.",
+      "exampleEl": "Άνοιξε το κλιματιστικό, κάνει πολλή ζέστη.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Ventilator",
+      "article": "der",
+      "plural": "Ventilatoren",
+      "el": "ανεμιστήρας",
+      "exampleDe": "Kannst du den Ventilator anmachen?",
+      "exampleEl": "Μπορείς να ανάψεις τον ανεμιστήρα;",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Heizgerät",
+      "article": "das",
+      "plural": "Heizgeräte",
+      "el": "θερμάστρα",
+      "exampleDe": "Das Heizgerät hält mein Zimmer warm.",
+      "exampleEl": "Η θερμάστρα κρατά ζεστό το δωμάτιό μου.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Heizkörper",
+      "article": "der",
+      "plural": "Heizkörper",
+      "el": "καλοριφέρ",
+      "exampleDe": "Der Heizkörper unter dem Fenster ist heiß.",
+      "exampleEl": "Το καλοριφέρ κάτω από το παράθυρο είναι ζεστό.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Boiler",
+      "article": "der",
+      "plural": "Boiler",
+      "el": "θερμοσίφωνας",
+      "exampleDe": "Der Boiler steht im Keller.",
+      "exampleEl": "Ο θερμοσίφωνας είναι στο υπόγειο.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Glühbirne",
+      "article": "die",
+      "plural": "Glühbirnen",
+      "el": "λαμπτήρας",
+      "exampleDe": "Ich muss die Glühbirne wechseln.",
+      "exampleEl": "Πρέπει να αλλάξω τον λαμπτήρα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Steckdose",
+      "article": "die",
+      "plural": "Steckdosen",
+      "el": "πρίζα",
+      "exampleDe": "In diesem Zimmer gibt es nur eine Steckdose.",
+      "exampleEl": "Σε αυτό το δωμάτιο υπάρχει μόνο μία πρίζα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Verlängerungskabel",
+      "article": "das",
+      "plural": "Verlängerungskabel",
+      "el": "μπαλαντέζα",
+      "exampleDe": "Ich brauche ein Verlängerungskabel für den Drucker.",
+      "exampleEl": "Χρειάζομαι μια μπαλαντέζα για τον εκτυπωτή.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Fernbedienung",
+      "article": "die",
+      "plural": "Fernbedienungen",
+      "el": "τηλεχειριστήριο",
+      "exampleDe": "Wo ist die Fernbedienung?",
+      "exampleEl": "Πού είναι το τηλεχειριστήριο;",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Rauchmelder",
+      "article": "der",
+      "plural": "Rauchmelder",
+      "el": "ανιχνευτής καπνού",
+      "exampleDe": "Der Rauchmelder hat nachts angefangen zu piepen.",
+      "exampleEl": "Ο ανιχνευτής καπνού άρχισε να χτυπά τη νύχτα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Sicherung",
+      "article": "die",
+      "plural": "Sicherungen",
+      "el": "ασφάλεια",
+      "exampleDe": "Die Sicherung ist durchgebrannt und das Licht ging aus.",
+      "exampleEl": "Έπεσε η ασφάλεια και έσβησαν τα φώτα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Besen",
+      "article": "der",
+      "plural": "Besen",
+      "el": "σκούπα",
+      "exampleDe": "Kehr den Küchenboden mit dem Besen.",
+      "exampleEl": "Καθάρισε το πάτωμα της κουζίνας με τη σκούπα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Wischmopp",
+      "article": "der",
+      "plural": "Wischmopps",
+      "el": "σφουγγαρίστρα",
+      "exampleDe": "Ich habe den Boden mit einem Wischmopp gewischt.",
+      "exampleEl": "Καθάρισα το πάτωμα με τη σφουγγαρίστρα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwamm",
+      "article": "der",
+      "plural": "Schwämme",
+      "el": "σφουγγάρι",
+      "exampleDe": "Wasch das Geschirr mit einem Schwamm ab.",
+      "exampleEl": "Πλύνε τα πιάτα με ένα σφουγγάρι.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Lappen",
+      "article": "der",
+      "plural": "Lappen",
+      "el": "πανί",
+      "exampleDe": "Er wischte sich das Öl mit einem Lappen von den Händen.",
+      "exampleEl": "Σκούπισε το λάδι από τα χέρια του με ένα πανί.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Waschmittel",
+      "article": "das",
+      "plural": "Waschmittel",
+      "el": "απορρυπαντικό",
+      "exampleDe": "Uns ist das Waschmittel ausgegangen.",
+      "exampleEl": "Μας τελείωσε το απορρυπαντικό.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Bleichmittel",
+      "article": "das",
+      "plural": "Bleichmittel",
+      "el": "χλωρίνη",
+      "exampleDe": "Mische Bleichmittel nicht mit anderen Reinigern.",
+      "exampleEl": "Μην αναμιγνύεις τη χλωρίνη με άλλα καθαριστικά.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Müllbeutel",
+      "article": "der",
+      "plural": "Müllbeutel",
+      "el": "σακούλα σκουπιδιών",
+      "exampleDe": "Bitte tu den Müll in einen Müllbeutel.",
+      "exampleEl": "Βάλε τα σκουπίδια σε μια σακούλα σκουπιδιών, σε παρακαλώ.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "staubsaugen",
+      "article": "",
+      "plural": "",
+      "el": "περνάω ηλεκτρική σκούπα",
+      "exampleDe": "Ich sauge jeden Samstag das Wohnzimmer.",
+      "exampleEl": "Περνάω ηλεκτρική σκούπα στο σαλόνι κάθε Σάββατο.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "fegen",
+      "article": "",
+      "plural": "",
+      "el": "σκουπίζω",
+      "exampleDe": "Bitte fege den Küchenboden.",
+      "exampleEl": "Σκούπισε το πάτωμα της κουζίνας, σε παρακαλώ.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "bügeln",
+      "article": "",
+      "plural": "",
+      "el": "σιδερώνω",
+      "exampleDe": "Ich muss mein Hemd vor der Arbeit bügeln.",
+      "exampleEl": "Πρέπει να σιδερώσω το πουκάμισό μου πριν από τη δουλειά.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "Wäsche waschen",
+      "article": "",
+      "plural": "",
+      "el": "πλένω ρούχα",
+      "exampleDe": "Jeden Sonntag wasche ich Wäsche.",
+      "exampleEl": "Πλένω ρούχα κάθε Κυριακή.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "schrubben",
+      "article": "",
+      "plural": "",
+      "el": "τρίβω",
+      "exampleDe": "Schrubbe die Pfanne mit heißem Wasser und Seife.",
+      "exampleEl": "Τρίψε το τηγάνι με ζεστό νερό και σαπούνι.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "spülen",
+      "article": "",
+      "plural": "",
+      "el": "ξεπλένω",
+      "exampleDe": "Du solltest das Geschirr abspülen, bevor du es wegräumst.",
+      "exampleEl": "Ξέπλυνε τα πιάτα πριν τα μαζέψεις.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "trocknen",
+      "article": "",
+      "plural": "",
+      "el": "στεγνώνω",
+      "exampleDe": "Bitte trockne dir die Hände mit diesem Handtuch ab.",
+      "exampleEl": "Στέγνωσε τα χέρια σου με αυτή την πετσέτα, σε παρακαλώ.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "Waschbecken",
+      "article": "das",
+      "plural": "Waschbecken",
+      "el": "νεροχύτης",
+      "exampleDe": "Das schmutzige Geschirr steht in der Spüle.",
+      "exampleEl": "Τα βρόμικα πιάτα είναι στον νεροχύτη.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Wasserhahn",
+      "article": "der",
+      "plural": "Wasserhähne",
+      "el": "βρύση",
+      "exampleDe": "Dreh bitte den Wasserhahn zu.",
+      "exampleEl": "Κλείσε τη βρύση, σε παρακαλώ.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Badewanne",
+      "article": "die",
+      "plural": "Badewannen",
+      "el": "μπανιέρα",
+      "exampleDe": "Sie hat die Badewanne mit warmem Wasser gefüllt.",
+      "exampleEl": "Γέμισε τη μπανιέρα με ζεστό νερό.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Toilettenpapier",
+      "article": "das",
+      "plural": "",
+      "el": "χαρτί υγείας",
+      "exampleDe": "Uns ist das Toilettenpapier ausgegangen.",
+      "exampleEl": "Μας τελείωσε το χαρτί υγείας.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Zahnbürste",
+      "article": "die",
+      "plural": "Zahnbürsten",
+      "el": "οδοντόβουρτσα",
+      "exampleDe": "Vergiss deine Zahnbürste nicht.",
+      "exampleEl": "Μην ξεχάσεις να πάρεις την οδοντόβουρτσα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Zahnpasta",
+      "article": "die",
+      "plural": "Zahnpasten",
+      "el": "οδοντόπαστα",
+      "exampleDe": "Ich muss Zahnpasta kaufen.",
+      "exampleEl": "Πρέπει να αγοράσω οδοντόπαστα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Shampoo",
+      "article": "das",
+      "plural": "Shampoos",
+      "el": "σαμπουάν",
+      "exampleDe": "Dieses Shampoo riecht nach Äpfeln.",
+      "exampleEl": "Αυτό το σαμπουάν μυρίζει μήλο.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Rasierer",
+      "article": "der",
+      "plural": "Rasierer",
+      "el": "ξυράφι",
+      "exampleDe": "Er hat sich mit dem Rasierer geschnitten.",
+      "exampleEl": "Κόπηκε με το ξυράφι.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Abfluss",
+      "article": "der",
+      "plural": "Abflüsse",
+      "el": "σιφόνι",
+      "exampleDe": "Der Abfluss in der Dusche ist verstopft.",
+      "exampleEl": "Το σιφόνι του ντους είναι βουλωμένο.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Schraubenzieher",
+      "article": "der",
+      "plural": "Schraubenzieher",
+      "el": "κατσαβίδι",
+      "exampleDe": "Ich brauche einen Schraubenzieher, um die Kiste zu öffnen.",
+      "exampleEl": "Χρειάζομαι ένα κατσαβίδι για να ανοίξω το κουτί.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Schraube",
+      "article": "die",
+      "plural": "Schrauben",
+      "el": "βίδα",
+      "exampleDe": "Eine Schraube ist locker.",
+      "exampleEl": "Μία βίδα είναι χαλαρή.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Bohrmaschine",
+      "article": "die",
+      "plural": "Bohrmaschinen",
+      "el": "δράπανο",
+      "exampleDe": "Er hat mit einer Bohrmaschine ein Loch gebohrt.",
+      "exampleEl": "Χρησιμοποίησε ένα ηλεκτρικό δράπανο για να ανοίξει μια τρύπα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Säge",
+      "article": "die",
+      "plural": "Sägen",
+      "el": "πριόνι",
+      "exampleDe": "Schneide das Brett mit einer Säge zu.",
+      "exampleEl": "Κόψε τη σανίδα με ένα πριόνι.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Zange",
+      "article": "die",
+      "plural": "Zangen",
+      "el": "πένσα",
+      "exampleDe": "Halte den Draht mit einer Zange fest.",
+      "exampleEl": "Κράτα το σύρμα με την πένσα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Schraubenschlüssel",
+      "article": "der",
+      "plural": "Schraubenschlüssel",
+      "el": "γαλλικό κλειδί",
+      "exampleDe": "Zieh die Mutter mit einem Schraubenschlüssel fest.",
+      "exampleEl": "Χρησιμοποίησε ένα γαλλικό κλειδί για να σφίξεις το παξιμάδι.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Maßband",
+      "article": "das",
+      "plural": "Maßbänder",
+      "el": "μετροταινία",
+      "exampleDe": "Miss die Breite mit einem Maßband nach.",
+      "exampleEl": "Χρησιμοποίησε μια μετροταινία για να ελέγξεις το πλάτος.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Klebeband",
+      "article": "das",
+      "plural": "Klebebänder",
+      "el": "σελοτέιπ",
+      "exampleDe": "Ich brauche Klebeband, um das Geschenk einzupacken.",
+      "exampleEl": "Χρειάζομαι σελοτέιπ για να τυλίξω αυτό το δώρο.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Klebstoff",
+      "article": "der",
+      "plural": "Klebstoffe",
+      "el": "κόλλα",
+      "exampleDe": "Gib ein bisschen Klebstoff auf den Rand.",
+      "exampleEl": "Βάλε λίγη κόλλα στην άκρη.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Farbe",
+      "article": "die",
+      "plural": "Farben",
+      "el": "μπογιά",
+      "exampleDe": "Wir haben weiße Farbe für die Wände gewählt.",
+      "exampleEl": "Διαλέξαμε λευκή μπογιά για τους τοίχους.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Draht",
+      "article": "der",
+      "plural": "Drähte",
+      "el": "καλώδιο",
+      "exampleDe": "Der Draht verbindet die Lampe mit der Wand.",
+      "exampleEl": "Το καλώδιο συνδέει τη λάμπα με την πρίζα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Leck",
+      "article": "das",
+      "plural": "Lecks",
+      "el": "διαρροή",
+      "exampleDe": "Unter der Küchenspüle gibt es ein Leck.",
+      "exampleEl": "Υπάρχει μια διαρροή κάτω από τον νεροχύτη.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "lecken",
+      "article": "",
+      "plural": "",
+      "el": "στάζω",
+      "exampleDe": "Das Dach leckt, wenn es regnet.",
+      "exampleEl": "Η στέγη στάζει όταν βρέχει.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "Riss",
+      "article": "der",
+      "plural": "Risse",
+      "el": "ρωγμή",
+      "exampleDe": "In der Wand ist ein Riss.",
+      "exampleEl": "Υπάρχει μια ρωγμή στον τοίχο.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Schimmel",
+      "article": "der",
+      "plural": "",
+      "el": "μούχλα",
+      "exampleDe": "An der Badezimmerwand ist Schimmel.",
+      "exampleEl": "Υπάρχει μούχλα στον τοίχο του μπάνιου.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Türklinke",
+      "article": "die",
+      "plural": "Türklinken",
+      "el": "πόμολο",
+      "exampleDe": "Die Türklinke ist abgegangen.",
+      "exampleEl": "Το πόμολο της πόρτας έπεσε.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "bohren",
+      "article": "",
+      "plural": "",
+      "el": "τρυπάω",
+      "exampleDe": "Er hat ein Loch in die Wand gebohrt.",
+      "exampleEl": "Τρύπησε τον τοίχο με το δράπανο.",
+      "topic": "household",
+      "pos": "verb"
+    },
+    {
+      "de": "Klempner",
+      "article": "der",
+      "plural": "Klempner",
+      "el": "υδραυλικός",
+      "exampleDe": "Wir haben einen Klempner gerufen, um das Rohr zu reparieren.",
+      "exampleEl": "Φωνάξαμε έναν υδραυλικό να φτιάξει τον σωλήνα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Elektriker",
+      "article": "der",
+      "plural": "Elektriker",
+      "el": "ηλεκτρολόγος",
+      "exampleDe": "Der Elektriker hat die Leitungen geprüft.",
+      "exampleEl": "Ο ηλεκτρολόγος έλεγξε την καλωδίωση.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Handwerker",
+      "article": "der",
+      "plural": "Handwerker",
+      "el": "μάστορας",
+      "exampleDe": "Wir haben einen Handwerker für den Zaun engagiert.",
+      "exampleEl": "Προσλάβαμε έναν μάστορα να φτιάξει τον φράχτη.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Matratze",
+      "article": "die",
+      "plural": "Matratzen",
+      "el": "στρώμα",
+      "exampleDe": "Diese Matratze ist zu hart.",
+      "exampleEl": "Αυτό το στρώμα είναι πολύ σκληρό.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Kleiderbügel",
+      "article": "der",
+      "plural": "Kleiderbügel",
+      "el": "κρεμάστρα",
+      "exampleDe": "Häng deine Jacke auf einen Kleiderbügel.",
+      "exampleEl": "Βάλε το μπουφάν σου σε μια κρεμάστρα.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Stromausfall",
+      "article": "der",
+      "plural": "Stromausfälle",
+      "el": "διακοπή ρεύματος",
+      "exampleDe": "Letzte Nacht gab es einen Stromausfall.",
+      "exampleEl": "Χθες βράδυ έγινε διακοπή ρεύματος.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Recycling",
+      "article": "das",
+      "plural": "",
+      "el": "ανακύκλωση",
+      "exampleDe": "Das Recycling stellen wir dienstags raus.",
+      "exampleEl": "Βγάζουμε την ανακύκλωση έξω την Τρίτη.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Mülleimer",
+      "article": "der",
+      "plural": "Mülleimer",
+      "el": "κάδος σκουπιδιών",
+      "exampleDe": "Wirf es in den Mülleimer.",
+      "exampleEl": "Πέτα το στον κάδο σκουπιδιών.",
+      "topic": "household",
+      "pos": "noun"
+    },
+    {
+      "de": "Haushaltsarbeit",
+      "article": "die",
+      "plural": "Haushaltsarbeiten",
+      "el": "δουλειές του σπιτιού",
+      "exampleDe": "Wir teilen die Haushaltsarbeit gerecht auf.",
+      "exampleEl": "Μοιραζόμαστε τις δουλειές του σπιτιού εξίσου.",
+      "topic": "household",
+      "pos": "noun"
     }
   ]
 }
