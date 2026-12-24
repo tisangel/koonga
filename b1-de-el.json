@@ -7340,6 +7340,396 @@
       "exampleEl": "Η οικογενειακή επανένωση επιτρέπει σε συζύγους να ζουν μαζί.",
       "topic": "residence",
       "pos": "noun"
+    },
+    {
+      "de": "Notfall",
+      "article": "der",
+      "plural": "Notfälle",
+      "el": "έκτακτη ανάγκη",
+      "exampleDe": "Rufen Sie uns sofort an, wenn es einen Notfall gibt.",
+      "exampleEl": "Τηλεφώνησέ μας αμέσως αν υπάρξει έκτακτη ανάγκη.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Krankenwagen",
+      "article": "der",
+      "plural": "Krankenwagen",
+      "el": "ασθενοφόρο",
+      "exampleDe": "Jemand rief einen Krankenwagen für den alten Mann.",
+      "exampleEl": "Κάποιος κάλεσε ασθενοφόρο για τον ηλικιωμένο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Feuerwehrmann",
+      "article": "der",
+      "plural": "Feuerwehrleute",
+      "el": "πυροσβέστης",
+      "exampleDe": "Mein Onkel arbeitet als Feuerwehrmann.",
+      "exampleEl": "Ο θείος μου δουλεύει ως πυροσβέστης.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Notrufnummer",
+      "article": "die",
+      "plural": "Notrufnummern",
+      "el": "τηλέφωνο έκτακτης ανάγκης",
+      "exampleDe": "Wie lautet die Notrufnummer in diesem Land?",
+      "exampleEl": "Ποιο είναι το τηλέφωνο έκτακτης ανάγκης σε αυτή τη χώρα;",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Notaufnahme",
+      "article": "die",
+      "plural": "Notaufnahmen",
+      "el": "τμήμα επειγόντων περιστατικών",
+      "exampleDe": "Sie brachten ihn sofort in die Notaufnahme.",
+      "exampleEl": "Τον πήγαν αμέσως στα επείγοντα.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Erste Hilfe",
+      "article": "die",
+      "plural": "",
+      "el": "πρώτες βοήθειες",
+      "exampleDe": "Weißt du, wie man Erste Hilfe leistet?",
+      "exampleEl": "Ξέρεις να παρέχεις πρώτες βοήθειες;",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Erste-Hilfe-Kasten",
+      "article": "der",
+      "plural": "Erste-Hilfe-Kästen",
+      "el": "κουτί πρώτων βοηθειών",
+      "exampleDe": "Wir haben einen Erste-Hilfe-Kasten im Auto.",
+      "exampleEl": "Έχουμε ένα κουτί πρώτων βοηθειών στο αυτοκίνητο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "bewusstlos",
+      "article": "",
+      "plural": "",
+      "el": "αναίσθητος",
+      "exampleDe": "Der Mann war bewusstlos, als wir ihn fanden.",
+      "exampleEl": "Ο άντρας ήταν αναίσθητος όταν τον βρήκαμε.",
+      "topic": "emergencies",
+      "pos": "adj"
+    },
+    {
+      "de": "Herzinfarkt",
+      "article": "der",
+      "plural": "Herzinfarkte",
+      "el": "έμφραγμα",
+      "exampleDe": "Mein Großvater hatte letzten Winter einen Herzinfarkt.",
+      "exampleEl": "Ο παππούς μου έπαθε έμφραγμα τον περασμένο χειμώνα.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Schlaganfall",
+      "article": "der",
+      "plural": "Schlaganfälle",
+      "el": "εγκεφαλικό",
+      "exampleDe": "Ihre Großmutter hatte letztes Jahr einen Schlaganfall.",
+      "exampleEl": "Η γιαγιά της έπαθε εγκεφαλικό πέρυσι.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Vergiftung",
+      "article": "die",
+      "plural": "Vergiftungen",
+      "el": "δηλητηρίαση",
+      "exampleDe": "Die Kinder bekamen auf der Party eine Vergiftung durch verdorbenes Essen.",
+      "exampleEl": "Τα παιδιά έπαθαν τροφική δηλητηρίαση στο πάρτι.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "ertrinken",
+      "article": "",
+      "plural": "",
+      "el": "πνίγομαι",
+      "exampleDe": "Der Junge wäre im Fluss fast ertrunken.",
+      "exampleEl": "Το αγόρι παραλίγο να πνιγεί στο ποτάμι.",
+      "topic": "emergencies",
+      "pos": "verb"
+    },
+    {
+      "de": "ersticken",
+      "article": "",
+      "plural": "",
+      "el": "πνίγομαι",
+      "exampleDe": "Das Baby begann, an einem kleinen Spielzeug zu ersticken.",
+      "exampleEl": "Το μωρό άρχισε να πνίγεται με ένα μικρό παιχνίδι.",
+      "topic": "emergencies",
+      "pos": "verb"
+    },
+    {
+      "de": "evakuieren",
+      "article": "",
+      "plural": "",
+      "el": "εκκενώνω",
+      "exampleDe": "Das ganze Gebäude musste evakuiert werden.",
+      "exampleEl": "Όλοι έπρεπε να εκκενώσουν το κτίριο.",
+      "topic": "emergencies",
+      "pos": "verb"
+    },
+    {
+      "de": "Unterschlupf",
+      "article": "der",
+      "plural": "Unterschlüpfe",
+      "el": "καταφύγιο",
+      "exampleDe": "Unter einem Baum fanden wir Unterschlupf vor dem Regen.",
+      "exampleEl": "Βρήκαμε καταφύγιο από τη βροχή κάτω από ένα δέντρο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Feuerlöscher",
+      "article": "der",
+      "plural": "Feuerlöscher",
+      "el": "πυροσβεστήρας",
+      "exampleDe": "Neben der Küchentür hängt ein Feuerlöscher.",
+      "exampleEl": "Υπάρχει ένας πυροσβεστήρας δίπλα στην πόρτα της κουζίνας.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Gasleck",
+      "article": "das",
+      "plural": "Gaslecks",
+      "el": "διαρροή αερίου",
+      "exampleDe": "Ich rieche Gas, da könnte ein Gasleck sein.",
+      "exampleEl": "Μυρίζει γκάζι, οπότε μπορεί να υπάρχει διαρροή αερίου.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Explosion",
+      "article": "die",
+      "plural": "Explosionen",
+      "el": "έκρηξη",
+      "exampleDe": "Wir hörten eine laute Explosion weiter unten in der Straße.",
+      "exampleEl": "Ακούσαμε μια δυνατή έκρηξη στον δρόμο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Tsunami",
+      "article": "der",
+      "plural": "Tsunamis",
+      "el": "τσουνάμι",
+      "exampleDe": "Der Tsunami traf die Küste früh am Morgen.",
+      "exampleEl": "Το τσουνάμι χτύπησε την ακτή νωρίς το πρωί.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Hurrikan",
+      "article": "der",
+      "plural": "Hurrikane",
+      "el": "τυφώνας",
+      "exampleDe": "Dieses Wochenende zieht ein Hurrikan auf die Küste zu.",
+      "exampleEl": "Ένας τυφώνας πλησιάζει την ακτή αυτό το Σαββατοκύριακο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Lawine",
+      "article": "die",
+      "plural": "Lawinen",
+      "el": "χιονοστιβάδα",
+      "exampleDe": "Eine Lawine verschüttete die Straße in den Bergen.",
+      "exampleEl": "Μια χιονοστιβάδα σκέπασε τον δρόμο στα βουνά.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Waldbrand",
+      "article": "der",
+      "plural": "Waldbrände",
+      "el": "δασική πυρκαγιά",
+      "exampleDe": "In der Nähe der Stadt brennt ein Waldbrand.",
+      "exampleEl": "Μια δασική πυρκαγιά καίει κοντά στην πόλη.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Diebstahl",
+      "article": "der",
+      "plural": "Diebstähle",
+      "el": "κλοπή",
+      "exampleDe": "Die Polizei ermittelt wegen des Diebstahls meines Fahrrads.",
+      "exampleEl": "Η αστυνομία ερευνά την κλοπή του ποδηλάτου μου.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Raubüberfall",
+      "article": "der",
+      "plural": "Raubüberfälle",
+      "el": "ληστεία",
+      "exampleDe": "Gestern gab es einen Raubüberfall auf die Bank.",
+      "exampleEl": "Χθες έγινε ληστεία στην τράπεζα.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Einbruch",
+      "article": "der",
+      "plural": "Einbrüche",
+      "el": "διάρρηξη",
+      "exampleDe": "Während unseres Urlaubs gab es bei uns einen Einbruch.",
+      "exampleEl": "Έγινε διάρρηξη στο σπίτι μας όσο λείπαμε διακοπές.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Körperverletzung",
+      "article": "die",
+      "plural": "Körperverletzungen",
+      "el": "σωματική επίθεση",
+      "exampleDe": "Er wurde wegen Körperverletzung festgenommen.",
+      "exampleEl": "Συνελήφθη για σωματική επίθεση.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "vermisste Person",
+      "article": "die",
+      "plural": "vermisste Personen",
+      "el": "αγνοούμενος",
+      "exampleDe": "Die Polizei sucht nach einer vermissten Person.",
+      "exampleEl": "Η αστυνομία ψάχνει έναν αγνοούμενο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Verbrecher",
+      "article": "der",
+      "plural": "Verbrecher",
+      "el": "εγκληματίας",
+      "exampleDe": "Die Polizei fasste den Verbrecher nach zwei Tagen.",
+      "exampleEl": "Η αστυνομία έπιασε τον εγκληματία μετά από δύο μέρες.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Verdächtiger",
+      "article": "der",
+      "plural": "Verdächtige",
+      "el": "ύποπτος",
+      "exampleDe": "Die Polizei hat gestern Abend einen Verdächtigen festgenommen.",
+      "exampleEl": "Η αστυνομία συνέλαβε έναν ύποπτο χθες το βράδυ.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Strafanzeige",
+      "article": "die",
+      "plural": "Strafanzeigen",
+      "el": "καταγγελία",
+      "exampleDe": "Ich muss wegen meines gestohlenen Handys eine Strafanzeige erstatten.",
+      "exampleEl": "Πρέπει να κάνω καταγγελία για το κλεμμένο κινητό μου.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Sirene",
+      "article": "die",
+      "plural": "Sirenen",
+      "el": "σειρήνα",
+      "exampleDe": "Wir hörten in der Ferne eine Sirene.",
+      "exampleEl": "Ακούσαμε μια σειρήνα από μακριά.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Helm",
+      "article": "der",
+      "plural": "Helme",
+      "el": "κράνος",
+      "exampleDe": "Trag beim Radfahren immer einen Helm.",
+      "exampleEl": "Φόρα πάντα κράνος όταν κάνεις ποδήλατο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwimmweste",
+      "article": "die",
+      "plural": "Schwimmwesten",
+      "el": "σωσίβιο",
+      "exampleDe": "Alle an Bord müssen eine Schwimmweste tragen.",
+      "exampleEl": "Όλοι στη βάρκα πρέπει να φορούν σωσίβιο.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Panik",
+      "article": "die",
+      "plural": "",
+      "el": "πανικός",
+      "exampleDe": "Als der Feueralarm losging, brach Panik aus.",
+      "exampleEl": "Επικράτησε πανικός όταν χτύπησε ο συναγερμός.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Waffe",
+      "article": "die",
+      "plural": "Waffen",
+      "el": "όπλο",
+      "exampleDe": "Die Polizei fand eine Waffe in seinem Auto.",
+      "exampleEl": "Η αστυνομία βρήκε ένα όπλο στο αυτοκίνητό του.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Schusswaffe",
+      "article": "die",
+      "plural": "Schusswaffen",
+      "el": "πυροβόλο όπλο",
+      "exampleDe": "Der Mann hielt eine Schusswaffe in der Hand.",
+      "exampleEl": "Ο άντρας κρατούσε ένα πιστόλι.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "Belästigung",
+      "article": "die",
+      "plural": "Belästigungen",
+      "el": "παρενόχληση",
+      "exampleDe": "Sie meldete die Belästigung ihrem Chef.",
+      "exampleEl": "Κατήγγειλε την παρενόχληση στον προϊστάμενό της.",
+      "topic": "emergencies",
+      "pos": "noun"
+    },
+    {
+      "de": "gestohlen",
+      "article": "",
+      "plural": "",
+      "el": "κλεμμένος",
+      "exampleDe": "Mein gestohlenes Fahrrad wurde im Park gefunden.",
+      "exampleEl": "Το κλεμμένο ποδήλατό μου βρέθηκε στο πάρκο.",
+      "topic": "emergencies",
+      "pos": "adj"
+    },
+    {
+      "de": "verloren",
+      "article": "",
+      "plural": "",
+      "el": "χαμένος",
+      "exampleDe": "Ich fand einen verlorenen Hund auf der Straße.",
+      "exampleEl": "Βρήκα έναν χαμένο σκύλο στον δρόμο.",
+      "topic": "emergencies",
+      "pos": "adj"
     }
   ]
 }
