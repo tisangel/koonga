@@ -9150,6 +9150,326 @@
       "exampleEl": "Αυτή η έκφραση είναι πολύ συνηθισμένη στα αγγλικά.",
       "topic": "language-learning",
       "pos": "noun"
+    },
+    {
+      "de": "Gartenarbeit",
+      "article": "die",
+      "plural": "",
+      "el": "κηπουρική",
+      "exampleDe": "Gartenarbeit ist im Frühling ein gutes Hobby.",
+      "exampleEl": "Η κηπουρική είναι καλό χόμπι για την άνοιξη.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Angeln",
+      "article": "das",
+      "plural": "",
+      "el": "ψάρεμα",
+      "exampleDe": "Angeln ist sehr ruhig und entspannend.",
+      "exampleEl": "Το ψάρεμα είναι πολύ ήσυχο και χαλαρωτικό.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Camping",
+      "article": "das",
+      "plural": "",
+      "el": "κάμπινγκ",
+      "exampleDe": "Wir mögen Camping in den Bergen.",
+      "exampleEl": "Μας αρέσει το κάμπινγκ στο βουνό.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Wandern",
+      "article": "das",
+      "plural": "",
+      "el": "πεζοπορία",
+      "exampleDe": "Wandern ist ein gutes Training.",
+      "exampleEl": "Η πεζοπορία είναι εξαιρετική άσκηση.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Fotografie",
+      "article": "die",
+      "plural": "Fotografien",
+      "el": "φωτογραφία",
+      "exampleDe": "Sie studiert Fotografie an der Kunsthochschule.",
+      "exampleEl": "Σπουδάζει φωτογραφία στη σχολή τέχνης.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Zeichnung",
+      "article": "die",
+      "plural": "Zeichnungen",
+      "el": "σχέδιο",
+      "exampleDe": "Sie hat eine Zeichnung von ihrem Hund gemacht.",
+      "exampleEl": "Έκανε ένα σχέδιο του σκύλου της.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Stricken",
+      "article": "das",
+      "plural": "",
+      "el": "πλέξιμο",
+      "exampleDe": "Meine Tante widmet sich abends dem Stricken.",
+      "exampleEl": "Η θεία μου κάνει πλέξιμο τα βράδια.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Nähen",
+      "article": "das",
+      "plural": "",
+      "el": "ραπτική",
+      "exampleDe": "Meine Mutter hat mir das Nähen beigebracht.",
+      "exampleEl": "Η μητέρα μου με έμαθε ραπτική.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Bastelarbeit",
+      "article": "die",
+      "plural": "Bastelarbeiten",
+      "el": "χειροτεχνία",
+      "exampleDe": "Die Kinder haben in der Schule Bastelarbeiten gemacht.",
+      "exampleEl": "Τα παιδιά έφτιαξαν χειροτεχνίες στο σχολείο.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Ehrenamt",
+      "article": "das",
+      "plural": "Ehrenämter",
+      "el": "εθελοντισμός",
+      "exampleDe": "Das Ehrenamt im Krankenhaus hat mir viel beigebracht.",
+      "exampleEl": "Ο εθελοντισμός στο νοσοκομείο με δίδαξε πολλά.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Meditation",
+      "article": "die",
+      "plural": "Meditationen",
+      "el": "διαλογισμός",
+      "exampleDe": "Ich mache jeden Morgen Meditation.",
+      "exampleEl": "Κάνω διαλογισμό κάθε πρωί.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Töpferei",
+      "article": "die",
+      "plural": "Töpfereien",
+      "el": "κεραμική",
+      "exampleDe": "Sie macht dienstags einen Kurs in Töpferei.",
+      "exampleEl": "Παρακολουθεί μάθημα κεραμικής τις Τρίτες.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Holzarbeit",
+      "article": "die",
+      "plural": "Holzarbeiten",
+      "el": "ξυλουργική",
+      "exampleDe": "Holzarbeit ist das Hobby meines Vaters.",
+      "exampleEl": "Η ξυλουργική είναι το χόμπι του πατέρα μου.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Origami",
+      "article": "das",
+      "plural": "",
+      "el": "όριγκαμι",
+      "exampleDe": "Sie hat mit Origami einen Papierkranich gemacht.",
+      "exampleEl": "Έφτιαξε έναν χάρτινο γερανό με όριγκαμι.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Kalligrafie",
+      "article": "die",
+      "plural": "Kalligrafien",
+      "el": "καλλιγραφία",
+      "exampleDe": "Sie lernt Kalligrafie.",
+      "exampleEl": "Μαθαίνει καλλιγραφία.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Vogelbeobachtung",
+      "article": "die",
+      "plural": "Vogelbeobachtungen",
+      "el": "παρατήρηση πουλιών",
+      "exampleDe": "Vogelbeobachtung ist früh am Morgen am schönsten.",
+      "exampleEl": "Η παρατήρηση πουλιών είναι καλύτερη νωρίς το πρωί.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Karaoke",
+      "article": "das",
+      "plural": "",
+      "el": "καραόκε",
+      "exampleDe": "Am Freitag waren wir in einer Karaoke-Bar.",
+      "exampleEl": "Τραγουδήσαμε σε ένα μπαρ με καραόκε την Παρασκευή.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Blog",
+      "article": "der",
+      "plural": "Blogs",
+      "el": "μπλογκ",
+      "exampleDe": "Sie schreibt einen Blog über ihre Reisen.",
+      "exampleEl": "Γράφει ένα μπλογκ για τα ταξίδια της.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Heimwerken",
+      "article": "das",
+      "plural": "",
+      "el": "κάντο μόνος σου",
+      "exampleDe": "Mein Mann liebt DIY-Projekte.",
+      "exampleEl": "Ο άντρας μου λατρεύει τα έργα κάντο μόνος σου.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Zelt",
+      "article": "das",
+      "plural": "Zelte",
+      "el": "σκηνή",
+      "exampleDe": "Wir haben das Zelt neben dem Fluss aufgebaut.",
+      "exampleEl": "Στήσαμε τη σκηνή δίπλα στο ποτάμι.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Schlafsack",
+      "article": "der",
+      "plural": "Schlafsäcke",
+      "el": "υπνόσακος",
+      "exampleDe": "Vergiss deinen Schlafsack nicht.",
+      "exampleEl": "Μην ξεχάσεις τον υπνόσακό σου.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Lagerfeuer",
+      "article": "das",
+      "plural": "Lagerfeuer",
+      "el": "φωτιά κατασκήνωσης",
+      "exampleDe": "Wir haben das Abendessen auf dem Lagerfeuer gekocht.",
+      "exampleEl": "Μαγειρέψαμε το δείπνο στη φωτιά κατασκήνωσης.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Campingplatz",
+      "article": "der",
+      "plural": "Campingplätze",
+      "el": "χώρος κατασκήνωσης",
+      "exampleDe": "Wir haben einen schönen Campingplatz am See gefunden.",
+      "exampleEl": "Βρήκαμε έναν ωραίο χώρο κατασκήνωσης κοντά στη λίμνη.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Freizeit",
+      "article": "die",
+      "plural": "",
+      "el": "ελεύθερος χρόνος",
+      "exampleDe": "Was machst du in deiner Freizeit?",
+      "exampleEl": "Τι κάνεις στον ελεύθερο χρόνο σου;",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Verein",
+      "article": "der",
+      "plural": "Vereine",
+      "el": "λέσχη",
+      "exampleDe": "Ich bin in der Schule einem Schach-Club beigetreten.",
+      "exampleEl": "Μπήκα στη σκακιστική λέσχη του σχολείου.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "angeln gehen",
+      "article": "",
+      "plural": "",
+      "el": "ψαρεύω",
+      "exampleDe": "Lass uns am Samstag angeln gehen.",
+      "exampleEl": "Ας πάμε να ψαρέψουμε το Σάββατο.",
+      "topic": "hobbies",
+      "pos": "verb"
+    },
+    {
+      "de": "campen",
+      "article": "",
+      "plural": "",
+      "el": "κατασκηνώνω",
+      "exampleDe": "Wir campen jeden Sommer am Fluss.",
+      "exampleEl": "Κάθε καλοκαίρι κατασκηνώνουμε δίπλα στο ποτάμι.",
+      "topic": "hobbies",
+      "pos": "verb"
+    },
+    {
+      "de": "fotografieren",
+      "article": "",
+      "plural": "",
+      "el": "τραβάω φωτογραφίες",
+      "exampleDe": "Ich fotografiere gern, wenn ich reise.",
+      "exampleEl": "Μου αρέσει να τραβάω φωτογραφίες όταν ταξιδεύω.",
+      "topic": "hobbies",
+      "pos": "verb"
+    },
+    {
+      "de": "Journal",
+      "article": "das",
+      "plural": "Journale",
+      "el": "σημειωματάριο",
+      "exampleDe": "Sie schreibt jeden Abend in ihr Journal.",
+      "exampleEl": "Γράφει στο σημειωματάριό της κάθε βράδυ.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Tagebuch",
+      "article": "das",
+      "plural": "Tagebücher",
+      "el": "ημερολόγιο",
+      "exampleDe": "Sie hat in ihrem Tagebuch über ihren Tag geschrieben.",
+      "exampleEl": "Έγραψε για τη μέρα της στο ημερολόγιό της.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Zaubertrick",
+      "article": "der",
+      "plural": "Zaubertricks",
+      "el": "μαγικό κόλπο",
+      "exampleDe": "Er hat einen Zaubertrick mit einer Münze vorgeführt.",
+      "exampleEl": "Έκανε ένα μαγικό κόλπο με ένα κέρμα.",
+      "topic": "hobbies",
+      "pos": "noun"
+    },
+    {
+      "de": "Modellbausatz",
+      "article": "der",
+      "plural": "Modellbausätze",
+      "el": "κιτ μοντελισμού",
+      "exampleDe": "Er hat einen Modellbausatz eines alten Flugzeugs gekauft.",
+      "exampleEl": "Αγόρασε ένα κιτ μοντελισμού ενός παλιού αεροπλάνου.",
+      "topic": "hobbies",
+      "pos": "noun"
     }
   ]
 }
