@@ -87,3 +87,14 @@ References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griech
 | Everyday B1 | Wasserhahn (der), plural Wasserhähne | PONS: masculine, plural *-hähne*; *βρύση*. | Keep translation and noun metadata. |
 
 | Everyday B1 | Säge (die), plural Sägen | πριόνι | PONS lists feminine *Säge*, plural *-n*, with tool sense *πριόνι* (neuter). | Keep translation and noun metadata. |
+
+## Core-deck first entries checked (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Core | ich | εγώ | PONS personal pronoun entry gives *εγώ*. | Keep. |
+| Core | du | εσύ | PONS personal pronoun entry gives *εσύ*. | Keep. |
+| Core | was | τι | PONS interrogative pronoun gives *τι*; also has relative and colloquial indefinite uses. | Keep primary question-word gloss; note the card is sense-specific. |
+| Core | zu | να, προς, σε | PONS separates preposition, adverb and infinitive conjunction senses; gives *προς* and *να* among its equivalents, with context-specific translations. | Keep multi-sense list; it is not a one-to-one substitution. |
+
+References: [PONS: ich](https://de.pons.com/übersetzung/deutsch-griechisch/ich); [PONS: du](https://de.pons.com/übersetzung/deutsch-griechisch/du); [PONS: was](https://de.pons.com/übersetzung/deutsch-griechisch/was); [PONS: zu](https://de.pons.com/übersetzung/deutsch-griechisch/zu).
