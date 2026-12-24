@@ -1,5 +1,5 @@
-const CACHE='koonga-v12';
-const FILES=['./','./index.html','./manifest.json','./icon.svg','./apple-touch-icon.png','./icon-192.png','./icon-512.png','./b1-de-el.json'];
+const CACHE='koonga-v13';
+const FILES=['./','./index.html','./manifest.json','./icon.svg','./apple-touch-icon.png','./b1-de-el.json'];
 
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
