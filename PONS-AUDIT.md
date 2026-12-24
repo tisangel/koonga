@@ -27,3 +27,29 @@ This file records individual German–Greek headword checks against the public P
 ## Next audit batches
 
 Continue through all 1,000 core headwords and all 1,000 B1 headwords. Update a card only when the PONS evidence supports a better context-appropriate translation or grammatical correction. Keep the existing examples unless independently authored corrections are needed; do not copy PONS example sentences.
+
+
+## Additional verified entries (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Überstunde (die), plural Überstunden | υπερωρία | PONS lists singular *Überstunde* (feminine; plural *-n*) as *υπερωρία*. | Corrected headword from plural-only *Überstunden* to lemma *Überstunde*; retained the plural form. |
+| Everyday B1 | Krankschreibung (die) | αναρρωτική άδεια | PONS gives *πιστοποιητικό ασθενείας* for the document. | Changed primary translation to *πιστοποιητικό ασθενείας* and retained *αναρρωτική άδεια* as a related accepted alternative (sick leave, not strictly the certificate). |
+| Everyday B1 | Arbeit (die) | δουλειά / εργασία | PONS gives *δουλειά* and *εργασία* for work/activity, plus other sense-specific translations. | No single replacement: current card needs the intended sense retained. |
+| Everyday B1 | Haus (das) | σπίτι | PONS gives *σπίτι* for home/residential house; other senses include building. | Keep for the everyday home sense. |
+| Everyday B1 | arbeiten | δουλεύω / εργάζομαι | PONS distinguishes *δουλεύω* (work/be active) and *εργάζομαι* (be employed), with additional senses. | Keep as context-dependent alternatives, not universal synonyms. |
+| Everyday B1 | mieten | νοικιάζω | PONS lists *νοικιάζω*. | Keep. |
+| Everyday B1 | kündigen | παραιτούμαι | PONS distinguishes employee resignation, employer dismissal, tenancy termination, subscription cancellation and other senses. | Keep for employee resignation only; add sense-specific alternatives before accepting other contexts. |
+
+### PONS pages checked in this batch
+
+- [Überstunde](https://el.pons.com/%CE%BC%CE%B5%CF%84%CE%AC%CF%86%CF%81%CE%B1%CF%83%CE%B7/%CE%B3%CE%B5%CF%81%CE%BC%CE%B1%CE%BD%CE%B9%CE%BA%CE%AC-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC/%C3%9Cberstunden)
+- [Krankschreibung](https://de.pons.com/übersetzung/deutsch-griechisch/Krankschreibung)
+- [Arbeit](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeit)
+- [Haus](https://de.pons.com/übersetzung/deutsch-griechisch/Haus)
+- [mieten](https://de.pons.com/übersetzung/deutsch-griechisch/mieten)
+- [kündigen](https://de.pons.com/übersetzung/deutsch-griechisch/gekündigt)
+
+## Audit coverage
+
+The checks above are individually inspected PONS entries. They do **not** constitute a completed audit of all 2,000 cards. Search-engine results are not a substitute for opening and checking each individual headword, and unreturned results are not counted as checked.
