@@ -10010,6 +10010,476 @@
       "exampleEl": "Τα παιδιά πατινάρουν στην παγωμένη λίμνη.",
       "topic": "sports",
       "pos": "verb"
+    },
+    {
+      "de": "Gitarre",
+      "article": "die",
+      "plural": "Gitarren",
+      "el": "κιθάρα",
+      "exampleDe": "Er spielt in einer kleinen Band Gitarre.",
+      "exampleEl": "Παίζει κιθάρα σε ένα μικρό συγκρότημα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Klavier",
+      "article": "das",
+      "plural": "Klaviere",
+      "el": "πιάνο",
+      "exampleDe": "Ich spiele seit drei Jahren Klavier.",
+      "exampleEl": "Κάνω μαθήματα πιάνου κάθε Τρίτη.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Violine",
+      "article": "die",
+      "plural": "Violinen",
+      "el": "βιολί",
+      "exampleDe": "Sie spielt Violine, seit sie sechs ist.",
+      "exampleEl": "Παίζει βιολί από έξι χρονών.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Schlagzeug",
+      "article": "das",
+      "plural": "Schlagzeuge",
+      "el": "τύμπανα",
+      "exampleDe": "Mein Nachbar übt jeden Abend Schlagzeug.",
+      "exampleEl": "Ο γείτονάς μου εξασκείται στα τύμπανα κάθε βράδυ.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Flöte",
+      "article": "die",
+      "plural": "Flöten",
+      "el": "φλάουτο",
+      "exampleDe": "Sie spielt Flöte im Schulorchester.",
+      "exampleEl": "Παίζει φλάουτο στη σχολική ορχήστρα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Trompete",
+      "article": "die",
+      "plural": "Trompeten",
+      "el": "τρομπέτα",
+      "exampleDe": "Er spielt Trompete in einer Jazzgruppe.",
+      "exampleEl": "Παίζει τρομπέτα σε ένα τζαζ συγκρότημα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Saxofon",
+      "article": "das",
+      "plural": "Saxofone",
+      "el": "σαξόφωνο",
+      "exampleDe": "Er spielte ein langes Solo auf dem Saxofon.",
+      "exampleEl": "Έπαιξε ένα μεγάλο σόλο στο σαξόφωνο.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Cello",
+      "article": "das",
+      "plural": "Cellos",
+      "el": "τσέλο",
+      "exampleDe": "Sie sitzt ganz gerade, wenn sie Cello spielt.",
+      "exampleEl": "Κάθεται πολύ ίσια όταν παίζει τσέλο.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "E-Bass",
+      "article": "der",
+      "plural": "E-Bässe",
+      "el": "μπάσο",
+      "exampleDe": "Er spielt den E-Bass in unserer Band.",
+      "exampleEl": "Παίζει μπάσο στο συγκρότημά μας.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Akkordeon",
+      "article": "das",
+      "plural": "Akkordeons",
+      "el": "ακορντεόν",
+      "exampleDe": "Ein alter Mann spielte auf der Straße Akkordeon.",
+      "exampleEl": "Ένας ηλικιωμένος έπαιζε ακορντεόν στον δρόμο.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Mikrofon",
+      "article": "das",
+      "plural": "Mikrofone",
+      "el": "μικρόφωνο",
+      "exampleDe": "Bitte sprechen Sie ins Mikrofon.",
+      "exampleEl": "Παρακαλώ μιλήστε στο μικρόφωνο.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Lautsprecher",
+      "article": "der",
+      "plural": "Lautsprecher",
+      "el": "ηχείο",
+      "exampleDe": "Die Durchsage kam über den Lautsprecher.",
+      "exampleEl": "Η ανακοίνωση ακούστηκε από το μεγάφωνο.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Melodie",
+      "article": "die",
+      "plural": "Melodien",
+      "el": "μελωδία",
+      "exampleDe": "Ich kann die Melodie dieses Liedes nicht vergessen.",
+      "exampleEl": "Δεν μπορώ να ξεχάσω τη μελωδία αυτού του τραγουδιού.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Rhythmus",
+      "article": "der",
+      "plural": "Rhythmen",
+      "el": "ρυθμός",
+      "exampleDe": "Ich mag den Rhythmus dieses Liedes.",
+      "exampleEl": "Μου αρέσει ο ρυθμός αυτού του τραγουδιού.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Note",
+      "article": "die",
+      "plural": "Noten",
+      "el": "νότα",
+      "exampleDe": "Sie hat die falsche Note gespielt.",
+      "exampleEl": "Έπαιξε λάθος νότα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Akkord",
+      "article": "der",
+      "plural": "Akkorde",
+      "el": "συγχορδία",
+      "exampleDe": "Er hat drei Akkorde auf der Gitarre gelernt.",
+      "exampleEl": "Έμαθε τρεις συγχορδίες στην κιθάρα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Tonleiter",
+      "article": "die",
+      "plural": "Tonleitern",
+      "el": "μουσική κλίμακα",
+      "exampleDe": "Die Schüler üben jeden Morgen eine Tonleiter.",
+      "exampleEl": "Οι μαθητές εξασκούνται σε μια μουσική κλίμακα κάθε πρωί.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Liedtext",
+      "article": "der",
+      "plural": "Liedtexte",
+      "el": "στίχοι",
+      "exampleDe": "Ich verstehe den Liedtext dieses Liedes nicht.",
+      "exampleEl": "Δεν καταλαβαίνω τους στίχους αυτού του τραγουδιού.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Refrain",
+      "article": "der",
+      "plural": "Refrains",
+      "el": "ρεφρέν",
+      "exampleDe": "Alle sangen zusammen den Refrain.",
+      "exampleEl": "Όλοι τραγούδησαν μαζί το ρεφρέν.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Album",
+      "article": "das",
+      "plural": "Alben",
+      "el": "άλμπουμ",
+      "exampleDe": "Ihr neues Album erscheint nächsten Monat.",
+      "exampleEl": "Το νέο τους άλμπουμ κυκλοφορεί τον επόμενο μήνα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Band",
+      "article": "die",
+      "plural": "Bands",
+      "el": "συγκρότημα",
+      "exampleDe": "Meine Freunde und ich haben eine Band gegründet.",
+      "exampleEl": "Εγώ και οι φίλοι μου φτιάξαμε ένα συγκρότημα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Orchester",
+      "article": "das",
+      "plural": "Orchester",
+      "el": "ορχήστρα",
+      "exampleDe": "Das Orchester spielte zwei Stunden lang.",
+      "exampleEl": "Η ορχήστρα έπαιξε για δύο ώρες.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Chor",
+      "article": "der",
+      "plural": "Chöre",
+      "el": "χορωδία",
+      "exampleDe": "Sie singt im Chor der Kirche.",
+      "exampleEl": "Τραγουδά στη χορωδία της εκκλησίας.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Dirigent",
+      "article": "der",
+      "plural": "Dirigenten",
+      "el": "μαέστρος",
+      "exampleDe": "Der Dirigent hob die Hände, und die Musik begann.",
+      "exampleEl": "Ο μαέστρος σήκωσε τα χέρια του και η μουσική άρχισε.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Komponist",
+      "article": "der",
+      "plural": "Komponisten",
+      "el": "συνθέτης",
+      "exampleDe": "Mozart war ein berühmter Komponist.",
+      "exampleEl": "Ο Μότσαρτ ήταν διάσημος συνθέτης.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "DJ",
+      "article": "der",
+      "plural": "DJs",
+      "el": "ντι τζέι",
+      "exampleDe": "Der DJ spielte die ganze Nacht Lieder.",
+      "exampleEl": "Ο ντι τζέι έπαιζε τραγούδια όλη νύχτα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Bühne",
+      "article": "die",
+      "plural": "Bühnen",
+      "el": "σκηνή",
+      "exampleDe": "Die Sängerin ging auf die Bühne.",
+      "exampleEl": "Η τραγουδίστρια ανέβηκε στη σκηνή.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Publikum",
+      "article": "das",
+      "plural": "",
+      "el": "κοινό",
+      "exampleDe": "Das Publikum klatschte lange.",
+      "exampleEl": "Το κοινό χειροκρότησε για πολλή ώρα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Probe",
+      "article": "die",
+      "plural": "Proben",
+      "el": "πρόβα",
+      "exampleDe": "Morgen um fünf haben wir eine Probe.",
+      "exampleEl": "Αύριο στις πέντε έχουμε πρόβα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "komponieren",
+      "article": "",
+      "plural": "",
+      "el": "συνθέτω",
+      "exampleDe": "Er komponiert gern Lieder am Klavier.",
+      "exampleEl": "Του αρέσει να συνθέτει τραγούδια στο πιάνο.",
+      "topic": "music",
+      "pos": "verb"
+    },
+    {
+      "de": "stimmen",
+      "article": "",
+      "plural": "",
+      "el": "κουρδίζω",
+      "exampleDe": "Ich muss meine Gitarre vor dem Auftritt stimmen.",
+      "exampleEl": "Πρέπει να κουρδίσω την κιθάρα μου πριν από την παράσταση.",
+      "topic": "music",
+      "pos": "verb"
+    },
+    {
+      "de": "Noten",
+      "article": "die",
+      "plural": "",
+      "el": "παρτιτούρα",
+      "exampleDe": "Sie legte die Noten aufs Klavier.",
+      "exampleEl": "Έβαλε την παρτιτούρα πάνω στο πιάνο.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Genre",
+      "article": "das",
+      "plural": "Genres",
+      "el": "είδος",
+      "exampleDe": "Welches Genre gefällt dir am besten?",
+      "exampleEl": "Ποιο είδος σου αρέσει περισσότερο;",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "klassische Musik",
+      "article": "die",
+      "plural": "",
+      "el": "κλασική μουσική",
+      "exampleDe": "Meine Eltern lieben klassische Musik.",
+      "exampleEl": "Στους γονείς μου αρέσει η κλασική μουσική.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Popmusik",
+      "article": "die",
+      "plural": "",
+      "el": "ποπ μουσική",
+      "exampleDe": "Sie hört meistens Popmusik.",
+      "exampleEl": "Ακούει κυρίως ποπ μουσική.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Rockmusik",
+      "article": "die",
+      "plural": "",
+      "el": "ροκ μουσική",
+      "exampleDe": "Mein Bruder liebt Rockmusik.",
+      "exampleEl": "Ο αδελφός μου λατρεύει τη ροκ μουσική.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Jazz",
+      "article": "der",
+      "plural": "",
+      "el": "τζαζ",
+      "exampleDe": "Wir hörten Jazz in einem kleinen Café.",
+      "exampleEl": "Ακούσαμε τζαζ σε ένα μικρό καφέ.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Volksmusik",
+      "article": "die",
+      "plural": "",
+      "el": "παραδοσιακή μουσική",
+      "exampleDe": "Volksmusik erzählt oft alte Geschichten.",
+      "exampleEl": "Η παραδοσιακή μουσική λέει συχνά παλιές ιστορίες.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Hip-Hop",
+      "article": "der",
+      "plural": "",
+      "el": "χιπ χοπ",
+      "exampleDe": "Mein Cousin hört den ganzen Tag Hip-Hop.",
+      "exampleEl": "Ο ξάδελφός μου ακούει χιπ χοπ όλη μέρα.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "elektronische Musik",
+      "article": "die",
+      "plural": "",
+      "el": "ηλεκτρονική μουσική",
+      "exampleDe": "Er macht elektronische Musik auf seinem Computer.",
+      "exampleEl": "Φτιάχνει ηλεκτρονική μουσική στον υπολογιστή του.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Oper",
+      "article": "die",
+      "plural": "Opern",
+      "el": "όπερα",
+      "exampleDe": "Wir haben in Rom eine Oper gesehen.",
+      "exampleEl": "Είδαμε μια όπερα στη Ρώμη.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Musical",
+      "article": "das",
+      "plural": "Musicals",
+      "el": "μιούζικαλ",
+      "exampleDe": "Wir haben am Samstag ein Musical gesehen.",
+      "exampleEl": "Το Σάββατο πήγαμε να δούμε ένα μιούζικαλ.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Playlist",
+      "article": "die",
+      "plural": "Playlists",
+      "el": "λίστα αναπαραγωγής",
+      "exampleDe": "Ich habe eine neue Playlist für die Reise gemacht.",
+      "exampleEl": "Έφτιαξα μια νέα λίστα αναπαραγωγής για το ταξίδι.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "pfeifen",
+      "article": "",
+      "plural": "",
+      "el": "σφυρίζω",
+      "exampleDe": "Er pfeift gern bei der Arbeit.",
+      "exampleEl": "Του αρέσει να σφυρίζει όταν δουλεύει.",
+      "topic": "music",
+      "pos": "verb"
+    },
+    {
+      "de": "summen",
+      "article": "",
+      "plural": "",
+      "el": "σιγοτραγουδώ",
+      "exampleDe": "Sie summt gern beim Kochen.",
+      "exampleEl": "Της αρέσει να σιγοτραγουδά όταν μαγειρεύει.",
+      "topic": "music",
+      "pos": "verb"
+    },
+    {
+      "de": "Schallplatte",
+      "article": "die",
+      "plural": "Schallplatten",
+      "el": "δίσκος βινυλίου",
+      "exampleDe": "Mein Vater hat eine große Sammlung von Schallplatten.",
+      "exampleEl": "Ο πατέρας μου έχει μεγάλη συλλογή από δίσκους βινυλίου.",
+      "topic": "music",
+      "pos": "noun"
+    },
+    {
+      "de": "Instrument",
+      "article": "das",
+      "plural": "Instrumente",
+      "el": "όργανο",
+      "exampleDe": "Welches Instrument spielst du?",
+      "exampleEl": "Ποιο όργανο παίζεις;",
+      "topic": "music",
+      "pos": "noun"
     }
   ]
 }
