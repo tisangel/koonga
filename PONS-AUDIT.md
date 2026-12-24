@@ -105,3 +105,6 @@ References: [PONS: ich](https://de.pons.com/übersetzung/deutsch-griechisch/ich)
 | Core | aber | αλλά | PONS conjunction entry gives *αλλά*, *όμως*; particle uses can be *μα*. | Keep primary gloss; note alternatives depend on use. |
 
 References: [PONS: er](https://de.pons.com/übersetzung/deutsch-griechisch/er); [PONS: in](https://de.pons.com/übersetzung/deutsch-griechisch/in); [PONS: dass](https://de.pons.com/übersetzung/deutsch-griechisch/dass); [PONS: aber](https://de.pons.com/übersetzung/deutsch-griechisch/aber).
+
+| Everyday B1 | Nagel (der), plural Nägel | νύχι | PONS distinguishes the metal nail (*καρφί*) from fingernail/toenail (*νύχι*); noun is masculine, plural *Nägel*. | Keep body-part gloss *νύχι* and metadata. |
+Reference: [PONS: Nagel](https://de.pons.com/übersetzung/deutsch-griechisch/Nagel).
