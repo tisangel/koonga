@@ -5430,6 +5430,206 @@
       "exampleEl": "Ο ταχυδρόμος έρχεται κάθε πρωί στις δέκα.",
       "topic": "telecom",
       "pos": "noun"
+    },
+    {
+      "de": "Rathaus",
+      "article": "das",
+      "plural": "Rathäuser",
+      "el": "δημαρχείο",
+      "exampleDe": "Die Hochzeit findet am Samstag im Rathaus statt.",
+      "exampleEl": "Ο γάμος θα γίνει στο δημαρχείο το Σάββατο.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Feuerwache",
+      "article": "die",
+      "plural": "Feuerwachen",
+      "el": "πυροσβεστικός σταθμός",
+      "exampleDe": "Die Feuerwache liegt neben der Schule.",
+      "exampleEl": "Ο πυροσβεστικός σταθμός είναι δίπλα στο σχολείο.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Moschee",
+      "article": "die",
+      "plural": "Moscheen",
+      "el": "τζαμί",
+      "exampleDe": "Sie gehen jeden Freitag in die Moschee.",
+      "exampleEl": "Πηγαίνουν στο τζαμί κάθε Παρασκευή.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Synagoge",
+      "article": "die",
+      "plural": "Synagogen",
+      "el": "συναγωγή",
+      "exampleDe": "Die Synagoge liegt an der Ecke der Hauptstraße.",
+      "exampleEl": "Η συναγωγή βρίσκεται στη γωνία της κεντρικής οδού.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Kathedrale",
+      "article": "die",
+      "plural": "Kathedralen",
+      "el": "καθεδρικός ναός",
+      "exampleDe": "Die Kathedrale ist das älteste Gebäude der Stadt.",
+      "exampleEl": "Ο καθεδρικός ναός είναι το αρχαιότερο κτίριο της πόλης.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Waschsalon",
+      "article": "der",
+      "plural": "Waschsalons",
+      "el": "αυτοεξυπηρετούμενο πλυντήριο",
+      "exampleDe": "Meine Waschmaschine ist kaputt, deshalb gehe ich in den Waschsalon.",
+      "exampleEl": "Το πλυντήριό μου χάλασε, γι' αυτό πηγαίνω στο αυτοεξυπηρετούμενο πλυντήριο.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Kunstgalerie",
+      "article": "die",
+      "plural": "Kunstgalerien",
+      "el": "γκαλερί",
+      "exampleDe": "Wir haben den Nachmittag in der Kunstgalerie verbracht.",
+      "exampleEl": "Περάσαμε το απόγευμα στην γκαλερί.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Nachtclub",
+      "article": "der",
+      "plural": "Nachtclubs",
+      "el": "κλαμπ",
+      "exampleDe": "Sie haben die ganze Nacht im Nachtclub getanzt.",
+      "exampleEl": "Χόρευαν όλη νύχτα στο κλαμπ.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Altstadt",
+      "article": "die",
+      "plural": "Altstädte",
+      "el": "παλιά πόλη",
+      "exampleDe": "Nach dem Mittagessen sind wir durch die Altstadt gelaufen.",
+      "exampleEl": "Περπατήσαμε στην παλιά πόλη μετά το μεσημεριανό.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Wolkenkratzer",
+      "article": "der",
+      "plural": "Wolkenkratzer",
+      "el": "ουρανοξύστης",
+      "exampleDe": "Von diesem Wolkenkratzer sieht man die ganze Stadt.",
+      "exampleEl": "Από εκείνον τον ουρανοξύστη φαίνεται όλη η πόλη.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Mehrfamilienhaus",
+      "article": "das",
+      "plural": "Mehrfamilienhäuser",
+      "el": "πολυκατοικία",
+      "exampleDe": "Wir wohnen in einem großen Mehrfamilienhaus in der Nähe des Parks.",
+      "exampleEl": "Μένουμε σε μια μεγάλη πολυκατοικία κοντά στο πάρκο.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Allee",
+      "article": "die",
+      "plural": "Alleen",
+      "el": "λεωφόρος",
+      "exampleDe": "Das Hotel liegt an einer breiten Allee mit vielen Bäumen.",
+      "exampleEl": "Το ξενοδοχείο βρίσκεται σε μια φαρδιά λεωφόρο με πολλά δέντρα.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Fußgängerzone",
+      "article": "die",
+      "plural": "Fußgängerzonen",
+      "el": "πεζόδρομος",
+      "exampleDe": "Die Innenstadt ist eine Fußgängerzone.",
+      "exampleEl": "Το κέντρο της πόλης είναι πεζόδρομος.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Bank",
+      "article": "die",
+      "plural": "Bänke",
+      "el": "παγκάκι",
+      "exampleDe": "Setzen wir uns kurz auf die Bank.",
+      "exampleEl": "Ας καθίσουμε λίγο σε εκείνο το παγκάκι.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Springbrunnen",
+      "article": "der",
+      "plural": "Springbrunnen",
+      "el": "σιντριβάνι",
+      "exampleDe": "Kinder spielten am Springbrunnen.",
+      "exampleEl": "Τα παιδιά έπαιζαν κοντά στο σιντριβάνι.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "gegenüber",
+      "article": "",
+      "plural": "",
+      "el": "απέναντι από",
+      "exampleDe": "Die Bank ist der Post gegenüber.",
+      "exampleEl": "Η τράπεζα είναι απέναντι από το ταχυδρομείο.",
+      "topic": "city",
+      "pos": "prep"
+    },
+    {
+      "de": "Häuserblock",
+      "article": "der",
+      "plural": "Häuserblöcke",
+      "el": "οικοδομικό τετράγωνο",
+      "exampleDe": "Der Laden ist nur zwei Blocks von hier entfernt.",
+      "exampleEl": "Το κατάστημα είναι δύο τετράγωνα από εδώ.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Touristeninformation",
+      "article": "die",
+      "plural": "Touristeninformationen",
+      "el": "γραφείο τουριστικών πληροφοριών",
+      "exampleDe": "Fragen wir in der Touristeninformation nach einem Stadtplan.",
+      "exampleEl": "Ας ρωτήσουμε στο γραφείο τουριστικών πληροφοριών για έναν χάρτη.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Wahrzeichen",
+      "article": "das",
+      "plural": "Wahrzeichen",
+      "el": "ορόσημο",
+      "exampleDe": "Der Turm ist das berühmteste Wahrzeichen der Stadt.",
+      "exampleEl": "Ο πύργος είναι το πιο διάσημο ορόσημο της πόλης.",
+      "topic": "city",
+      "pos": "noun"
+    },
+    {
+      "de": "Stadtrand",
+      "article": "der",
+      "plural": "Stadtränder",
+      "el": "περίχωρα",
+      "exampleDe": "Sie wohnen am Stadtrand.",
+      "exampleEl": "Μένουν στα περίχωρα της πόλης.",
+      "topic": "city",
+      "pos": "noun"
     }
   ]
 }
