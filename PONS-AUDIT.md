@@ -128,3 +128,13 @@ References: [PONS: Verstauchung](https://de.pons.com/übersetzung/deutsch-griech
 | Everyday B1 | Freiberufler (der) | PONS lists *Freiberufler(in)* with Greek *ελεύθερος επαγγελματίας* (masculine) and *ελεύθερη επαγγελματίας* (feminine). | Keep male form; note app should represent feminine counterpart separately if desired. |
 
 References: [PONS: Bericht](https://de.pons.com/übersetzung/deutsch-griechisch/Bericht); [PONS: Gewerkschaft](https://de.pons.com/übersetzung/deutsch-griechisch/Gewerkschaft); [PONS: Streik](https://de.pons.com/übersetzung/deutsch-griechisch/Streik); [PONS: Freiberufler](https://de.pons.com/übersetzung/deutsch-griechisch/Freiberufler); [PONS: Geschäftsreise](https://de.pons.com/übersetzung/deutsch-griechisch/Geschäftsreise).
+
+## Additional PONS lookup results (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | selbstständig | PONS distinguishes *unabhängig* = *ανεξάρτητος*, *beruflich* = *ελεύθερος*, *eigenständig* = *αυτόνομος*, and *allein* = *μόνος μου*. | Kept *αυτοαπασχολούμενος* for the intended employment sense and added the verified adjective senses as alternatives. |
+| Core | Arbeit (die), plural Arbeiten | PONS gives *δουλειά/εργασία* for activity, *δουλειά/θέση* for job, *έργο* for a work/product, and *κόπος* for effort. | Current multi-sense card remains context-dependent; its glosses are valid but incomplete for all senses. |
+| Everyday B1 | Lebenslauf (der), plural Lebensläufe | PONS separates *βιογραφία* (life story) from *βιογραφικό σημείωμα* (job CV). | Confirmed that the app's *βιογραφικό* is correct for job application context. |
+
+References: [PONS: selbstständig](https://de.pons.com/übersetzung/deutsch-griechisch/selbst%C3%A4ndige); [PONS: Arbeit](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeit); [PONS: Lebenslauf](https://de.pons.com/übersetzung/deutsch-griechisch/Lebenslauf).
