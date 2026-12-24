@@ -737,7 +737,10 @@
       "altDe": [
         "Unterkunft"
       ],
-      "altEl": []
+      "altEl": [
+        "κατοικίες",
+        "δωμάτιο"
+      ]
     },
     {
       "de": "Waschmaschine",
