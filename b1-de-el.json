@@ -8504,7 +8504,11 @@
       "exampleDe": "Stell den Wasserkocher an, ich mache Tee.",
       "exampleEl": "Βάλε τον βραστήρα να βράσει, κι εγώ θα φτιάξω τσάι.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Wasserkessel"
+      ],
+      "altEl": []
     },
     {
       "de": "Deckel",
@@ -8514,7 +8518,9 @@
       "exampleDe": "Mach den Deckel auf den Topf.",
       "exampleEl": "Βάλε το καπάκι στην κατσαρόλα.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schneidebrett",
@@ -8524,7 +8530,13 @@
       "exampleDe": "Schneide die Zwiebeln auf dem Schneidebrett.",
       "exampleEl": "Κόψε τα κρεμμύδια πάνω στο ξύλο κοπής.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schneidbrett"
+      ],
+      "altEl": [
+        "επιφάνεια κοπής"
+      ]
     },
     {
       "de": "Reibe",
@@ -8534,7 +8546,9 @@
       "exampleDe": "Nimm eine Reibe für den Käse.",
       "exampleEl": "Χρησιμοποίησε τον τρίφτη για το τυρί.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schöpfkelle",
@@ -8544,7 +8558,12 @@
       "exampleDe": "Nimm die Schöpfkelle, um die Suppe zu servieren.",
       "exampleEl": "Σέρβιρε τη σούπα με την κουτάλα.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kelle",
+        "Suppenkelle"
+      ],
+      "altEl": []
     },
     {
       "de": "Mikrowelle",
@@ -8554,7 +8573,13 @@
       "exampleDe": "Erhitze die Suppe zwei Minuten in der Mikrowelle.",
       "exampleEl": "Ζέστανε τη σούπα στον φούρνο μικροκυμάτων για δύο λεπτά.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Mikrowellenherd"
+      ],
+      "altEl": [
+        "μικροκύματα"
+      ]
     },
     {
       "de": "Herd",
@@ -8564,7 +8589,9 @@
       "exampleDe": "Mach den Herd aus, bevor du gehst.",
       "exampleEl": "Κλείσε την κουζίνα πριν φύγεις.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mixer",
@@ -8574,7 +8601,11 @@
       "exampleDe": "Ich habe im Mixer einen Smoothie gemacht.",
       "exampleEl": "Έφτιαξα ένα σμούθι στο μπλέντερ.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Standmixer"
+      ],
+      "altEl": []
     },
     {
       "de": "Geschirrspüler",
@@ -8584,7 +8615,11 @@
       "exampleDe": "Bitte stell die Teller in den Geschirrspüler.",
       "exampleEl": "Βάλε τα πιάτα στο πλυντήριο πιάτων, παρακαλώ.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Spülmaschine"
+      ],
+      "altEl": []
     },
     {
       "de": "Toaster",
@@ -8594,7 +8629,9 @@
       "exampleDe": "Leg zwei Scheiben Brot in den Toaster.",
       "exampleEl": "Βάλε δύο φέτες ψωμί στη φρυγανιέρα.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kaffeemaschine",
@@ -8604,7 +8641,9 @@
       "exampleDe": "Ich schalte jeden Morgen die Kaffeemaschine ein.",
       "exampleEl": "Ανοίγω την καφετιέρα κάθε πρωί.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gefrierschrank",
@@ -8614,7 +8653,13 @@
       "exampleDe": "Stell das Eis in den Gefrierschrank.",
       "exampleEl": "Βάλε το παγωτό στον καταψύκτη.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Tiefkühlschrank"
+      ],
+      "altEl": [
+        "κατάψυξη"
+      ]
     },
     {
       "de": "Teelöffel",
@@ -8624,7 +8669,11 @@
       "exampleDe": "Gib einen Teelöffel Zucker dazu.",
       "exampleEl": "Πρόσθεσε ένα κουταλάκι του γλυκού ζάχαρη.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κουταλάκι"
+      ]
     },
     {
       "de": "Esslöffel",
@@ -8634,7 +8683,9 @@
       "exampleDe": "Gib zwei Esslöffel Olivenöl dazu.",
       "exampleEl": "Πρόσθεσε δύο κουτάλια της σούπας ελαιόλαδο.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "hacken",
@@ -8644,7 +8695,9 @@
       "exampleDe": "Hacke bitte die Zwiebeln.",
       "exampleEl": "Ψιλόκοψε τα κρεμμύδια, παρακαλώ.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "in Scheiben schneiden",
@@ -8654,7 +8707,9 @@
       "exampleDe": "Schneide die Tomaten in Scheiben und lege sie aufs Brot.",
       "exampleEl": "Κόψε σε φέτες τις ντομάτες και βάλε τες πάνω στο ψωμί.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "schälen",
@@ -8664,7 +8719,9 @@
       "exampleDe": "Kannst du die Kartoffeln schälen?",
       "exampleEl": "Μπορείς να ξεφλουδίσεις τις πατάτες;",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "reiben",
@@ -8674,7 +8731,9 @@
       "exampleDe": "Reibe etwas Käse über die Nudeln.",
       "exampleEl": "Τρίψε λίγο τυρί πάνω από τα μακαρόνια.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "verquirlen",
@@ -8684,7 +8743,13 @@
       "exampleDe": "Verquirle die Eier mit etwas Milch.",
       "exampleEl": "Χτύπησε τα αυγά με λίγο γάλα.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "schlagen"
+      ],
+      "altEl": [
+        "χτυπάω"
+      ]
     },
     {
       "de": "im Ofen braten",
@@ -8694,7 +8759,9 @@
       "exampleDe": "Wir braten jeden Sonntag ein Hähnchen im Ofen.",
       "exampleEl": "Ψήνουμε στον φούρνο ένα κοτόπουλο κάθε Κυριακή.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "grillen",
@@ -8704,7 +8771,9 @@
       "exampleDe": "Im Sommer grillen wir Fisch.",
       "exampleEl": "Το καλοκαίρι ψήνουμε στη σχάρα ψάρι.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "dämpfen",
@@ -8714,7 +8783,11 @@
       "exampleDe": "Dämpfe den Brokkoli fünf Minuten.",
       "exampleEl": "Μαγείρεψε στον ατμό το μπρόκολο για πέντε λεπτά.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "βράζω στον ατμό"
+      ]
     },
     {
       "de": "auftauen",
@@ -8724,7 +8797,9 @@
       "exampleDe": "Ich muss das Hähnchen auftauen.",
       "exampleEl": "Πρέπει να ξεπαγώσω το κοτόπουλο.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "marinieren",
@@ -8734,7 +8809,9 @@
       "exampleDe": "Marin­iere das Hähnchen zwei Stunden lang.",
       "exampleEl": "Μαρινάρισε το κοτόπουλο για δύο ώρες.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "würzen",
@@ -8744,7 +8821,9 @@
       "exampleDe": "Würze die Suppe mit Salz und Pfeffer.",
       "exampleEl": "Καρύκευσε τη σούπα με αλάτι και πιπέρι.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "den Tisch decken",
@@ -8754,7 +8833,9 @@
       "exampleDe": "Kannst du bitte den Tisch decken?",
       "exampleEl": "Μπορείς να στρώσεις το τραπέζι, παρακαλώ;",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "abwaschen",
@@ -8764,7 +8845,11 @@
       "exampleDe": "Ich werde nach dem Essen abwaschen.",
       "exampleEl": "Θα πλύνω τα πιάτα μετά το δείπνο.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "spülen"
+      ],
+      "altEl": []
     },
     {
       "de": "kneten",
@@ -8774,7 +8859,9 @@
       "exampleDe": "Knete den Teig zehn Minuten lang.",
       "exampleEl": "Ζύμωσε τη ζύμη για δέκα λεπτά.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "abkühlen lassen",
@@ -8784,7 +8871,13 @@
       "exampleDe": "Lass den Kuchen abkühlen, bevor du ihn anschneidest.",
       "exampleEl": "Άφησε να κρυώσει το κέικ πριν το κόψεις.",
       "topic": "cooking",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "auskühlen lassen"
+      ],
+      "altEl": [
+        "περιμένω να κρυώσει"
+      ]
     },
     {
       "de": "knusprig",
@@ -8794,7 +8887,11 @@
       "exampleDe": "Ich mag meinen Speck knusprig.",
       "exampleEl": "Μου αρέσει το μπέικον μου τραγανό.",
       "topic": "cooking",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "kross"
+      ],
+      "altEl": []
     },
     {
       "de": "saftig",
@@ -8804,7 +8901,9 @@
       "exampleDe": "Diese Orange ist sehr saftig.",
       "exampleEl": "Αυτό το πορτοκάλι είναι πολύ ζουμερό.",
       "topic": "cooking",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zutat",
@@ -8814,7 +8913,9 @@
       "exampleDe": "Eier sind die wichtigste Zutat in diesem Rezept.",
       "exampleEl": "Τα αυγά είναι το βασικό υλικό σε αυτή τη συνταγή.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Prise",
@@ -8824,7 +8925,9 @@
       "exampleDe": "Gib eine Prise Salz dazu.",
       "exampleEl": "Πρόσθεσε μια πρέζα αλάτι.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Teig",
@@ -8834,7 +8937,9 @@
       "exampleDe": "Lass den Teig eine Stunde ruhen.",
       "exampleEl": "Άφησε τη ζύμη να ξεκουραστεί για μία ώρα.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hefe",
@@ -8844,7 +8949,9 @@
       "exampleDe": "Brot braucht Hefe, um aufzugehen.",
       "exampleEl": "Το ψωμί χρειάζεται μαγιά για να φουσκώσει.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Backpulver",
@@ -8854,7 +8961,9 @@
       "exampleDe": "Gib einen Teelöffel Backpulver zum Mehl.",
       "exampleEl": "Πρόσθεσε ένα κουταλάκι μπέικιν πάουντερ στο αλεύρι.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zimt",
@@ -8864,7 +8973,9 @@
       "exampleDe": "Ich gebe Zimt in meinen Kaffee.",
       "exampleEl": "Βάζω κανέλα στον καφέ μου.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Brühe",
@@ -8874,7 +8985,11 @@
       "exampleDe": "Für die Suppe nimmt man Gemüse und Brühe.",
       "exampleEl": "Η σούπα φτιάχνεται με ζωμό κοτόπουλου.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bouillon"
+      ],
+      "altEl": []
     },
     {
       "de": "Kochen",
@@ -8884,7 +8999,11 @@
       "exampleDe": "Kochen ist mein liebstes Hobby.",
       "exampleEl": "Το μαγείρεμα είναι το αγαπημένο μου χόμπι.",
       "topic": "cooking",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "μαγειρική"
+      ]
     },
     {
       "de": "Visum",
@@ -8894,7 +9013,11 @@
       "exampleDe": "Man braucht ein Visum, um in das Land einzureisen.",
       "exampleEl": "Χρειάζεσαι βίζα για να μπεις στη χώρα.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "θεώρηση"
+      ]
     },
     {
       "de": "Aufenthaltstitel",
@@ -8904,7 +9027,11 @@
       "exampleDe": "Er hat einen Aufenthaltstitel für zwei Jahre.",
       "exampleEl": "Έχει άδεια διαμονής για δύο χρόνια.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Aufenthaltserlaubnis"
+      ],
+      "altEl": []
     },
     {
       "de": "Niederlassungserlaubnis",
@@ -8914,7 +9041,11 @@
       "exampleDe": "Nach fünf Jahren kannst du die Niederlassungserlaubnis beantragen.",
       "exampleEl": "Μετά από πέντε χρόνια μπορείς να κάνεις αίτηση για μόνιμη διαμονή.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Daueraufenthaltsrecht"
+      ],
+      "altEl": []
     },
     {
       "de": "befristete Aufenthaltserlaubnis",
@@ -8924,7 +9055,11 @@
       "exampleDe": "Sie hat eine befristete Aufenthaltserlaubnis, solange sie hier studiert.",
       "exampleEl": "Έχει προσωρινή διαμονή όσο σπουδάζει εδώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "befristeter Aufenthaltstitel"
+      ],
+      "altEl": []
     },
     {
       "de": "Arbeitserlaubnis",
@@ -8934,7 +9069,11 @@
       "exampleDe": "Ohne Arbeitserlaubnis kannst du die Stelle nicht antreten.",
       "exampleEl": "Δεν μπορείς να ξεκινήσεις τη δουλειά χωρίς άδεια εργασίας.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Arbeitsgenehmigung"
+      ],
+      "altEl": []
     },
     {
       "de": "Staatsbürgerschaft",
@@ -8944,7 +9083,13 @@
       "exampleDe": "Sie hat die kanadische Staatsbürgerschaft.",
       "exampleEl": "Έχει καναδική ιθαγένεια.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Staatsangehörigkeit"
+      ],
+      "altEl": [
+        "υπηκοότητα"
+      ]
     },
     {
       "de": "Einbürgerung",
@@ -8954,7 +9099,9 @@
       "exampleDe": "Die Einbürgerung dauert meist mehrere Jahre.",
       "exampleEl": "Η πολιτογράφηση συνήθως διαρκεί αρκετά χρόνια.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Einwanderung",
@@ -8964,7 +9111,11 @@
       "exampleDe": "Die Einwanderung in dieses Land hat zugenommen.",
       "exampleEl": "Η μετανάστευση προς αυτή τη χώρα έχει αυξηθεί.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zuwanderung"
+      ],
+      "altEl": []
     },
     {
       "de": "Einwanderungsbehörde",
@@ -8974,7 +9125,13 @@
       "exampleDe": "Wir haben um neun Uhr einen Termin bei der Einwanderungsbehörde.",
       "exampleEl": "Έχουμε ραντεβού στην υπηρεσία μετανάστευσης στις εννιά.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Ausländeramt"
+      ],
+      "altEl": [
+        "υπηρεσία αλλοδαπών"
+      ]
     },
     {
       "de": "Konsulat",
@@ -8984,7 +9141,9 @@
       "exampleDe": "Das Konsulat liegt in der Innenstadt, in der Nähe des Parks.",
       "exampleEl": "Το προξενείο είναι στο κέντρο, κοντά στο πάρκο.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Antrag",
@@ -8994,7 +9153,9 @@
       "exampleDe": "Bitte füllen Sie diesen Antrag sorgfältig aus.",
       "exampleEl": "Συμπλήρωσε προσεκτικά αυτή την αίτηση, παρακαλώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Unterschrift",
@@ -9004,7 +9165,9 @@
       "exampleDe": "Bitte setzen Sie Ihre Unterschrift unten hin.",
       "exampleEl": "Βάλε την υπογραφή σου στο κάτω μέρος, παρακαλώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Stempel",
@@ -9014,7 +9177,12 @@
       "exampleDe": "Der Sachbearbeiter hat einen Stempel auf die Seite gesetzt.",
       "exampleEl": "Ο υπάλληλος έβαλε σφραγίδα στη σελίδα.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Amtsstempel",
+        "Dienststempel"
+      ],
+      "altEl": []
     },
     {
       "de": "Originaldokument",
@@ -9024,7 +9192,13 @@
       "exampleDe": "Bitte bringen Sie das Originaldokument mit, keine Kopie.",
       "exampleEl": "Φέρτε το πρωτότυπο έγγραφο, όχι αντίγραφο, παρακαλώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Original"
+      ],
+      "altEl": [
+        "πρωτότυπο"
+      ]
     },
     {
       "de": "beglaubigte Kopie",
@@ -9034,7 +9208,11 @@
       "exampleDe": "Ich brauche eine beglaubigte Kopie meines Diploms.",
       "exampleEl": "Χρειάζομαι ένα επικυρωμένο αντίγραφο του πτυχίου μου.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "beglaubigte Abschrift"
+      ],
+      "altEl": []
     },
     {
       "de": "vereidigter Übersetzer",
@@ -9044,7 +9222,13 @@
       "exampleDe": "Die Botschaft akzeptiert nur Papiere von einem vereidigten Übersetzer.",
       "exampleEl": "Η πρεσβεία δέχεται μόνο έγγραφα από ορκωτό μεταφραστή.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "beeidigter Übersetzer"
+      ],
+      "altEl": [
+        "επίσημος μεταφραστής"
+      ]
     },
     {
       "de": "Notar",
@@ -9054,7 +9238,9 @@
       "exampleDe": "Wir haben den Vertrag vor einem Notar unterschrieben.",
       "exampleEl": "Υπογράψαμε το συμβόλαιο μπροστά σε συμβολαιογράφο.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Apostille",
@@ -9064,7 +9250,9 @@
       "exampleDe": "Dieses Dokument braucht eine Apostille, bevor wir es im Ausland verwenden können.",
       "exampleEl": "Αυτό το έγγραφο χρειάζεται σφραγίδα της Χάγης πριν το χρησιμοποιήσουμε στο εξωτερικό.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Legalisation",
@@ -9074,7 +9262,9 @@
       "exampleDe": "Die Legalisation ausländischer Dokumente kann Wochen dauern.",
       "exampleEl": "Η νομιμοποίηση ξένων εγγράφων μπορεί να πάρει εβδομάδες.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Geburtsurkunde",
@@ -9084,7 +9274,9 @@
       "exampleDe": "Bitte bringen Sie Ihre Geburtsurkunde mit.",
       "exampleEl": "Φέρτε το πιστοποιητικό γέννησης σας, παρακαλώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Heiratsurkunde",
@@ -9094,7 +9286,11 @@
       "exampleDe": "Wir brauchen eine Kopie Ihrer Heiratsurkunde.",
       "exampleEl": "Χρειαζόμαστε αντίγραφο του πιστοποιητικού γάμου σας.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Eheurkunde"
+      ],
+      "altEl": []
     },
     {
       "de": "Führungszeugnis",
@@ -9104,7 +9300,13 @@
       "exampleDe": "Ich habe bei der Polizei ein Führungszeugnis beantragt.",
       "exampleEl": "Ζήτησα από την αστυνομία πιστοποιητικό ποινικού μητρώου.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "polizeiliches Führungszeugnis"
+      ],
+      "altEl": [
+        "ποινικό μητρώο"
+      ]
     },
     {
       "de": "Krankenversicherung",
@@ -9114,7 +9316,11 @@
       "exampleDe": "Hast du eine Krankenversicherung?",
       "exampleEl": "Έχεις ασφάλιση υγείας;",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Krankenkasse"
+      ],
+      "altEl": []
     },
     {
       "de": "Wohnsitznachweis",
@@ -9124,7 +9330,11 @@
       "exampleDe": "Ein Kontoauszug kann als Wohnsitznachweis dienen.",
       "exampleEl": "Μια κίνηση τραπεζικού λογαριασμού μπορεί να είναι αποδεικτικό διεύθυνσης.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Adressnachweis"
+      ],
+      "altEl": []
     },
     {
       "de": "Einkommensnachweis",
@@ -9134,7 +9344,11 @@
       "exampleDe": "Der Vermieter hat einen Einkommensnachweis verlangt.",
       "exampleEl": "Ο ιδιοκτήτης ζήτησε αποδεικτικό εισοδήματος.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Verdienstnachweis"
+      ],
+      "altEl": []
     },
     {
       "de": "Passfoto",
@@ -9144,7 +9358,13 @@
       "exampleDe": "Ich brauche ein neues Passfoto.",
       "exampleEl": "Χρειάζομαι μια νέα φωτογραφία διαβατηρίου.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Passbild"
+      ],
+      "altEl": [
+        "φωτογραφία ταυτότητας"
+      ]
     },
     {
       "de": "Fingerabdruck",
@@ -9154,7 +9374,11 @@
       "exampleDe": "Im Amt haben sie meine Fingerabdrücke genommen.",
       "exampleEl": "Πήραν τα δακτυλικά αποτυπώματά μου στην υπηρεσία.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "αποτυπώματα"
+      ]
     },
     {
       "de": "Gebühr",
@@ -9164,7 +9388,9 @@
       "exampleDe": "Die Gebühr beträgt fünfzig Euro.",
       "exampleEl": "Το τέλος είναι πενήντα ευρώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Verlängerung",
@@ -9174,7 +9400,9 @@
       "exampleDe": "Ich habe eine Verlängerung meines Visums beantragt.",
       "exampleEl": "Έκανα αίτηση για παράταση της βίζας μου.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "verlängern",
@@ -9184,7 +9412,11 @@
       "exampleDe": "Ich muss dieses Jahr meinen Pass erneuern.",
       "exampleEl": "Πρέπει να ανανεώσω το διαβατήριό μου φέτος.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "erneuern"
+      ],
+      "altEl": []
     },
     {
       "de": "ablaufen",
@@ -9194,7 +9426,11 @@
       "exampleDe": "Ich weiß, dass mein Pass im Juni abläuft.",
       "exampleEl": "Το διαβατήριό μου θα λήξει τον Ιούνιο.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "auslaufen"
+      ],
+      "altEl": []
     },
     {
       "de": "genehmigen",
@@ -9204,7 +9440,11 @@
       "exampleDe": "Das Amt wird Ihren Antrag bald genehmigen.",
       "exampleEl": "Η υπηρεσία θα εγκρίνει σύντομα το αίτημά σου.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "bewilligen"
+      ],
+      "altEl": []
     },
     {
       "de": "ablehnen",
@@ -9214,7 +9454,9 @@
       "exampleDe": "Sie könnten Ihren Antrag ablehnen.",
       "exampleEl": "Μπορεί να απορρίψουν την αίτησή σου.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Widerspruch einlegen",
@@ -9224,7 +9466,11 @@
       "exampleDe": "Du kannst innerhalb von dreißig Tagen Widerspruch einlegen.",
       "exampleEl": "Μπορείς να προσφύγεις κατά της απόφασης εντός τριάντα ημερών.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "Einspruch einlegen"
+      ],
+      "altEl": []
     },
     {
       "de": "Ministerium",
@@ -9234,7 +9480,9 @@
       "exampleDe": "Das Ministerium hat heute neue Regeln veröffentlicht.",
       "exampleEl": "Το υπουργείο δημοσίευσε σήμερα νέους κανόνες.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gemeinde",
@@ -9244,7 +9492,11 @@
       "exampleDe": "Die Gemeinde erhebt die örtlichen Steuern.",
       "exampleEl": "Ο δήμος εισπράττει τους τοπικούς φόρους.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kommune"
+      ],
+      "altEl": []
     },
     {
       "de": "Wohnsitzanmeldung",
@@ -9254,7 +9506,9 @@
       "exampleDe": "Die Wohnsitzanmeldung ist innerhalb von zwei Wochen Pflicht.",
       "exampleEl": "Η δήλωση διεύθυνσης απαιτείται εντός δύο εβδομάδων.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "den Wohnsitz anmelden",
@@ -9264,7 +9518,11 @@
       "exampleDe": "Du musst innerhalb einer Woche deinen Wohnsitz anmelden.",
       "exampleEl": "Πρέπει να δηλώσεις διεύθυνση μέσα σε μία εβδομάδα.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "sich anmelden"
+      ],
+      "altEl": []
     },
     {
       "de": "sich abmelden",
@@ -9274,7 +9532,9 @@
       "exampleDe": "Vergiss nicht, dich vor der Ausreise abzumelden.",
       "exampleEl": "Μην ξεχάσεις να διαγραφείς πριν φύγεις από τη χώρα.",
       "topic": "residence",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Steuernummer",
@@ -9284,7 +9544,11 @@
       "exampleDe": "Ich brauche eine Steuernummer, um mit der Arbeit anzufangen.",
       "exampleEl": "Χρειάζομαι ΑΦΜ για να ξεκινήσω δουλειά.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "φορολογικός αριθμός"
+      ]
     },
     {
       "de": "Personenkennzahl",
@@ -9294,7 +9558,13 @@
       "exampleDe": "Jeder Bürger hat eine Personenkennzahl.",
       "exampleEl": "Κάθε πολίτης έχει αριθμό ταυτότητας.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Personenkennnummer"
+      ],
+      "altEl": [
+        "προσωπικός αριθμός"
+      ]
     },
     {
       "de": "Aufenthaltskarte",
@@ -9304,7 +9574,11 @@
       "exampleDe": "Bitte zeigen Sie Ihre Aufenthaltskarte.",
       "exampleEl": "Δείξτε το δελτίο διαμονής σας, παρακαλώ.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κάρτα διαμονής"
+      ]
     },
     {
       "de": "Abschiebung",
@@ -9314,7 +9588,9 @@
       "exampleDe": "Ihm droht die Abschiebung, wenn er bleibt.",
       "exampleEl": "Αντιμετωπίζει απέλαση αν μείνει.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Asyl",
@@ -9324,7 +9600,9 @@
       "exampleDe": "Sie hat Asyl beantragt, nachdem der Krieg begonnen hatte.",
       "exampleEl": "Έκανε αίτηση για άσυλο όταν ξεκίνησε ο πόλεμος.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Flüchtling",
@@ -9334,7 +9612,11 @@
       "exampleDe": "Die Familie kam als Flüchtlinge in dieses Land.",
       "exampleEl": "Η οικογένεια ήρθε σε αυτή τη χώρα ως πρόσφυγες.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Geflüchteter"
+      ],
+      "altEl": []
     },
     {
       "de": "Familiennachzug",
@@ -9344,7 +9626,9 @@
       "exampleDe": "Der Familiennachzug erlaubt es Ehepartnern, zusammen zu leben.",
       "exampleEl": "Η οικογενειακή επανένωση επιτρέπει σε συζύγους να ζουν μαζί.",
       "topic": "residence",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Notfall",
@@ -9354,7 +9638,9 @@
       "exampleDe": "Rufen Sie uns sofort an, wenn es einen Notfall gibt.",
       "exampleEl": "Τηλεφώνησέ μας αμέσως αν υπάρξει έκτακτη ανάγκη.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Krankenwagen",
@@ -9364,7 +9650,11 @@
       "exampleDe": "Jemand rief einen Krankenwagen für den alten Mann.",
       "exampleEl": "Κάποιος κάλεσε ασθενοφόρο για τον ηλικιωμένο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Rettungswagen"
+      ],
+      "altEl": []
     },
     {
       "de": "Feuerwehrmann",
@@ -9374,7 +9664,9 @@
       "exampleDe": "Mein Onkel arbeitet als Feuerwehrmann.",
       "exampleEl": "Ο θείος μου δουλεύει ως πυροσβέστης.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Notrufnummer",
@@ -9384,7 +9676,11 @@
       "exampleDe": "Wie lautet die Notrufnummer in diesem Land?",
       "exampleEl": "Ποιο είναι το τηλέφωνο έκτακτης ανάγκης σε αυτή τη χώρα;",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Notruf"
+      ],
+      "altEl": []
     },
     {
       "de": "Notaufnahme",
@@ -9394,7 +9690,13 @@
       "exampleDe": "Sie brachten ihn sofort in die Notaufnahme.",
       "exampleEl": "Τον πήγαν αμέσως στα επείγοντα.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Notfallambulanz"
+      ],
+      "altEl": [
+        "επείγοντα"
+      ]
     },
     {
       "de": "Erste Hilfe",
@@ -9404,7 +9706,9 @@
       "exampleDe": "Weißt du, wie man Erste Hilfe leistet?",
       "exampleEl": "Ξέρεις να παρέχεις πρώτες βοήθειες;",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Erste-Hilfe-Kasten",
@@ -9414,7 +9718,11 @@
       "exampleDe": "Wir haben einen Erste-Hilfe-Kasten im Auto.",
       "exampleEl": "Έχουμε ένα κουτί πρώτων βοηθειών στο αυτοκίνητο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Verbandskasten"
+      ],
+      "altEl": []
     },
     {
       "de": "bewusstlos",
@@ -9424,7 +9732,9 @@
       "exampleDe": "Der Mann war bewusstlos, als wir ihn fanden.",
       "exampleEl": "Ο άντρας ήταν αναίσθητος όταν τον βρήκαμε.",
       "topic": "emergencies",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Herzinfarkt",
@@ -9434,7 +9744,11 @@
       "exampleDe": "Mein Großvater hatte letzten Winter einen Herzinfarkt.",
       "exampleEl": "Ο παππούς μου έπαθε έμφραγμα τον περασμένο χειμώνα.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "καρδιακή προσβολή"
+      ]
     },
     {
       "de": "Schlaganfall",
@@ -9444,7 +9758,11 @@
       "exampleDe": "Ihre Großmutter hatte letztes Jahr einen Schlaganfall.",
       "exampleEl": "Η γιαγιά της έπαθε εγκεφαλικό πέρυσι.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "εγκεφαλικό επεισόδιο"
+      ]
     },
     {
       "de": "Vergiftung",
@@ -9454,7 +9772,9 @@
       "exampleDe": "Die Kinder bekamen auf der Party eine Vergiftung durch verdorbenes Essen.",
       "exampleEl": "Τα παιδιά έπαθαν τροφική δηλητηρίαση στο πάρτι.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "ertrinken",
@@ -9464,7 +9784,9 @@
       "exampleDe": "Der Junge wäre im Fluss fast ertrunken.",
       "exampleEl": "Το αγόρι παραλίγο να πνιγεί στο ποτάμι.",
       "topic": "emergencies",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "ersticken",
@@ -9474,7 +9796,9 @@
       "exampleDe": "Das Baby begann, an einem kleinen Spielzeug zu ersticken.",
       "exampleEl": "Το μωρό άρχισε να πνίγεται με ένα μικρό παιχνίδι.",
       "topic": "emergencies",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "evakuieren",
@@ -9484,7 +9808,9 @@
       "exampleDe": "Das ganze Gebäude musste evakuiert werden.",
       "exampleEl": "Όλοι έπρεπε να εκκενώσουν το κτίριο.",
       "topic": "emergencies",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Unterschlupf",
@@ -9494,7 +9820,11 @@
       "exampleDe": "Unter einem Baum fanden wir Unterschlupf vor dem Regen.",
       "exampleEl": "Βρήκαμε καταφύγιο από τη βροχή κάτω από ένα δέντρο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zuflucht"
+      ],
+      "altEl": []
     },
     {
       "de": "Feuerlöscher",
@@ -9504,7 +9834,9 @@
       "exampleDe": "Neben der Küchentür hängt ein Feuerlöscher.",
       "exampleEl": "Υπάρχει ένας πυροσβεστήρας δίπλα στην πόρτα της κουζίνας.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gasleck",
@@ -9514,7 +9846,9 @@
       "exampleDe": "Ich rieche Gas, da könnte ein Gasleck sein.",
       "exampleEl": "Μυρίζει γκάζι, οπότε μπορεί να υπάρχει διαρροή αερίου.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Explosion",
@@ -9524,7 +9858,9 @@
       "exampleDe": "Wir hörten eine laute Explosion weiter unten in der Straße.",
       "exampleEl": "Ακούσαμε μια δυνατή έκρηξη στον δρόμο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Tsunami",
@@ -9534,7 +9870,9 @@
       "exampleDe": "Der Tsunami traf die Küste früh am Morgen.",
       "exampleEl": "Το τσουνάμι χτύπησε την ακτή νωρίς το πρωί.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hurrikan",
@@ -9544,7 +9882,9 @@
       "exampleDe": "Dieses Wochenende zieht ein Hurrikan auf die Küste zu.",
       "exampleEl": "Ένας τυφώνας πλησιάζει την ακτή αυτό το Σαββατοκύριακο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Lawine",
@@ -9554,7 +9894,9 @@
       "exampleDe": "Eine Lawine verschüttete die Straße in den Bergen.",
       "exampleEl": "Μια χιονοστιβάδα σκέπασε τον δρόμο στα βουνά.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Waldbrand",
@@ -9564,7 +9906,9 @@
       "exampleDe": "In der Nähe der Stadt brennt ein Waldbrand.",
       "exampleEl": "Μια δασική πυρκαγιά καίει κοντά στην πόλη.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Diebstahl",
@@ -9574,7 +9918,9 @@
       "exampleDe": "Die Polizei ermittelt wegen des Diebstahls meines Fahrrads.",
       "exampleEl": "Η αστυνομία ερευνά την κλοπή του ποδηλάτου μου.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Raubüberfall",
@@ -9584,7 +9930,11 @@
       "exampleDe": "Gestern gab es einen Raubüberfall auf die Bank.",
       "exampleEl": "Χθες έγινε ληστεία στην τράπεζα.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Raub"
+      ],
+      "altEl": []
     },
     {
       "de": "Einbruch",
@@ -9594,7 +9944,9 @@
       "exampleDe": "Während unseres Urlaubs gab es bei uns einen Einbruch.",
       "exampleEl": "Έγινε διάρρηξη στο σπίτι μας όσο λείπαμε διακοπές.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Körperverletzung",
@@ -9604,7 +9956,11 @@
       "exampleDe": "Er wurde wegen Körperverletzung festgenommen.",
       "exampleEl": "Συνελήφθη για σωματική επίθεση.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "tätlicher Angriff"
+      ],
+      "altEl": []
     },
     {
       "de": "vermisste Person",
@@ -9614,7 +9970,9 @@
       "exampleDe": "Die Polizei sucht nach einer vermissten Person.",
       "exampleEl": "Η αστυνομία ψάχνει έναν αγνοούμενο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Verbrecher",
@@ -9624,7 +9982,9 @@
       "exampleDe": "Die Polizei fasste den Verbrecher nach zwei Tagen.",
       "exampleEl": "Η αστυνομία έπιασε τον εγκληματία μετά από δύο μέρες.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Verdächtiger",
@@ -9634,7 +9994,9 @@
       "exampleDe": "Die Polizei hat gestern Abend einen Verdächtigen festgenommen.",
       "exampleEl": "Η αστυνομία συνέλαβε έναν ύποπτο χθες το βράδυ.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Strafanzeige",
@@ -9644,7 +10006,11 @@
       "exampleDe": "Ich muss wegen meines gestohlenen Handys eine Strafanzeige erstatten.",
       "exampleEl": "Πρέπει να κάνω καταγγελία για το κλεμμένο κινητό μου.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Anzeige"
+      ],
+      "altEl": []
     },
     {
       "de": "Sirene",
@@ -9654,7 +10020,9 @@
       "exampleDe": "Wir hörten in der Ferne eine Sirene.",
       "exampleEl": "Ακούσαμε μια σειρήνα από μακριά.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Helm",
@@ -9664,7 +10032,9 @@
       "exampleDe": "Trag beim Radfahren immer einen Helm.",
       "exampleEl": "Φόρα πάντα κράνος όταν κάνεις ποδήλατο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schwimmweste",
@@ -9674,7 +10044,11 @@
       "exampleDe": "Alle an Bord müssen eine Schwimmweste tragen.",
       "exampleEl": "Όλοι στη βάρκα πρέπει να φορούν σωσίβιο.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Rettungsweste"
+      ],
+      "altEl": []
     },
     {
       "de": "Panik",
@@ -9684,7 +10058,9 @@
       "exampleDe": "Als der Feueralarm losging, brach Panik aus.",
       "exampleEl": "Επικράτησε πανικός όταν χτύπησε ο συναγερμός.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Waffe",
@@ -9694,7 +10070,9 @@
       "exampleDe": "Die Polizei fand eine Waffe in seinem Auto.",
       "exampleEl": "Η αστυνομία βρήκε ένα όπλο στο αυτοκίνητό του.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schusswaffe",
@@ -9704,7 +10082,13 @@
       "exampleDe": "Der Mann hielt eine Schusswaffe in der Hand.",
       "exampleEl": "Ο άντρας κρατούσε ένα πιστόλι.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Pistole"
+      ],
+      "altEl": [
+        "πιστόλι"
+      ]
     },
     {
       "de": "Belästigung",
@@ -9714,7 +10098,9 @@
       "exampleDe": "Sie meldete die Belästigung ihrem Chef.",
       "exampleEl": "Κατήγγειλε την παρενόχληση στον προϊστάμενό της.",
       "topic": "emergencies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "gestohlen",
@@ -9724,7 +10110,9 @@
       "exampleDe": "Mein gestohlenes Fahrrad wurde im Park gefunden.",
       "exampleEl": "Το κλεμμένο ποδήλατό μου βρέθηκε στο πάρκο.",
       "topic": "emergencies",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "verloren",
@@ -9734,7 +10122,9 @@
       "exampleDe": "Ich fand einen verlorenen Hund auf der Straße.",
       "exampleEl": "Βρήκα έναν χαμένο σκύλο στον δρόμο.",
       "topic": "emergencies",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "willkommen",
