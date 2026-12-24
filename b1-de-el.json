@@ -2870,6 +2870,266 @@
       "exampleEl": "Φοράει μεγάλο σε αυτή τη μάρκα.",
       "topic": "shopping",
       "pos": "adj"
+    },
+    {
+      "de": "Großmutter",
+      "article": "die",
+      "plural": "Großmütter",
+      "el": "γιαγιά",
+      "exampleDe": "Meine Großmutter väterlicherseits wohnt in Texas.",
+      "exampleEl": "Η γιαγιά μου από την πλευρά του πατέρα μου ζει στο Τέξας.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Großvater",
+      "article": "der",
+      "plural": "Großväter",
+      "el": "παππούς",
+      "exampleDe": "Mein Großvater väterlicherseits war Landwirt.",
+      "exampleEl": "Ο παππούς μου από τον πατέρα μου ήταν αγρότης.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Großeltern",
+      "article": "die",
+      "plural": "",
+      "el": "παππούδες",
+      "exampleDe": "Meine Großeltern wohnen in der Nähe des Meeres.",
+      "exampleEl": "Οι παππούδες μου ζουν κοντά στη θάλασσα.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Enkel",
+      "article": "der",
+      "plural": "Enkel",
+      "el": "εγγονός",
+      "exampleDe": "Ihr Enkel lernt gerade laufen.",
+      "exampleEl": "Ο εγγονός τους μαθαίνει να περπατάει.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Enkelin",
+      "article": "die",
+      "plural": "Enkelinnen",
+      "el": "εγγονή",
+      "exampleDe": "Ihre Enkelin spielt Geige.",
+      "exampleEl": "Η εγγονή τους παίζει βιολί.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Tante",
+      "article": "die",
+      "plural": "Tanten",
+      "el": "θεία",
+      "exampleDe": "Meine Tante väterlicherseits ist Lehrerin.",
+      "exampleEl": "Η θεία μου από τον πατέρα μου είναι δασκάλα.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Onkel",
+      "article": "der",
+      "plural": "Onkel",
+      "el": "θείος",
+      "exampleDe": "Mein Onkel väterlicherseits hat einen kleinen Laden.",
+      "exampleEl": "Ο θείος μου από τον πατέρα μου έχει ένα μικρό μαγαζί.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Cousin",
+      "article": "der",
+      "plural": "Cousins",
+      "el": "ξάδερφος",
+      "exampleDe": "Mein Cousin ist zwei Jahre älter als ich.",
+      "exampleEl": "Ο ξάδερφός μου είναι δύο χρόνια μεγαλύτερος από εμένα.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Cousine",
+      "article": "die",
+      "plural": "Cousinen",
+      "el": "ξαδέρφη",
+      "exampleDe": "Meine Cousine heiratet im Juni.",
+      "exampleEl": "Η ξαδέρφη μου παντρεύεται τον Ιούνιο.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Neffe",
+      "article": "der",
+      "plural": "Neffen",
+      "el": "ανιψιός",
+      "exampleDe": "Mein Neffe ist fünf Jahre alt.",
+      "exampleEl": "Ο ανιψιός μου είναι πέντε χρονών.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Nichte",
+      "article": "die",
+      "plural": "Nichten",
+      "el": "ανιψιά",
+      "exampleDe": "Meine Nichte malt unheimlich gern.",
+      "exampleEl": "Η ανιψιά μου λατρεύει το σχέδιο.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwiegervater",
+      "article": "der",
+      "plural": "Schwiegerväter",
+      "el": "πεθερός",
+      "exampleDe": "Mein Schwiegervater ist der Vater meines Mannes.",
+      "exampleEl": "Ο πεθερός μου είναι ο πατέρας του άντρα μου.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwiegermutter",
+      "article": "die",
+      "plural": "Schwiegermütter",
+      "el": "πεθερά",
+      "exampleDe": "Meine Schwiegermutter ist die Mutter meines Mannes.",
+      "exampleEl": "Η πεθερά μου είναι η μητέρα του άντρα μου.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwiegersohn",
+      "article": "der",
+      "plural": "Schwiegersöhne",
+      "el": "γαμπρός",
+      "exampleDe": "Ihr Schwiegersohn arbeitet bei einer Bank.",
+      "exampleEl": "Ο γαμπρός τους δουλεύει σε μια τράπεζα.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwiegertochter",
+      "article": "die",
+      "plural": "Schwiegertöchter",
+      "el": "νύφη",
+      "exampleDe": "Ihre Schwiegertochter ist Krankenschwester.",
+      "exampleEl": "Η νύφη τους είναι νοσοκόμα.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Braut",
+      "article": "die",
+      "plural": "Bräute",
+      "el": "νύφη",
+      "exampleDe": "Die Braut trug ein langes weißes Kleid.",
+      "exampleEl": "Η νύφη φορούσε ένα μακρύ λευκό φόρεμα.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Bräutigam",
+      "article": "der",
+      "plural": "Bräutigame",
+      "el": "γαμπρός",
+      "exampleDe": "Der Bräutigam war sehr nervös.",
+      "exampleEl": "Ο γαμπρός ήταν πολύ αγχωμένος.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Paar",
+      "article": "das",
+      "plural": "Paare",
+      "el": "ζευγάρι",
+      "exampleDe": "Sie sind ein nettes Paar.",
+      "exampleEl": "Είναι ένα υπέροχο ζευγάρι.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Scheidung",
+      "article": "die",
+      "plural": "Scheidungen",
+      "el": "διαζύγιο",
+      "exampleDe": "Ihre Scheidung war für die Kinder schwer.",
+      "exampleEl": "Το διαζύγιό τους επηρέασε πολύ τα παιδιά.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "sich scheiden lassen",
+      "article": "",
+      "plural": "",
+      "el": "παίρνω διαζύγιο",
+      "exampleDe": "Sie haben beschlossen, sich scheiden zu lassen.",
+      "exampleEl": "Αποφάσισαν να πάρουν διαζύγιο.",
+      "topic": "family",
+      "pos": "verb"
+    },
+    {
+      "de": "Verlobung",
+      "article": "die",
+      "plural": "Verlobungen",
+      "el": "αρραβώνας",
+      "exampleDe": "Herzlichen Glückwunsch zur Verlobung!",
+      "exampleEl": "Συγχαρητήρια για τον αρραβώνα σας!",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Ehepartner",
+      "article": "der",
+      "plural": "Ehepartner",
+      "el": "σύζυγος",
+      "exampleDe": "Du kannst deinen Ehepartner mit zur Feier bringen.",
+      "exampleEl": "Μπορείς να φέρεις τον/την σύζυγό σου στο πάρτι.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Stiefvater",
+      "article": "der",
+      "plural": "Stiefväter",
+      "el": "πατριός",
+      "exampleDe": "Mein Stiefvater kocht jeden Abend das Essen.",
+      "exampleEl": "Ο πατριός μου μαγειρεύει κάθε βράδυ.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Stiefmutter",
+      "article": "die",
+      "plural": "Stiefmütter",
+      "el": "μητριά",
+      "exampleDe": "Meine Stiefmutter ist sehr nett zu mir.",
+      "exampleEl": "Η μητριά μου είναι πολύ καλή μαζί μου.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "Einzelkind",
+      "article": "das",
+      "plural": "Einzelkinder",
+      "el": "μοναχοπαίδι",
+      "exampleDe": "Ich bin ein Einzelkind.",
+      "exampleEl": "Είμαι μοναχοπαίδι.",
+      "topic": "family",
+      "pos": "noun"
+    },
+    {
+      "de": "großziehen",
+      "article": "",
+      "plural": "",
+      "el": "μεγαλώνω παιδί",
+      "exampleDe": "Sie haben drei Kinder in einer Kleinstadt großgezogen.",
+      "exampleEl": "Μεγάλωσαν τρία παιδιά σε μια μικρή πόλη.",
+      "topic": "family",
+      "pos": "verb"
     }
   ]
 }
