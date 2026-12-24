@@ -110,7 +110,7 @@ function preloadGermanGreek(){
  const words=buildGermanGreekCore();
  const seeded=words.map((w,i)=>{
    const old=progress.get(w.de);
-   return {id:'de-el-'+i,deckId:id,front:w.de,back:w.el,example:'',interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin',kind:'lemma'};
+   return {id:'de-el-'+i,deckId:id,front:w.de,back:w.el,example:'',interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,introduced:old?.introduced??((old?.reviewCount||0)>0),scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin',kind:'lemma'};
  });
  data.cards=[...custom,...seeded];
  localStorage.setItem(KEY,JSON.stringify(data));
@@ -125,7 +125,7 @@ async function preloadGermanGreekB1(){
   const custom=data.cards.filter(c=>!(c.deckId===id&&c.source==='builtin-b1'));
   const seeded=dataset.entries.map((w,i)=>{
    const front=(w.article?w.article+' ':'')+w.de,old=progress.get(front);
-   return {id:'de-el-b1-'+i,deckId:id,front,back:w.el,article:w.article||'',plural:w.plural||'',exampleDe:w.exampleDe,exampleEl:w.exampleEl,altDe:w.altDe||[],altEl:w.altEl||[],topic:w.topic,interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin-b1',kind:w.pos||'lemma'};
+   return {id:'de-el-b1-'+i,deckId:id,front,back:w.el,article:w.article||'',plural:w.plural||'',exampleDe:w.exampleDe,exampleEl:w.exampleEl,altDe:w.altDe||[],altEl:w.altEl||[],topic:w.topic,interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,introduced:old?.introduced??((old?.reviewCount||0)>0),scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin-b1',kind:w.pos||'lemma'};
   });
   data.cards=[...custom,...seeded];localStorage.setItem(KEY,JSON.stringify(data));renderHome();
  }catch(e){console.warn('B1 deck could not be loaded:',e)}
@@ -211,12 +211,12 @@ function begin(cards,label){
  show('study');showCard()
 }
 let sessionRepeats={},sessionFirstTurn={};
-function chooseQuestionMode(c){if(c._taskMode)return c._taskMode;if(currentMode!=='mixed')return currentMode;const turn=(sessionFirstTurn[c.id]||0)+(c.reviewCount||0);return ['flash','choice','gap'][turn%3]}
+function chooseQuestionMode(c){const base=c._baseCard||c;if(!base.introduced&&!(base.reviewCount>0))return 'flash';if(c._taskMode)return c._taskMode;if(currentMode!=='mixed')return currentMode;const turn=(sessionFirstTurn[c.id]||0)+(c.reviewCount||0);return ['flash','choice','gap'][turn%3]}
 function cardSides(c){const turn=(sessionFirstTurn[c.id]||0)+(c.reviewCount||0),reverse=typeof c._taskReverse==='boolean'?c._taskReverse:turn%2===1;return {question:reverse?c.back:c.front,answer:reverse?c.front:c.back,reverse}}
 function showCard(){
  const flash=document.getElementById('flash'),quiz=document.getElementById('quizArea'),actions=document.getElementById('studyActions');
  if(index>=queue.length){flash.style.display='none';quiz.style.display='block';quiz.innerHTML='<div class="hint">SESSION COMPLETE</div><div class="content">Nice work! 🎉</div><p>You reviewed '+queue.length+' cards.</p>';actions.style.display='none';document.getElementById('studyCount').textContent=queue.length+' / '+queue.length;document.getElementById('progressBar').style.width='100%';data.sessions=(data.sessions||0)+1;save();return}
- const c=queue[index],sides=cardSides(c);flipped=false;answered=false;questionMode=chooseQuestionMode(c);document.getElementById('studyCount').textContent=(index+1)+' / '+queue.length;document.getElementById('progressBar').style.width=(index/queue.length*100)+'%';actions.style.display='none';quiz.style.display='none';flash.style.display=questionMode==='flash'?'flex':'none';
+ const c=queue[index],base=c._baseCard||c,sides=cardSides(c);flipped=false;answered=false;questionMode=chooseQuestionMode(c);if(!base.introduced&&!(base.reviewCount>0)){base.introduced=true;save()}document.getElementById('studyCount').textContent=(index+1)+' / '+queue.length;document.getElementById('progressBar').style.width=(index/queue.length*100)+'%';actions.style.display='none';quiz.style.display='none';flash.style.display=questionMode==='flash'?'flex':'none';
  if(questionMode==='flash'){document.getElementById('faceHint').textContent=sides.reverse?'GREEK → GERMAN':'GERMAN → GREEK';document.getElementById('faceText').textContent=sides.question;document.getElementById('tapHint').textContent='Tap to reveal the answer'}
  else if(questionMode==='choice')renderChoice(c);else renderGap(c);
 }
