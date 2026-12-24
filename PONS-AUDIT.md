@@ -272,3 +272,32 @@ References: [PONS: bügeln](https://de.pons.com/übersetzung/deutsch-griechisch/
 References: [PONS: bluten](https://de.pons.com/übersetzung/deutsch-griechisch/bluten); [PONS: sich übergeben](https://de.pons.com/übersetzung/deutsch-griechisch/übergeben); [PONS: Tropfen](https://de.pons.com/übersetzung/deutsch-griechisch/tropfen); [PONS: Schwellung](https://de.pons.com/übersetzung/deutsch-griechisch/Schwellung); [PONS: Operation](https://de.pons.com/übersetzung/deutsch-griechisch/Operation); [PONS: Hüfte](https://de.pons.com/übersetzung/deutsch-griechisch/Hüfte).
 
 **Batch limitation:** The next 100 unchecked headwords were identified. PONS exposed six usable exact word-level entries in this pass; the other 94 are not marked verified. Pages that returned only a cookie/consent screen or an access error were not counted as checks.
+
+
+## Additional PONS lookups from the next unchecked batch (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Dachboden | PONS entry *Boden*, sense 4 (*Dachboden*): *σοφίτα* (f). | Confirms existing *σοφίτα*. |
+| Everyday B1 | Grundriss | PONS Greek–German entry *κάτοψη* (f) maps to *Grundriss* (m). | Confirms existing *κάτοψη*. |
+| Everyday B1 | Rasierer | PONS Greek–German entry *ξυριστική μηχανή* maps to *Rasierer*; *ξυράφι* is also listed for a classic razor. | Existing alternatives distinguish razor blade from shaving machine; keep both. |
+| Everyday B1 | Türklinke | PONS (f, plural -n): *χερούλι (της πόρτας)* (nt), *πόμολο* (nt). | Confirms existing glosses. |
+| Everyday B1 | Maßband | PONS Greek–German entry *μετροταινία* (f) maps to *Maßband* (nt); *μεζούρα* is also listed for measuring tape. | Confirm and add *μεζούρα* as an alternative. |
+| Everyday B1 | Wirbelsäule | PONS (f, plural -n): *σπονδυλική στήλη* (f). | Confirms existing translation. |
+| Everyday B1 | Lunge | PONS Greek–German entry *πλεμόνι* (nt) maps to *Lunge* (f). | Add *πλεμόνι* as a common alternative to *πνεύμονας*. |
+| Everyday B1 | Leber | PONS Greek–German entry *ήπαρ* (nt) maps to *Leber* (f). | Confirms the existing formal alternative *ήπαρ*. |
+| Everyday B1 | Zahnschmerzen | PONS Greek–German entry *πονόδοντος* (m, singular) maps to *Zahnschmerzen* (plural). | Confirms existing translation. |
+| Everyday B1 | niesen | PONS Greek–German entry *φταρνίζομαι* / *φτερνίζομαι* maps to *niesen*. | Confirms existing *φτερνίζομαι*. |
+| Everyday B1 | Übelkeit | PONS Greek–German entry *ναυτία* (f) maps to *Übelkeit*. | Confirms existing translation. |
+| Everyday B1 | Durchfall | PONS Greek–German entry *ευκοιλιότητα* (f) maps to *Durchfall* (m, no plural). | PONS entry supports the medical sense; existing *διάρροια* retained as standard Greek equivalent. |
+| Everyday B1 | Verstopfung | PONS Greek–German entry *δυσκοιλιότητα* (f) maps to *Verstopfung* (f). | Confirms existing translation. |
+| Everyday B1 | Krampf | PONS Greek–German entry *κράμπα* (f) maps to *Krampf* (m), including the phrase *παθαίνω κράμπα*. | Confirms existing translation. |
+| Everyday B1 | Knochenbruch | PONS entry *Bruch*, medical sense *Knochenbruch*: *κάταγμα* (nt). | Confirms existing translation. |
+| Everyday B1 | Infektion | PONS Greek–German entry *μόλυνση* (f), medical sense, maps to *Infektion* (f). | Confirms existing translation. |
+| Everyday B1 | jucken | PONS Greek–German entry *φαγούρα* (f) maps to *Jucken* (nt); example *έχω φαγούρα στους ώμους* = “meine Schultern jucken mich”. | Add the natural phrase *με τρώει* as an alternative expression. |
+| Everyday B1 | Bluterguss | PONS Greek–German entry *αιμάτωμα* (nt) maps to *Bluterguss* (m). | Add *αιμάτωμα* as a medical alternative to *μελανιά*. |
+| Everyday B1 | Stromausfall | PONS entry *Black-out*, explicitly glossed as *Stromausfall*: *διακοπή ρεύματος* (f). | Confirms existing translation. |
+
+References: [PONS: Boden](https://de.pons.com/übersetzung/deutsch-griechisch/Boden); [PONS: κάτοψη](https://de.pons.com/übersetzung/griechisch-deutsch/κάτοψη); [PONS: ξυράφι](https://de.pons.com/übersetzung/griechisch-deutsch/ξυράφι); [PONS: Türklinke](https://de.pons.com/übersetzung/deutsch-griechisch/Türschnalle); [PONS: μετροταινία](https://de.pons.com/übersetzung/griechisch-deutsch/μετροταινία); [PONS: Wirbelsäule](https://de.pons.com/übersetzung/deutsch-griechisch/Wirbelsäule); [PONS: πλεμόνι](https://de.pons.com/übersetzung/griechisch-deutsch/πλεμόνι); [PONS: ήπαρ](https://de.pons.com/übersetzung/griechisch-deutsch/ήπαρ); [PONS: πονόδοντος](https://de.pons.com/übersetzung/griechisch-deutsch/πονόδοντος); [PONS: φταρνίζομαι](https://de.pons.com/übersetzung/griechisch-deutsch/φταρνίζομαι); [PONS: ναυτία](https://de.pons.com/übersetzung/griechisch-deutsch/ναυτία); [PONS: ευκοιλιότητα](https://de.pons.com/übersetzung/griechisch-deutsch/ευκοιλιότητα); [PONS: δυσκοιλιότητα](https://de.pons.com/übersetzung/griechisch-deutsch/δυσκοιλιότητα); [PONS: κράμπα](https://de.pons.com/übersetzung/griechisch-deutsch/κράμπα); [PONS: Bruch](https://de.pons.com/übersetzung/deutsch-griechisch/Bruch); [PONS: μόλυνση](https://de.pons.com/übersetzung/griechisch-deutsch/μόλυνση); [PONS: φαγούρα](https://de.pons.com/übersetzung/griechisch-deutsch/φαγούρα); [PONS: αιμάτωμα](https://de.pons.com/übersetzung/griechisch-deutsch/αιμάτωμα); [PONS: Out](https://de.pons.com/übersetzung/deutsch-griechisch/Out).
+
+**Batch limitation:** The next 100 unchecked headwords were identified. This pass produced 19 usable word-level PONS checks; the remaining 81 have not been marked verified. Entries found only in PONS spelling or monolingual definition views were not counted as translation checks.
