@@ -98,3 +98,10 @@ References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griech
 | Core | zu | να, προς, σε | PONS separates preposition, adverb and infinitive conjunction senses; gives *προς* and *να* among its equivalents, with context-specific translations. | Keep multi-sense list; it is not a one-to-one substitution. |
 
 References: [PONS: ich](https://de.pons.com/übersetzung/deutsch-griechisch/ich); [PONS: du](https://de.pons.com/übersetzung/deutsch-griechisch/du); [PONS: was](https://de.pons.com/übersetzung/deutsch-griechisch/was); [PONS: zu](https://de.pons.com/übersetzung/deutsch-griechisch/zu).
+
+| Core | er | αυτός | PONS personal pronoun entry gives *αυτός*. | Keep. |
+| Core | in | σε, μέσα σε | PONS preposition entry gives *σε* for place/direction/time; examples show context-dependent forms. | Keep *σε*; treat *μέσα σε* as a contextual paraphrase, not universal. |
+| Core | dass | ότι | PONS conjunction entry lists *ότι*, *πως*, *που*, *να*. | Keep primary gloss; note the alternatives depend on syntax. |
+| Core | aber | αλλά | PONS conjunction entry gives *αλλά*, *όμως*; particle uses can be *μα*. | Keep primary gloss; note alternatives depend on use. |
+
+References: [PONS: er](https://de.pons.com/übersetzung/deutsch-griechisch/er); [PONS: in](https://de.pons.com/übersetzung/deutsch-griechisch/in); [PONS: dass](https://de.pons.com/übersetzung/deutsch-griechisch/dass); [PONS: aber](https://de.pons.com/übersetzung/deutsch-griechisch/aber).
