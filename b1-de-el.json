@@ -1180,6 +1180,856 @@
       "exampleEl": "Μοιραζόμαστε τις δουλειές του σπιτιού εξίσου.",
       "topic": "household",
       "pos": "noun"
+    },
+    {
+      "de": "Stirn",
+      "article": "die",
+      "plural": "Stirnen",
+      "el": "μέτωπο",
+      "exampleDe": "Er wischte sich den Schweiß von der Stirn.",
+      "exampleEl": "Σκούπισε τον ιδρώτα από το μέτωπό του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Augenbraue",
+      "article": "die",
+      "plural": "Augenbrauen",
+      "el": "φρύδι",
+      "exampleDe": "Sie zog eine Augenbraue hoch und lächelte.",
+      "exampleEl": "Σήκωσε το ένα φρύδι και χαμογέλασε.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Wange",
+      "article": "die",
+      "plural": "Wangen",
+      "el": "μάγουλο",
+      "exampleDe": "Sie küsste ihre Großmutter auf die Wange.",
+      "exampleEl": "Φίλησε τη γιαγιά της στο μάγουλο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Kinn",
+      "article": "das",
+      "plural": "Kinne",
+      "el": "πηγούνι",
+      "exampleDe": "Er stützte sein Kinn auf die Hand.",
+      "exampleEl": "Ακούμπησε το πηγούνι του στο χέρι του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Rachen",
+      "article": "der",
+      "plural": "Rachen",
+      "el": "λαιμός",
+      "exampleDe": "Beim Schlucken tut mir der Rachen weh.",
+      "exampleEl": "Πονάει ο λαιμός μου όταν καταπίνω.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Handgelenk",
+      "article": "das",
+      "plural": "Handgelenke",
+      "el": "καρπός",
+      "exampleDe": "Sie trägt eine silberne Uhr am Handgelenk.",
+      "exampleEl": "Φοράει ένα ασημένιο ρολόι στον καρπό της.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Handfläche",
+      "article": "die",
+      "plural": "Handflächen",
+      "el": "παλάμη",
+      "exampleDe": "Er hielt die Münze in der Handfläche.",
+      "exampleEl": "Κρατούσε το νόμισμα στην παλάμη του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Daumen",
+      "article": "der",
+      "plural": "Daumen",
+      "el": "αντίχειρας",
+      "exampleDe": "Das Baby lutscht an seinem Daumen.",
+      "exampleEl": "Το μωρό πιπιλάει τον αντίχειρα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Zeh",
+      "article": "der",
+      "plural": "Zehen",
+      "el": "δάχτυλο του ποδιού",
+      "exampleDe": "Ich habe mir den Zeh an der Tür gestoßen.",
+      "exampleEl": "Χτύπησα το δάχτυλο του ποδιού μου στην πόρτα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Nagel",
+      "article": "der",
+      "plural": "Nägel",
+      "el": "νύχι",
+      "exampleDe": "Sie hat sich die Nägel rot lackiert.",
+      "exampleEl": "Έβαψε τα νύχια της κόκκινα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Knöchel",
+      "article": "der",
+      "plural": "Knöchel",
+      "el": "αστράγαλος",
+      "exampleDe": "Sie hat sich beim Laufen den Knöchel verdreht.",
+      "exampleEl": "Στραμπούλιξε τον αστράγαλό της ενώ έτρεχε.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Ferse",
+      "article": "die",
+      "plural": "Fersen",
+      "el": "φτέρνα",
+      "exampleDe": "Ich habe eine Blase an der Ferse.",
+      "exampleEl": "Έχω μια φουσκάλα στη φτέρνα μου.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Hüfte",
+      "article": "die",
+      "plural": "Hüften",
+      "el": "γοφός",
+      "exampleDe": "Mein Großvater hatte eine Operation an der Hüfte.",
+      "exampleEl": "Ο παππούς μου έκανε εγχείρηση στο ισχίο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Taille",
+      "article": "die",
+      "plural": "Taillen",
+      "el": "μέση",
+      "exampleDe": "Der Gürtel sitzt eng um ihre Taille.",
+      "exampleEl": "Η ζώνη σφίγγει τη μέση της.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Gesäß",
+      "article": "das",
+      "plural": "Gesäße",
+      "el": "πισινός",
+      "exampleDe": "Das Baby hat einen Ausschlag am Gesäß.",
+      "exampleEl": "Το μωρό έχει ερεθισμό στον πισινό του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Lunge",
+      "article": "die",
+      "plural": "Lungen",
+      "el": "πνεύμονας",
+      "exampleDe": "Rauchen kann deine Lunge schädigen.",
+      "exampleEl": "Το κάπνισμα μπορεί να βλάψει τους πνεύμονες.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Leber",
+      "article": "die",
+      "plural": "Lebern",
+      "el": "συκώτι",
+      "exampleDe": "Die Leber reinigt das Blut.",
+      "exampleEl": "Το συκώτι καθαρίζει το αίμα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Niere",
+      "article": "die",
+      "plural": "Nieren",
+      "el": "νεφρό",
+      "exampleDe": "Sie hat ihrem Bruder eine Niere gespendet.",
+      "exampleEl": "Δώρισε ένα νεφρό στον αδελφό της.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Gelenk",
+      "article": "das",
+      "plural": "Gelenke",
+      "el": "άρθρωση",
+      "exampleDe": "Das Knie ist das größte Gelenk im Körper.",
+      "exampleEl": "Το γόνατο είναι η μεγαλύτερη άρθρωση του σώματος.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Wirbelsäule",
+      "article": "die",
+      "plural": "Wirbelsäulen",
+      "el": "σπονδυλική στήλη",
+      "exampleDe": "Sie hat sich bei einem Autounfall die Wirbelsäule verletzt.",
+      "exampleEl": "Τραυμάτισε τη σπονδυλική στήλη της σε τροχαίο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Zahnschmerzen",
+      "article": "die",
+      "plural": "",
+      "el": "πονόδοντος",
+      "exampleDe": "Wegen meiner Zahnschmerzen konnte ich nicht schlafen.",
+      "exampleEl": "Δεν μπορούσα να κοιμηθώ από τον πονόδοντο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Bauchschmerzen",
+      "article": "die",
+      "plural": "",
+      "el": "στομαχόπονος",
+      "exampleDe": "Ich habe Bauchschmerzen, weil ich zu viel gegessen habe.",
+      "exampleEl": "Έχω στομαχόπονο επειδή έφαγα πολύ.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Halsschmerzen",
+      "article": "die",
+      "plural": "",
+      "el": "πονόλαιμος",
+      "exampleDe": "Ich habe Halsschmerzen und Husten.",
+      "exampleEl": "Έχω πονόλαιμο και βήχα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Schnupfen",
+      "article": "der",
+      "plural": "",
+      "el": "καταρροή",
+      "exampleDe": "Das Baby ist erkältet und hat Schnupfen.",
+      "exampleEl": "Το μωρό έχει κρυολόγημα και καταρροή.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "niesen",
+      "article": "",
+      "plural": "",
+      "el": "φτερνίζομαι",
+      "exampleDe": "Der Pollen lässt mich den ganzen Frühling lang niesen.",
+      "exampleEl": "Η γύρη με κάνει να φτερνίζομαι όλη την άνοιξη.",
+      "topic": "health",
+      "pos": "verb"
+    },
+    {
+      "de": "Übelkeit",
+      "article": "die",
+      "plural": "",
+      "el": "ναυτία",
+      "exampleDe": "Der Geruch von Fisch verursacht mir Übelkeit.",
+      "exampleEl": "Η μυρωδιά του ψαριού μου προκαλεί ναυτία.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "sich übergeben",
+      "article": "",
+      "plural": "",
+      "el": "ξερνάω",
+      "exampleDe": "Das Baby hat sich nach dem Trinken der Milch übergeben.",
+      "exampleEl": "Το μωρό ξέρασε αφού ήπιε το γάλα του.",
+      "topic": "health",
+      "pos": "verb"
+    },
+    {
+      "de": "Durchfall",
+      "article": "der",
+      "plural": "Durchfälle",
+      "el": "διάρροια",
+      "exampleDe": "Nach dem verdorbenen Essen hatte er Durchfall.",
+      "exampleEl": "Έπαθε διάρροια αφού έφαγε χαλασμένο φαγητό.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Verstopfung",
+      "article": "die",
+      "plural": "Verstopfungen",
+      "el": "δυσκοιλιότητα",
+      "exampleDe": "Ballaststoffe können Verstopfung vorbeugen.",
+      "exampleEl": "Οι φυτικές ίνες βοηθούν να αποφύγεις τη δυσκοιλιότητα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "schwindelig",
+      "article": "",
+      "plural": "",
+      "el": "ζαλισμένος",
+      "exampleDe": "Mir wurde schwindelig, als ich schnell aufstand.",
+      "exampleEl": "Ένιωσα ζαλισμένος όταν σηκώθηκα γρήγορα.",
+      "topic": "health",
+      "pos": "adj"
+    },
+    {
+      "de": "Ausschlag",
+      "article": "der",
+      "plural": "Ausschläge",
+      "el": "εξάνθημα",
+      "exampleDe": "Das Baby hat einen roten Ausschlag am Rücken.",
+      "exampleEl": "Το μωρό έχει ένα κόκκινο εξάνθημα στην πλάτη.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "jucken",
+      "article": "",
+      "plural": "",
+      "el": "φαγουρίζω",
+      "exampleDe": "Mein Arm hat nach dem Mückenstich angefangen zu jucken.",
+      "exampleEl": "Το χέρι μου άρχισε να φαγουρίζει μετά το τσίμπημα του κουνουπιού.",
+      "topic": "health",
+      "pos": "verb"
+    },
+    {
+      "de": "Schwellung",
+      "article": "die",
+      "plural": "Schwellungen",
+      "el": "πρήξιμο",
+      "exampleDe": "Um sein Auge herum ist eine leichte Schwellung.",
+      "exampleEl": "Υπάρχει λίγο πρήξιμο γύρω από το μάτι του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Bluterguss",
+      "article": "der",
+      "plural": "Blutergüsse",
+      "el": "μελανιά",
+      "exampleDe": "Sie hat einen großen Bluterguss am Bein.",
+      "exampleEl": "Έχει μια μεγάλη μελανιά στο πόδι.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Wunde",
+      "article": "die",
+      "plural": "Wunden",
+      "el": "πληγή",
+      "exampleDe": "Die Krankenschwester reinigte die Wunde.",
+      "exampleEl": "Η νοσοκόμα καθάρισε την πληγή.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Verbrennung",
+      "article": "die",
+      "plural": "Verbrennungen",
+      "el": "έγκαυμα",
+      "exampleDe": "Vom heißen Öl hat sie sich eine schlimme Verbrennung zugezogen.",
+      "exampleEl": "Έπαθε σοβαρό έγκαυμα από το καυτό λάδι.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "bluten",
+      "article": "",
+      "plural": "",
+      "el": "ματώνω",
+      "exampleDe": "Mein Finger fing an zu bluten.",
+      "exampleEl": "Το δάχτυλό μου άρχισε να ματώνει.",
+      "topic": "health",
+      "pos": "verb"
+    },
+    {
+      "de": "Knochenbruch",
+      "article": "der",
+      "plural": "Knochenbrüche",
+      "el": "κάταγμα",
+      "exampleDe": "Das Röntgenbild zeigte einen Knochenbruch im Bein.",
+      "exampleEl": "Η ακτινογραφία έδειξε κάταγμα στο πόδι του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Verstauchung",
+      "article": "die",
+      "plural": "Verstauchungen",
+      "el": "διάστρεμμα",
+      "exampleDe": "Sie hat eine schlimme Verstauchung im Knöchel.",
+      "exampleEl": "Έχει ένα σοβαρό διάστρεμμα στον αστράγαλο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Infektion",
+      "article": "die",
+      "plural": "Infektionen",
+      "el": "μόλυνση",
+      "exampleDe": "Der Arzt sagte, ich habe eine Infektion im Ohr.",
+      "exampleEl": "Ο γιατρός είπε ότι έχω μόλυνση στο αυτί.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Allergie",
+      "article": "die",
+      "plural": "Allergien",
+      "el": "αλλεργία",
+      "exampleDe": "Ich habe eine Allergie gegen Erdnüsse.",
+      "exampleEl": "Έχω αλλεργία στα φιστίκια.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Entzündung",
+      "article": "die",
+      "plural": "Entzündungen",
+      "el": "φλεγμονή",
+      "exampleDe": "Der Arzt fand eine Entzündung in meinem Knie.",
+      "exampleEl": "Ο γιατρός βρήκε φλεγμονή στο γόνατό μου.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Bluthochdruck",
+      "article": "der",
+      "plural": "",
+      "el": "υψηλή πίεση",
+      "exampleDe": "Mein Vater hat Bluthochdruck.",
+      "exampleEl": "Ο πατέρας μου έχει υψηλή πίεση.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Schlaflosigkeit",
+      "article": "die",
+      "plural": "",
+      "el": "αϋπνία",
+      "exampleDe": "Der Stress hat ihm Schlaflosigkeit gebracht.",
+      "exampleEl": "Το άγχος του προκάλεσε αϋπνία.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Krampf",
+      "article": "der",
+      "plural": "Krämpfe",
+      "el": "κράμπα",
+      "exampleDe": "Ich bin mit einem Krampf im Bein aufgewacht.",
+      "exampleEl": "Ξύπνησα με κράμπα στο πόδι.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "ohnmächtig werden",
+      "article": "",
+      "plural": "",
+      "el": "λιποθυμώ",
+      "exampleDe": "Sie fühlte sich schwach und wäre fast ohnmächtig geworden.",
+      "exampleEl": "Ένιωσε αδύναμη και παραλίγο να λιποθυμήσει.",
+      "topic": "health",
+      "pos": "verb"
+    },
+    {
+      "de": "Diabetes",
+      "article": "der",
+      "plural": "",
+      "el": "διαβήτης",
+      "exampleDe": "Meine Großmutter hat Diabetes.",
+      "exampleEl": "Η γιαγιά μου έχει διαβήτη.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Asthma",
+      "article": "das",
+      "plural": "",
+      "el": "άσθμα",
+      "exampleDe": "Sie benutzt ein Spray gegen ihr Asthma.",
+      "exampleEl": "Χρησιμοποιεί εισπνευστήρα για το άσθμα της.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Krebs",
+      "article": "der",
+      "plural": "",
+      "el": "καρκίνος",
+      "exampleDe": "Ihr Großvater ist an Krebs gestorben.",
+      "exampleEl": "Ο παππούς της πέθανε από καρκίνο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Depression",
+      "article": "die",
+      "plural": "Depressionen",
+      "el": "κατάθλιψη",
+      "exampleDe": "Er lässt sich wegen seiner Depression helfen.",
+      "exampleEl": "Παίρνει βοήθεια για την κατάθλιψή του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Angstgefühl",
+      "article": "das",
+      "plural": "Angstgefühle",
+      "el": "άγχος",
+      "exampleDe": "Vor jeder Prüfung verspürt sie ein starkes Angstgefühl.",
+      "exampleEl": "Νιώθει άγχος πριν από κάθε εξέταση.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Schwangerschaft",
+      "article": "die",
+      "plural": "Schwangerschaften",
+      "el": "εγκυμοσύνη",
+      "exampleDe": "Sie ist im sechsten Monat ihrer Schwangerschaft.",
+      "exampleEl": "Είναι στον έκτο μήνα της εγκυμοσύνης της.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Behinderung",
+      "article": "die",
+      "plural": "Behinderungen",
+      "el": "αναπηρία",
+      "exampleDe": "Das Gebäude ist für Menschen mit Behinderung zugänglich.",
+      "exampleEl": "Το κτίριο έχει πρόσβαση για άτομα με αναπηρία.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Epidemie",
+      "article": "die",
+      "plural": "Epidemien",
+      "el": "επιδημία",
+      "exampleDe": "Wegen der Epidemie wurden viele Schulen geschlossen.",
+      "exampleEl": "Η επιδημία γρίπης έκλεισε πολλά σχολεία.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Zahnarzt",
+      "article": "der",
+      "plural": "Zahnärzte",
+      "el": "οδοντίατρος",
+      "exampleDe": "Ich habe morgen einen Termin beim Zahnarzt.",
+      "exampleEl": "Έχω ραντεβού με τον οδοντίατρο αύριο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Kinderarzt",
+      "article": "der",
+      "plural": "Kinderärzte",
+      "el": "παιδίατρος",
+      "exampleDe": "Wir sind mit dem Baby zum Kinderarzt gegangen.",
+      "exampleEl": "Πήγαμε το μωρό στον παιδίατρο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Frauenarzt",
+      "article": "der",
+      "plural": "Frauenärzte",
+      "el": "γυναικολόγος",
+      "exampleDe": "Sie hat einen Termin bei ihrer Frauenärztin gemacht.",
+      "exampleEl": "Έκλεισε ραντεβού με τη γυναικολόγο της.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Chirurg",
+      "article": "der",
+      "plural": "Chirurgen",
+      "el": "χειρουργός",
+      "exampleDe": "Der Chirurg erklärte uns den Eingriff.",
+      "exampleEl": "Ο χειρουργός μας εξήγησε την επέμβαση.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Facharzt",
+      "article": "der",
+      "plural": "Fachärzte",
+      "el": "ειδικός",
+      "exampleDe": "Mein Arzt hat mich zu einem Facharzt überwiesen.",
+      "exampleEl": "Ο γιατρός μου με έστειλε σε ειδικό.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Hausarzt",
+      "article": "der",
+      "plural": "Hausärzte",
+      "el": "οικογενειακός γιατρός",
+      "exampleDe": "Ich habe heute Morgen meinen Hausarzt angerufen.",
+      "exampleEl": "Πήρα τηλέφωνο τον οικογενειακό γιατρό μου σήμερα το πρωί.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Wartezimmer",
+      "article": "das",
+      "plural": "Wartezimmer",
+      "el": "αίθουσα αναμονής",
+      "exampleDe": "Wir saßen eine Stunde im Wartezimmer.",
+      "exampleEl": "Καθίσαμε στην αίθουσα αναμονής για μία ώρα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Rezept",
+      "article": "das",
+      "plural": "Rezepte",
+      "el": "συνταγή",
+      "exampleDe": "Für dieses Medikament brauchst du ein Rezept.",
+      "exampleEl": "Χρειάζεσαι συνταγή για αυτό το φάρμακο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Sirup",
+      "article": "der",
+      "plural": "Sirupe",
+      "el": "σιρόπι",
+      "exampleDe": "Das Kind nahm einen Löffel Hustensaft.",
+      "exampleEl": "Το παιδί ήπιε ένα κουτάλι σιρόπι για τον βήχα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Tropfen",
+      "article": "der",
+      "plural": "Tropfen",
+      "el": "σταγόνες",
+      "exampleDe": "Gib drei Tropfen in jedes Ohr.",
+      "exampleEl": "Βάλε τρεις σταγόνες σε κάθε αυτί.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Salbe",
+      "article": "die",
+      "plural": "Salben",
+      "el": "αλοιφή",
+      "exampleDe": "Trag etwas Salbe auf die Verbrennung auf.",
+      "exampleEl": "Βάλε λίγη αλοιφή στο έγκαυμα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Schmerzmittel",
+      "article": "das",
+      "plural": "Schmerzmittel",
+      "el": "παυσίπονο",
+      "exampleDe": "Ich habe wegen meiner Kopfschmerzen ein Schmerzmittel genommen.",
+      "exampleEl": "Πήρα ένα παυσίπονο για τον πονοκέφαλο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Antibiotikum",
+      "article": "das",
+      "plural": "Antibiotika",
+      "el": "αντιβιοτικό",
+      "exampleDe": "Der Arzt hat mir ein Antibiotikum gegeben.",
+      "exampleEl": "Ο γιατρός μου έδωσε ένα αντιβιοτικό.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Impfstoff",
+      "article": "der",
+      "plural": "Impfstoffe",
+      "el": "εμβόλιο",
+      "exampleDe": "Die Kinder bekamen in der Schule einen neuen Impfstoff.",
+      "exampleEl": "Τα παιδιά έκαναν ένα νέο εμβόλιο στο σχολείο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Injektion",
+      "article": "die",
+      "plural": "Injektionen",
+      "el": "ένεση",
+      "exampleDe": "Die Krankenschwester gab ihm eine Spritze in den Arm.",
+      "exampleEl": "Η νοσοκόμα του έκανε μια ένεση στο μπράτσο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Verband",
+      "article": "der",
+      "plural": "Verbände",
+      "el": "επίδεσμος",
+      "exampleDe": "Die Krankenschwester legte mir einen Verband am Knie an.",
+      "exampleEl": "Η νοσοκόμα έβαλε έναν επίδεσμο στο γόνατό μου.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Pflaster",
+      "article": "das",
+      "plural": "Pflaster",
+      "el": "τσιρότο",
+      "exampleDe": "Hast du ein Pflaster?",
+      "exampleEl": "Έχεις κανένα τσιρότο;",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Thermometer",
+      "article": "das",
+      "plural": "Thermometer",
+      "el": "θερμόμετρο",
+      "exampleDe": "Steck dir das Thermometer unter die Zunge.",
+      "exampleEl": "Βάλε το θερμόμετρο κάτω από τη γλώσσα σου.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Blutuntersuchung",
+      "article": "die",
+      "plural": "Blutuntersuchungen",
+      "el": "εξέταση αίματος",
+      "exampleDe": "Ich muss morgen eine Blutuntersuchung machen lassen.",
+      "exampleEl": "Πρέπει να κάνω εξέταση αίματος αύριο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Röntgenbild",
+      "article": "das",
+      "plural": "Röntgenbilder",
+      "el": "ακτινογραφία",
+      "exampleDe": "Der Arzt ordnete ein Röntgenbild meiner Brust an.",
+      "exampleEl": "Ο γιατρός παρήγγειλε ακτινογραφία του θώρακα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Diagnose",
+      "article": "die",
+      "plural": "Diagnosen",
+      "el": "διάγνωση",
+      "exampleDe": "Der Arzt teilte uns heute die Diagnose mit.",
+      "exampleEl": "Ο γιατρός μας είπε σήμερα τη διάγνωση.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Behandlung",
+      "article": "die",
+      "plural": "Behandlungen",
+      "el": "θεραπεία",
+      "exampleDe": "Er bekommt eine Behandlung für seinen Rücken.",
+      "exampleEl": "Κάνει θεραπεία για την πλάτη του.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Operation",
+      "article": "die",
+      "plural": "Operationen",
+      "el": "εγχείρηση",
+      "exampleDe": "Er hatte eine Operation am Knie.",
+      "exampleEl": "Έκανε εγχείρηση στο γόνατο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "heilen",
+      "article": "",
+      "plural": "",
+      "el": "γιατρεύομαι",
+      "exampleDe": "Der Schnitt heilt in ein paar Tagen.",
+      "exampleEl": "Το κόψιμο θα γιατρευτεί σε λίγες μέρες.",
+      "topic": "health",
+      "pos": "verb"
+    },
+    {
+      "de": "Check-up",
+      "article": "der",
+      "plural": "Check-ups",
+      "el": "γενική εξέταση",
+      "exampleDe": "Ich gehe jedes Jahr zum Check-up.",
+      "exampleEl": "Πηγαίνω στον γιατρό για γενική εξέταση κάθε χρόνο.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Nebenwirkung",
+      "article": "die",
+      "plural": "Nebenwirkungen",
+      "el": "παρενέργεια",
+      "exampleDe": "Müdigkeit ist eine häufige Nebenwirkung dieser Tablette.",
+      "exampleEl": "Η νύστα είναι μια συχνή παρενέργεια αυτού του χαπιού.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Dosis",
+      "article": "die",
+      "plural": "Dosen",
+      "el": "δόση",
+      "exampleDe": "Nimm eine Dosis am Morgen.",
+      "exampleEl": "Πάρε μία δόση το πρωί.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Kontaktlinsen",
+      "article": "die",
+      "plural": "",
+      "el": "φακοί επαφής",
+      "exampleDe": "Ich trage Kontaktlinsen statt einer Brille.",
+      "exampleEl": "Φοράω φακούς επαφής αντί για γυαλιά.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Rollstuhl",
+      "article": "der",
+      "plural": "Rollstühle",
+      "el": "αναπηρικό αμαξίδιο",
+      "exampleDe": "Er benutzt einen Rollstuhl, um sich fortzubewegen.",
+      "exampleEl": "Χρησιμοποιεί αναπηρικό αμαξίδιο για να μετακινείται.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Krücken",
+      "article": "die",
+      "plural": "",
+      "el": "πατερίτσες",
+      "exampleDe": "Nach dem Unfall ging er an Krücken.",
+      "exampleEl": "Περπατούσε με πατερίτσες μετά το ατύχημα.",
+      "topic": "health",
+      "pos": "noun"
+    },
+    {
+      "de": "Patient",
+      "article": "der",
+      "plural": "Patienten",
+      "el": "ασθενής",
+      "exampleDe": "Der Arzt ist gerade bei einem Patienten.",
+      "exampleEl": "Ο γιατρός είναι τώρα με έναν ασθενή.",
+      "topic": "health",
+      "pos": "noun"
     }
   ]
 }
