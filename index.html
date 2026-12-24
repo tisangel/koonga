@@ -186,26 +186,13 @@ function startStudy(){let q=deckCards(currentDeck);if(!q.length)return toast('Ad
 function begin(cards,label){
  currentMode=document.getElementById('practiceMode')?.value||'mixed';
  sessionRepeats={};sessionFirstTurn={};cards.forEach((c,i)=>sessionFirstTurn[c.id]=i);
- const regular=cards.map(c=>({...c,_baseCard:c,_taskMode:currentMode==='mixed'?(['flash','choice'][Math.floor(Math.random()*2)]):currentMode,_taskReverse:null}));
- const gaps=cards.flatMap(c=>[
-  {...c,_baseCard:c,_taskMode:'gap',_taskReverse:false},
-  {...c,_baseCard:c,_taskMode:'gap',_taskReverse:true}
- ]);
  const shuffle=a=>a.sort(()=>Math.random()-.5);
- shuffle(regular);shuffle(gaps);
- queue=[];let lastId=null;
- const takeDifferent=(list)=>{
-  let at=list.findIndex(t=>t.id!==lastId);
-  if(at<0)at=0;
-  const task=list.splice(at,1)[0];lastId=task.id;return task;
- };
- // Two randomly ordered gap prompts, then one non-gap prompt: every card gets
- // both gap directions, but the session never becomes one uninterrupted gap drill.
- while(regular.length){
-  queue.push(takeDifferent(gaps));
-  queue.push(takeDifferent(gaps));
-  queue.push(takeDifferent(regular));
- }
+ const makePass=(mode,reverse)=>shuffle(cards.map(c=>({...c,_baseCard:c,_taskMode:mode,_taskReverse:reverse})));
+ // Every word is introduced as a flashcard before any quiz-style repeats begin.
+ const firstPass=makePass('flash',false);
+ const secondPass=makePass(currentMode==='mixed'?'choice':currentMode,true);
+ const thirdPass=makePass(currentMode==='mixed'?'gap':currentMode,false);
+ queue=[...firstPass,...secondPass,...thirdPass];
  index=0;flipped=false;answered=false;
  document.getElementById('studyDeck').textContent=label;
  document.getElementById('studyScore').textContent=(data.score?.correct||0)+' correct · '+(data.score?.wrong||0)+' wrong';
