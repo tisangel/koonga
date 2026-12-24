@@ -256,3 +256,19 @@ References: [PONS: Gehaltserhöhung](https://en.pons.com/translate/german-greek/
 References: [PONS: bügeln](https://de.pons.com/übersetzung/deutsch-griechisch/bügeln); [PONS: παρουσίαση](https://de.pons.com/übersetzung/griechisch-deutsch/παρουσίαση).
 
 **Batch limitation:** The next 100 unchecked headwords were identified, but the available PONS search results in this pass exposed only these two exact, word-level entries. The remaining 98 are not marked verified.
+
+
+## Additional PONS lookups from the next unchecked batch (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | bluten | PONS: *αιμορραγώ* (bleed from an artery/vein); *ματώνω* (bleed from nose/finger). | Existing *ματώνω* is valid; add *αιμορραγώ* as a context-specific alternative. |
+| Everyday B1 | sich übergeben | PONS reflexive *sich übergeben*: *κάνω εμετό*. | Existing *ξερνάω* is colloquial; add the neutral *κάνω εμετό*. |
+| Everyday B1 | Tropfen | PONS noun *Tropfen* (m): *σταγόνα* (f); plural *σταγόνες*. | Confirm the singular lemma and feminine Greek equivalent; existing plural gloss should be supplemented with singular. |
+| Everyday B1 | Schwellung | PONS (f, plural -en): *πρήξιμο*, *διόγκωση*, *εξόγκωμα*, *οίδημα*. | Existing *πρήξιμο* is correct; add medical/formal alternatives. |
+| Everyday B1 | Operation | PONS (f, plural -en), medical sense: *εγχείρηση*; also *υπολογισμός* (math), *επιχείρηση* (military). | Existing *εγχείρηση* is correct for the medical sense. |
+| Everyday B1 | Hüfte | PONS (f, plural -n): *γοφός* (colloquial); *ισχίο* (anatomical). | Existing *γοφός* is valid; add *ισχίο* for anatomical context. |
+
+References: [PONS: bluten](https://de.pons.com/übersetzung/deutsch-griechisch/bluten); [PONS: sich übergeben](https://de.pons.com/übersetzung/deutsch-griechisch/übergeben); [PONS: Tropfen](https://de.pons.com/übersetzung/deutsch-griechisch/tropfen); [PONS: Schwellung](https://de.pons.com/übersetzung/deutsch-griechisch/Schwellung); [PONS: Operation](https://de.pons.com/übersetzung/deutsch-griechisch/Operation); [PONS: Hüfte](https://de.pons.com/übersetzung/deutsch-griechisch/Hüfte).
+
+**Batch limitation:** The next 100 unchecked headwords were identified. PONS exposed six usable exact word-level entries in this pass; the other 94 are not marked verified. Pages that returned only a cookie/consent screen or an access error were not counted as checks.
