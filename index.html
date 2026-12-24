@@ -101,7 +101,7 @@ function preloadGermanGreek(){
  const id='german-greek-core', name='German → Greek · 1,000 core words';
  let deck=data.decks.find(d=>d.id===id);
  if(!deck){deck={id,name,system:true};data.decks.push(deck)}
- deck.name=name;deck.system=true;data.score=data.score||{correct:0,wrong:0};data.score.correct=Number(data.score.correct)||0;data.score.wrong=Number(data.score.wrong)||0;
+ deck.system=true;data.score=data.score||{correct:0,wrong:0};data.score.correct=Number(data.score.correct)||0;data.score.wrong=Number(data.score.wrong)||0;
  const previous=data.cards.filter(c=>c.deckId===id&&c.source==='builtin');
  const progress=new Map(previous.map(c=>[c.front,c]));
  const custom=data.cards.filter(c=>!(c.deckId===id&&c.source==='builtin'));
@@ -118,7 +118,7 @@ async function preloadGermanGreekB1(){
   const response=await fetch('./b1-de-el.json');if(!response.ok)throw new Error('B1 data unavailable');
   const dataset=await response.json(),id='german-greek-b1',name='Everyday German B1 → Greek · 1,000 words';
   let deck=data.decks.find(d=>d.id===id);if(!deck){deck={id,name,system:true};data.decks.push(deck)}
-  deck.name=name;deck.system=true;
+  deck.system=true;
   const previous=data.cards.filter(c=>c.deckId===id&&c.source==='builtin-b1'),progress=new Map(previous.map(c=>[c.front,c]));
   const custom=data.cards.filter(c=>!(c.deckId===id&&c.source==='builtin-b1'));
   const seeded=dataset.entries.map((w,i)=>{
