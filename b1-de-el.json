@@ -10134,7 +10134,13 @@
       "exampleDe": "Willkommen in unserem Zuhause!",
       "exampleEl": "Καλώς ήρθατε στο σπίτι μας!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "herzlich willkommen"
+      ],
+      "altEl": [
+        "καλώς ήρθες"
+      ]
     },
     {
       "de": "guten Nachmittag",
@@ -10144,7 +10150,11 @@
       "exampleDe": "Guten Nachmittag, wie kann ich Ihnen helfen?",
       "exampleEl": "Καλό απόγευμα, πώς μπορώ να σας βοηθήσω;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "guten Tag"
+      ],
+      "altEl": []
     },
     {
       "de": "hi",
@@ -10154,7 +10164,13 @@
       "exampleDe": "Hi, Tom! Wie geht's?",
       "exampleEl": "Γεια σου, Τομ! Τι κάνεις;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "hey"
+      ],
+      "altEl": [
+        "γεια σου"
+      ]
     },
     {
       "de": "wie bitte",
@@ -10164,7 +10180,14 @@
       "exampleDe": "Wie bitte? Ich habe dich nicht gehört.",
       "exampleEl": "Πώς; Δεν σε άκουσα.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "bitte",
+        "pardon"
+      ],
+      "altEl": [
+        "ορίστε"
+      ]
     },
     {
       "de": "nein, danke",
@@ -10174,7 +10197,11 @@
       "exampleDe": "Nein, danke. Ich bin satt.",
       "exampleEl": "Όχι, ευχαριστώ. Έχω χορτάσει.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "danke, nein"
+      ],
+      "altEl": []
     },
     {
       "de": "ja, bitte",
@@ -10184,7 +10211,11 @@
       "exampleDe": "Möchtest du Kuchen? Ja, bitte.",
       "exampleEl": "Θέλεις λίγη τούρτα; Ναι, παρακαλώ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": [
+        "ναι, ευχαρίστως"
+      ]
     },
     {
       "de": "macht nichts",
@@ -10194,7 +10225,14 @@
       "exampleDe": "Macht nichts, ich bin nicht böse.",
       "exampleEl": "Δεν πειράζει, δεν θύμωσα.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "kein Problem",
+        "schon gut"
+      ],
+      "altEl": [
+        "δεν είναι τίποτα"
+      ]
     },
     {
       "de": "keine Sorge",
@@ -10204,7 +10242,13 @@
       "exampleDe": "Keine Sorge, ich helfe dir.",
       "exampleEl": "Μην ανησυχείς, θα σε βοηθήσω.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "mach dir keine Sorgen"
+      ],
+      "altEl": [
+        "μην αγχώνεσαι"
+      ]
     },
     {
       "de": "pass auf dich auf",
@@ -10214,7 +10258,13 @@
       "exampleDe": "Tschüss, pass auf dich auf!",
       "exampleEl": "Γεια, να προσέχεις!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "mach's gut"
+      ],
+      "altEl": [
+        "φρόντισε τον εαυτό σου"
+      ]
     },
     {
       "de": "einen schönen Tag",
@@ -10224,7 +10274,13 @@
       "exampleDe": "Danke für Ihren Besuch. Schönen Tag noch!",
       "exampleEl": "Ευχαριστώ που ήρθες. Καλή μέρα!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "schönen Tag noch"
+      ],
+      "altEl": [
+        "να έχεις μια ωραία μέρα"
+      ]
     },
     {
       "de": "gleichfalls",
@@ -10234,7 +10290,14 @@
       "exampleDe": "Guten Appetit! Gleichfalls.",
       "exampleEl": "Καλή όρεξη! Επίσης.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ebenfalls",
+        "dir auch"
+      ],
+      "altEl": [
+        "ομοίως"
+      ]
     },
     {
       "de": "Gesundheit",
@@ -10244,7 +10307,9 @@
       "exampleDe": "Hatschi! Gesundheit!",
       "exampleEl": "Αψού! Στην υγειά σου!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "gute Besserung",
@@ -10254,7 +10319,11 @@
       "exampleDe": "Gute Besserung, Opa!",
       "exampleEl": "Περαστικά, παππού!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "werd bald gesund"
+      ],
+      "altEl": []
     },
     {
       "de": "alles Gute zum Geburtstag",
@@ -10264,7 +10333,13 @@
       "exampleDe": "Alles Gute zum Geburtstag, Maria!",
       "exampleEl": "Χρόνια πολλά, Μαρία!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "herzlichen Glückwunsch zum Geburtstag"
+      ],
+      "altEl": [
+        "καλά γενέθλια"
+      ]
     },
     {
       "de": "herzlichen Glückwunsch",
@@ -10274,7 +10349,12 @@
       "exampleDe": "Herzlichen Glückwunsch zum neuen Job!",
       "exampleEl": "Συγχαρητήρια για τη νέα σου δουλειά!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "Glückwunsch",
+        "gratuliere"
+      ],
+      "altEl": []
     },
     {
       "de": "frohe Weihnachten",
@@ -10284,7 +10364,11 @@
       "exampleDe": "Frohe Weihnachten, ihr Lieben!",
       "exampleEl": "Καλά Χριστούγεννα σε όλους!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "fröhliche Weihnachten"
+      ],
+      "altEl": []
     },
     {
       "de": "frohes neues Jahr",
@@ -10294,7 +10378,13 @@
       "exampleDe": "Frohes neues Jahr, ihr alle!",
       "exampleEl": "Καλή χρονιά σε όλους!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "gutes neues Jahr"
+      ],
+      "altEl": [
+        "καλή Πρωτοχρονιά"
+      ]
     },
     {
       "de": "lange nicht gesehen",
@@ -10304,7 +10394,9 @@
       "exampleDe": "Lange nicht gesehen! Wie geht es dir?",
       "exampleEl": "Χαθήκαμε! Τι κάνεις;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "mir geht's gut",
@@ -10314,7 +10406,14 @@
       "exampleDe": "Wie geht's? Mir geht's gut, danke.",
       "exampleEl": "Τι κάνεις; Είμαι καλά, ευχαριστώ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "es geht mir gut",
+        "alles gut"
+      ],
+      "altEl": [
+        "είμαι μια χαρά"
+      ]
     },
     {
       "de": "und dir",
@@ -10324,7 +10423,14 @@
       "exampleDe": "Mir geht's gut, danke. Und dir?",
       "exampleEl": "Είμαι καλά, ευχαριστώ. Και εσύ;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "und du",
+        "und Ihnen"
+      ],
+      "altEl": [
+        "κι εσύ"
+      ]
     },
     {
       "de": "sprechen Sie Englisch",
@@ -10334,7 +10440,13 @@
       "exampleDe": "Entschuldigung, sprechen Sie Englisch?",
       "exampleEl": "Συγγνώμη, μιλάτε αγγλικά;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "sprichst du Englisch"
+      ],
+      "altEl": [
+        "μιλάτε αγγλικά"
+      ]
     },
     {
       "de": "ich spreche ein bisschen",
@@ -10344,7 +10456,13 @@
       "exampleDe": "Ich spreche ein bisschen Spanisch.",
       "exampleEl": "Μιλάω λίγο ισπανικά.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich spreche ein wenig"
+      ],
+      "altEl": [
+        "μιλάω λιγάκι"
+      ]
     },
     {
       "de": "können Sie das wiederholen",
@@ -10354,7 +10472,13 @@
       "exampleDe": "Entschuldigung, können Sie das wiederholen, bitte?",
       "exampleEl": "Συγγνώμη, μπορείτε να το επαναλάβετε, παρακαλώ;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "kannst du das wiederholen"
+      ],
+      "altEl": [
+        "μπορείτε να το επαναλάβετε"
+      ]
     },
     {
       "de": "sprechen Sie bitte langsamer",
@@ -10364,7 +10488,13 @@
       "exampleDe": "Sprechen Sie bitte langsamer; ich lerne noch.",
       "exampleEl": "Μιλήστε πιο αργά, παρακαλώ· ακόμα μαθαίνω.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "sprich bitte langsamer"
+      ],
+      "altEl": [
+        "μπορείτε να μιλήσετε πιο αργά"
+      ]
     },
     {
       "de": "was bedeutet das",
@@ -10374,7 +10504,11 @@
       "exampleDe": "Ich kenne dieses Wort nicht. Was bedeutet das?",
       "exampleEl": "Δεν ξέρω αυτή τη λέξη. Τι σημαίνει;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "was heißt das"
+      ],
+      "altEl": []
     },
     {
       "de": "wie sagt man",
@@ -10384,7 +10518,11 @@
       "exampleDe": "Wie sagt man „thank you“ auf Spanisch?",
       "exampleEl": "Πώς λέμε «ευχαριστώ» στα ισπανικά;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": [
+        "πώς λέγεται"
+      ]
     },
     {
       "de": "können Sie das aufschreiben",
@@ -10394,7 +10532,13 @@
       "exampleDe": "Ich kann es nicht buchstabieren. Kannst du das aufschreiben?",
       "exampleEl": "Δεν μπορώ να το συλλαβίσω. Μπορείς να το γράψεις;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "kannst du das aufschreiben"
+      ],
+      "altEl": [
+        "μπορείτε να το γράψετε"
+      ]
     },
     {
       "de": "ich lerne",
@@ -10404,7 +10548,9 @@
       "exampleDe": "Ich lerne Spanisch in der Abendschule.",
       "exampleEl": "Μαθαίνω ισπανικά σε βραδινό σχολείο.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "ich brauche Hilfe",
@@ -10414,7 +10560,9 @@
       "exampleDe": "Entschuldigung, ich brauche Hilfe.",
       "exampleEl": "Συγγνώμη, χρειάζομαι βοήθεια.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "ich habe mich verlaufen",
@@ -10424,7 +10572,13 @@
       "exampleDe": "Entschuldigung, ich habe mich verlaufen. Können Sie helfen?",
       "exampleEl": "Συγγνώμη, χάθηκα. Μπορείτε να με βοηθήσετε;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich habe mich verirrt"
+      ],
+      "altEl": [
+        "έχω χαθεί"
+      ]
     },
     {
       "de": "wo ist",
@@ -10434,7 +10588,11 @@
       "exampleDe": "Entschuldigung, wo ist die Toilette?",
       "exampleEl": "Συγγνώμη, πού είναι η τουαλέτα;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "wo befindet sich"
+      ],
+      "altEl": []
     },
     {
       "de": "wie komme ich",
@@ -10444,7 +10602,13 @@
       "exampleDe": "Entschuldigung, wie komme ich zum Bahnhof?",
       "exampleEl": "Συγγνώμη, πώς πάω στον σταθμό;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "wie komme ich nach"
+      ],
+      "altEl": [
+        "πώς μπορώ να πάω"
+      ]
     },
     {
       "de": "ist es weit",
@@ -10454,7 +10618,11 @@
       "exampleDe": "Ist es weit bis zum Strand?",
       "exampleEl": "Είναι μακριά η παραλία;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ist das weit"
+      ],
+      "altEl": []
     },
     {
       "de": "rufen Sie einen Krankenwagen",
@@ -10464,7 +10632,13 @@
       "exampleDe": "Rufen Sie einen Krankenwagen! Er atmet nicht!",
       "exampleEl": "Καλέστε ασθενοφόρο! Δεν αναπνέει!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ruf einen Krankenwagen"
+      ],
+      "altEl": [
+        "φωνάξτε ασθενοφόρο"
+      ]
     },
     {
       "de": "rufen Sie die Polizei",
@@ -10474,7 +10648,11 @@
       "exampleDe": "Rufen Sie die Polizei! Jemand ist eingebrochen!",
       "exampleEl": "Καλέστε την αστυνομία! Κάποιος μπήκε στο σπίτι!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ruf die Polizei"
+      ],
+      "altEl": []
     },
     {
       "de": "es brennt",
@@ -10484,7 +10662,13 @@
       "exampleDe": "Es brennt! Raus hier, sofort!",
       "exampleEl": "Φωτιά! Βγείτε έξω τώρα!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "Feuer"
+      ],
+      "altEl": [
+        "πυρκαγιά"
+      ]
     },
     {
       "de": "mir geht's nicht gut",
@@ -10494,7 +10678,13 @@
       "exampleDe": "Mir geht's nicht gut. Ich möchte nach Hause.",
       "exampleEl": "Δεν αισθάνομαι καλά. Θέλω να πάω σπίτι.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich fühle mich nicht wohl"
+      ],
+      "altEl": [
+        "δεν νιώθω καλά"
+      ]
     },
     {
       "de": "hier tut es weh",
@@ -10504,7 +10694,11 @@
       "exampleDe": "Hier tut es weh, Herr Doktor, am Rücken.",
       "exampleEl": "Πονάει εδώ, γιατρέ, στην πλάτη μου.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "es tut hier weh"
+      ],
+      "altEl": []
     },
     {
       "de": "ich bin allergisch gegen",
@@ -10514,7 +10708,11 @@
       "exampleDe": "Ich bin allergisch gegen Erdnüsse.",
       "exampleEl": "Έχω αλλεργία στα φυστίκια.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": [
+        "είμαι αλλεργικός σε"
+      ]
     },
     {
       "de": "lass mich in Ruhe",
@@ -10524,7 +10722,13 @@
       "exampleDe": "Lass mich in Ruhe! Ich versuche zu lernen.",
       "exampleEl": "Άσε με στην ησυχία μου! Προσπαθώ να διαβάσω.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "lass mich allein"
+      ],
+      "altEl": [
+        "άσε με ήσυχο"
+      ]
     },
     {
       "de": "ich hätte gern",
@@ -10534,7 +10738,11 @@
       "exampleDe": "Ich hätte gern eine Tasse Tee, bitte.",
       "exampleEl": "Θα ήθελα ένα φλιτζάνι τσάι, παρακαλώ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich möchte"
+      ],
+      "altEl": []
     },
     {
       "de": "kann ich mit Karte zahlen",
@@ -10544,7 +10752,11 @@
       "exampleDe": "Kann ich mit Karte zahlen, oder nur bar?",
       "exampleEl": "Μπορώ να πληρώσω με κάρτα ή μόνο με μετρητά;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "kann ich mit Karte bezahlen"
+      ],
+      "altEl": []
     },
     {
       "de": "die Rechnung, bitte",
@@ -10554,7 +10766,11 @@
       "exampleDe": "Entschuldigung, die Rechnung, bitte.",
       "exampleEl": "Συγγνώμη, τον λογαριασμό, παρακαλώ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "zahlen, bitte"
+      ],
+      "altEl": []
     },
     {
       "de": "einen Tisch für zwei, bitte",
@@ -10564,7 +10780,11 @@
       "exampleDe": "Guten Abend. Einen Tisch für zwei, bitte.",
       "exampleEl": "Καλησπέρα. Ένα τραπέζι για δύο, παρακαλώ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ein Tisch für zwei Personen, bitte"
+      ],
+      "altEl": []
     },
     {
       "de": "ich bin Vegetarier",
@@ -10574,7 +10794,11 @@
       "exampleDe": "Ich esse kein Fleisch; ich bin Vegetarier.",
       "exampleEl": "Δεν τρώω κρέας· είμαι χορτοφάγος.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich bin Vegetarierin"
+      ],
+      "altEl": []
     },
     {
       "de": "ich schaue mich nur um",
@@ -10584,7 +10808,13 @@
       "exampleDe": "Nein, danke, ich schaue mich nur um.",
       "exampleEl": "Όχι, ευχαριστώ, απλώς κοιτάζω.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich gucke nur"
+      ],
+      "altEl": [
+        "απλά κοιτάζω"
+      ]
     },
     {
       "de": "haben Sie",
@@ -10594,7 +10824,13 @@
       "exampleDe": "Entschuldigung, haben Sie Milch?",
       "exampleEl": "Συγγνώμη, έχετε γάλα;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "hast du"
+      ],
+      "altEl": [
+        "έχεις"
+      ]
     },
     {
       "de": "das ist zu teuer",
@@ -10604,7 +10840,11 @@
       "exampleDe": "Das ist zu teuer; ich kann es nicht kaufen.",
       "exampleEl": "Είναι πολύ ακριβό· δεν μπορώ να το αγοράσω.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "es ist zu teuer"
+      ],
+      "altEl": []
     },
     {
       "de": "ich nehme es",
@@ -10614,7 +10854,11 @@
       "exampleDe": "Ich nehme es. Was kostet es?",
       "exampleEl": "Θα το πάρω. Πόσο κάνει;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich nehme das"
+      ],
+      "altEl": []
     },
     {
       "de": "kann ich das anprobieren",
@@ -10624,7 +10868,11 @@
       "exampleDe": "Kann ich das anprobieren, bitte?",
       "exampleEl": "Μπορώ να το δοκιμάσω, παρακαλώ;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "darf ich das anprobieren"
+      ],
+      "altEl": []
     },
     {
       "de": "wo bekomme ich",
@@ -10634,7 +10882,9 @@
       "exampleDe": "Wo bekomme ich eine Fahrkarte?",
       "exampleEl": "Πού μπορώ να αγοράσω εισιτήριο για το τρένο;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "es war lecker",
@@ -10644,7 +10894,14 @@
       "exampleDe": "Danke für das Abendessen. Es war köstlich!",
       "exampleEl": "Ευχαριστώ για το δείπνο. Ήταν πεντανόστιμο!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "es war köstlich",
+        "es hat super geschmeckt"
+      ],
+      "altEl": [
+        "ήταν νοστιμότατο"
+      ]
     },
     {
       "de": "eine Fahrkarte nach",
@@ -10654,7 +10911,11 @@
       "exampleDe": "Eine Fahrkarte nach Boston, bitte.",
       "exampleEl": "Ένα εισιτήριο για Βοστώνη, παρακαλώ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ein Ticket nach"
+      ],
+      "altEl": []
     },
     {
       "de": "wann fährt er ab",
@@ -10664,7 +10925,9 @@
       "exampleDe": "Wann fährt er ab? Ich will nicht zu spät kommen.",
       "exampleEl": "Πότε φεύγει; Δεν θέλω να αργήσω.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "welches Gleis",
@@ -10674,7 +10937,9 @@
       "exampleDe": "Entschuldigung, welches Gleis hat der Zug nach Hamburg?",
       "exampleEl": "Συγγνώμη, ποια αποβάθρα για το τρένο της Βοστώνης;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "ist dieser Platz frei",
@@ -10684,7 +10949,11 @@
       "exampleDe": "Entschuldigung, ist dieser Platz frei?",
       "exampleEl": "Συγγνώμη, είναι ελεύθερη αυτή η θέση;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ist hier noch frei"
+      ],
+      "altEl": []
     },
     {
       "de": "ich habe eine Reservierung",
@@ -10694,7 +10963,11 @@
       "exampleDe": "Hallo, ich habe eine Reservierung für heute Abend.",
       "exampleEl": "Γεια σας, έχω κράτηση για απόψε.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich habe reserviert"
+      ],
+      "altEl": []
     },
     {
       "de": "wie ist das WLAN-Passwort",
@@ -10704,7 +10977,11 @@
       "exampleDe": "Entschuldigung, wie ist das WLAN-Passwort?",
       "exampleEl": "Συγγνώμη, ποιος είναι ο κωδικός του ίντερνετ;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "wie lautet das WLAN-Passwort"
+      ],
+      "altEl": []
     },
     {
       "de": "wann öffnet es",
@@ -10714,7 +10991,11 @@
       "exampleDe": "Wann öffnet es sonntags?",
       "exampleEl": "Τι ώρα ανοίγει τις Κυριακές;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "wann macht es auf"
+      ],
+      "altEl": []
     },
     {
       "de": "was machen Sie beruflich",
@@ -10724,7 +11005,13 @@
       "exampleDe": "Schön, Sie kennenzulernen. Was machen Sie beruflich?",
       "exampleEl": "Χάρηκα για τη γνωριμία. Τι δουλειά κάνεις;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "was machst du beruflich"
+      ],
+      "altEl": [
+        "με τι ασχολείσαι"
+      ]
     },
     {
       "de": "wie alt bist du",
@@ -10734,7 +11021,13 @@
       "exampleDe": "Wie alt bist du, Lily?",
       "exampleEl": "Πόσο χρονών είσαι, Λίλι;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "wie alt sind Sie"
+      ],
+      "altEl": [
+        "πόσων χρονών είσαι"
+      ]
     },
     {
       "de": "ich wohne in",
@@ -10744,7 +11037,13 @@
       "exampleDe": "Ich wohne in Chicago bei meiner Familie.",
       "exampleEl": "Μένω στο Σικάγο με την οικογένειά μου.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich lebe in"
+      ],
+      "altEl": [
+        "ζω σε"
+      ]
     },
     {
       "de": "ich komme aus",
@@ -10754,7 +11053,11 @@
       "exampleDe": "Ich komme aus Kanada. Und du?",
       "exampleEl": "Είμαι από τον Καναδά. Εσύ;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich bin aus"
+      ],
+      "altEl": []
     },
     {
       "de": "gehen wir",
@@ -10764,7 +11067,14 @@
       "exampleDe": "Wir sind spät dran, also gehen wir!",
       "exampleEl": "Αργούμε, οπότε πάμε!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "los geht's",
+        "auf geht's"
+      ],
+      "altEl": [
+        "φεύγουμε"
+      ]
     },
     {
       "de": "einen Moment",
@@ -10774,7 +11084,15 @@
       "exampleDe": "Einen Moment, ich hole meinen Mantel.",
       "exampleEl": "Περίμενε λίγο, θα πάρω το παλτό μου.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "einen Augenblick",
+        "warte kurz"
+      ],
+      "altEl": [
+        "μισό λεπτό",
+        "μια στιγμή"
+      ]
     },
     {
       "de": "ich stimme zu",
@@ -10784,7 +11102,12 @@
       "exampleDe": "Ich stimme zu, und zwar vollkommen.",
       "exampleEl": "Συμφωνώ μαζί σου απόλυτα.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "einverstanden",
+        "ich bin einverstanden"
+      ],
+      "altEl": []
     },
     {
       "de": "ich glaube schon",
@@ -10794,7 +11117,13 @@
       "exampleDe": "Wird es regnen? Ich glaube schon.",
       "exampleEl": "Θα βρέξει; Νομίζω πως ναι.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich denke schon"
+      ],
+      "altEl": [
+        "νομίζω"
+      ]
     },
     {
       "de": "ich glaube nicht",
@@ -10804,7 +11133,11 @@
       "exampleDe": "Kommt er heute Abend? Ich glaube nicht.",
       "exampleEl": "Θα έρθει απόψε; Νομίζω πως όχι.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich denke nicht"
+      ],
+      "altEl": []
     },
     {
       "de": "ach wirklich",
@@ -10814,7 +11147,14 @@
       "exampleDe": "Ich ziehe nach Japan. Ach wirklich?",
       "exampleEl": "Μετακομίζω στην Ιαπωνία. Αλήθεια;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "echt",
+        "tatsächlich"
+      ],
+      "altEl": [
+        "σοβαρά"
+      ]
     },
     {
       "de": "was ist passiert",
@@ -10824,7 +11164,13 @@
       "exampleDe": "Du siehst aufgebracht aus. Was ist passiert?",
       "exampleEl": "Φαίνεσαι στεναχωρημένος. Τι έγινε;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "was ist los"
+      ],
+      "altEl": [
+        "τι συνέβη"
+      ]
     },
     {
       "de": "vergiss es",
@@ -10834,7 +11180,13 @@
       "exampleDe": "Vergiss es, ich mache es selbst.",
       "exampleEl": "Ξέχνα το, θα το κάνω μόνος μου.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "lass gut sein"
+      ],
+      "altEl": [
+        "άστο"
+      ]
     },
     {
       "de": "das ist egal",
@@ -10844,7 +11196,14 @@
       "exampleDe": "Tee oder Kaffee? Das ist egal.",
       "exampleEl": "Τσάι ή καφέ; Δεν έχει σημασία.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "egal",
+        "das spielt keine Rolle"
+      ],
+      "altEl": [
+        "δεν παίζει ρόλο"
+      ]
     },
     {
       "de": "gute Idee",
@@ -10854,7 +11213,9 @@
       "exampleDe": "Machen wir ein Picknick. Gute Idee!",
       "exampleEl": "Ας κάνουμε πικνίκ. Καλή ιδέα!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Vorsicht",
@@ -10864,7 +11225,14 @@
       "exampleDe": "Vorsicht! Der Boden ist nass.",
       "exampleEl": "Πρόσεχε! Το πάτωμα είναι βρεγμένο.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "pass auf",
+        "sei vorsichtig"
+      ],
+      "altEl": [
+        "πρόσεξε"
+      ]
     },
     {
       "de": "beeil dich",
@@ -10874,7 +11242,13 @@
       "exampleDe": "Beeil dich! Wir verpassen den Bus.",
       "exampleEl": "Βιάσου! Θα χάσουμε το λεωφορείο.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "mach schnell"
+      ],
+      "altEl": [
+        "κάνε γρήγορα"
+      ]
     },
     {
       "de": "herein",
@@ -10884,7 +11258,14 @@
       "exampleDe": "Herein, die Tür ist offen.",
       "exampleEl": "Περάστε, η πόρτα είναι ανοιχτή.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "komm rein",
+        "kommen Sie herein"
+      ],
+      "altEl": [
+        "έλα μέσα"
+      ]
     },
     {
       "de": "bedien dich",
@@ -10894,7 +11275,14 @@
       "exampleDe": "Auf dem Tisch steht Kuchen. Bedien dich.",
       "exampleEl": "Υπάρχει τούρτα στο τραπέζι. Σερβιρίσου.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "bedienen Sie sich",
+        "greif zu"
+      ],
+      "altEl": [
+        "πάρε ό,τι θέλεις"
+      ]
     },
     {
       "de": "gib dein Bestes",
@@ -10904,7 +11292,13 @@
       "exampleDe": "Der Test ist schwer, aber gib dein Bestes.",
       "exampleEl": "Το διαγώνισμα είναι δύσκολο, αλλά κάνε ό,τι μπορείς.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "streng dich an"
+      ],
+      "altEl": [
+        "κάνε το καλύτερο"
+      ]
     },
     {
       "de": "bis morgen",
@@ -10914,7 +11308,13 @@
       "exampleDe": "Auf Wiedersehen, Klasse. Bis morgen!",
       "exampleEl": "Αντίο, παιδιά. Τα λέμε αύριο!",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "wir sehen uns morgen"
+      ],
+      "altEl": [
+        "ραντεβού αύριο"
+      ]
     },
     {
       "de": "gut gemacht",
@@ -10924,7 +11324,14 @@
       "exampleDe": "Gut gemacht! Du bist als Erster fertig.",
       "exampleEl": "Μπράβο! Τερμάτισες πρώτος.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "bravo",
+        "sehr gut"
+      ],
+      "altEl": [
+        "εύγε"
+      ]
     },
     {
       "de": "ich liebe dich",
@@ -10934,7 +11341,13 @@
       "exampleDe": "Ich liebe dich sehr.",
       "exampleEl": "Σε αγαπώ πολύ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [
+        "ich hab dich lieb"
+      ],
+      "altEl": [
+        "σ' αγαπώ"
+      ]
     },
     {
       "de": "ich vermisse dich",
@@ -10944,7 +11357,9 @@
       "exampleDe": "Ich vermisse dich so sehr.",
       "exampleEl": "Μου λείπεις πολύ.",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "was ist das",
@@ -10954,7 +11369,9 @@
       "exampleDe": "Was ist das da auf dem Tisch?",
       "exampleEl": "Τι είναι αυτό πάνω στο τραπέζι;",
       "topic": "phrases",
-      "pos": "phrase"
+      "pos": "phrase",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Substantiv",
@@ -10964,7 +11381,11 @@
       "exampleDe": "Das Wort „Tisch“ ist ein Substantiv.",
       "exampleEl": "Η λέξη «τραπέζι» είναι ουσιαστικό.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Nomen"
+      ],
+      "altEl": []
     },
     {
       "de": "Verb",
@@ -10974,7 +11395,9 @@
       "exampleDe": "„Laufen“ ist ein Verb.",
       "exampleEl": "Το «τρέχω» είναι ρήμα.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Adjektiv",
@@ -10984,7 +11407,11 @@
       "exampleDe": "„Glücklich“ ist ein Adjektiv.",
       "exampleEl": "Το «χαρούμενος» είναι επίθετο.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Eigenschaftswort"
+      ],
+      "altEl": []
     },
     {
       "de": "Adverb",
@@ -10994,7 +11421,9 @@
       "exampleDe": "„Schnell“ ist ein Adverb.",
       "exampleEl": "Το «γρήγορα» είναι επίρρημα.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pronomen",
@@ -11004,7 +11433,11 @@
       "exampleDe": "„Sie“ ist ein Pronomen.",
       "exampleEl": "Το «αυτή» είναι αντωνυμία.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fürwort"
+      ],
+      "altEl": []
     },
     {
       "de": "Präposition",
@@ -11014,7 +11447,11 @@
       "exampleDe": "„Auf“ ist eine Präposition.",
       "exampleEl": "Το «σε» είναι πρόθεση.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Verhältniswort"
+      ],
+      "altEl": []
     },
     {
       "de": "Konjunktion",
@@ -11024,7 +11461,9 @@
       "exampleDe": "„Aber“ ist eine Konjunktion.",
       "exampleEl": "Το «αλλά» είναι σύνδεσμος.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Artikel",
@@ -11034,7 +11473,9 @@
       "exampleDe": "„Der“ ist ein bestimmter Artikel.",
       "exampleEl": "Το «ο» είναι οριστικό άρθρο.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Silbe",
@@ -11044,7 +11485,9 @@
       "exampleDe": "Das Wort „Wasser“ hat zwei Silben.",
       "exampleEl": "Η λέξη «νερό» έχει δύο συλλαβές.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Vokal",
@@ -11054,7 +11497,9 @@
       "exampleDe": "Der Buchstabe „a“ ist ein Vokal.",
       "exampleEl": "Το «α» είναι φωνήεν.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Konsonant",
@@ -11064,7 +11509,9 @@
       "exampleDe": "Der Buchstabe „b“ ist ein Konsonant.",
       "exampleEl": "Το «β» είναι σύμφωνο.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Alphabet",
@@ -11074,7 +11521,9 @@
       "exampleDe": "Das englische Alphabet hat sechsundzwanzig Buchstaben.",
       "exampleEl": "Το αγγλικό αλφάβητο έχει είκοσι έξι γράμματα.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rechtschreibung",
@@ -11084,7 +11533,11 @@
       "exampleDe": "Deine Rechtschreibung ist sehr gut.",
       "exampleEl": "Η ορθογραφία σου είναι πολύ καλή.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schreibweise"
+      ],
+      "altEl": []
     },
     {
       "de": "Aussprache",
@@ -11094,7 +11547,9 @@
       "exampleDe": "Deine Aussprache ist sehr deutlich.",
       "exampleEl": "Η προφορά σου είναι πολύ καθαρή.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ton",
@@ -11104,7 +11559,9 @@
       "exampleDe": "Chinesisch hat vier Töne.",
       "exampleEl": "Τα κινέζικα έχουν τέσσερις τόνους.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Synonym",
@@ -11114,7 +11571,9 @@
       "exampleDe": "„Groß“ ist ein Synonym von „riesig“.",
       "exampleEl": "Το «όμορφος» είναι συνώνυμο του «ωραίος».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Antonym",
@@ -11124,7 +11583,11 @@
       "exampleDe": "„Kalt“ ist das Antonym von „heiß“.",
       "exampleEl": "Το «κρύος» είναι το αντώνυμο του «ζεστός».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Gegenwort"
+      ],
+      "altEl": []
     },
     {
       "de": "Singular",
@@ -11134,7 +11597,11 @@
       "exampleDe": "„Kind“ ist die Form im Singular.",
       "exampleEl": "Το «παιδί» είναι στον ενικό αριθμό.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Einzahl"
+      ],
+      "altEl": []
     },
     {
       "de": "Plural",
@@ -11144,7 +11611,11 @@
       "exampleDe": "Der Plural von „Kind“ ist „Kinder“.",
       "exampleEl": "Ο πληθυντικός του «παιδί» είναι «παιδιά».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Mehrzahl"
+      ],
+      "altEl": []
     },
     {
       "de": "Genus",
@@ -11154,7 +11625,11 @@
       "exampleDe": "Im Deutschen gibt es drei Genera.",
       "exampleEl": "Τα γερμανικά έχουν τρία γένη.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "grammatisches Geschlecht"
+      ],
+      "altEl": []
     },
     {
       "de": "maskulin",
@@ -11164,7 +11639,9 @@
       "exampleDe": "Im Französischen ist das Wort für „Buch“ maskulin.",
       "exampleEl": "Στα γαλλικά η λέξη «livre» είναι αρσενική.",
       "topic": "language-learning",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "feminin",
@@ -11174,7 +11651,9 @@
       "exampleDe": "Im Spanischen ist das Wort für „Haus“ feminin.",
       "exampleEl": "Στα ισπανικά η λέξη «casa» είναι θηλυκή.",
       "topic": "language-learning",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "sächlich",
@@ -11184,7 +11663,11 @@
       "exampleDe": "Im Deutschen ist das Wort für „Mädchen“ sächlich.",
       "exampleEl": "Στα γερμανικά η λέξη «Mädchen» είναι ουδέτερη.",
       "topic": "language-learning",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "neutral"
+      ],
+      "altEl": []
     },
     {
       "de": "Zeitform",
@@ -11194,7 +11677,11 @@
       "exampleDe": "Welche Zeitform soll ich hier benutzen?",
       "exampleEl": "Ποιον χρόνο να χρησιμοποιήσω εδώ;",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Tempus"
+      ],
+      "altEl": []
     },
     {
       "de": "Präteritum",
@@ -11204,7 +11691,11 @@
       "exampleDe": "„Ging“ ist das Präteritum von „gehen“.",
       "exampleEl": "Το «πήγα» είναι ο παρελθοντικός χρόνος του «πηγαίνω».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Vergangenheitsform"
+      ],
+      "altEl": []
     },
     {
       "de": "Präsens",
@@ -11214,7 +11705,11 @@
       "exampleDe": "„Geht“ ist das Präsens von „gehen“ für „sie“.",
       "exampleEl": "Το «πηγαίνει» είναι ο ενεστώτας του «πηγαίνω» για το «αυτή».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Gegenwartsform"
+      ],
+      "altEl": []
     },
     {
       "de": "Futur",
@@ -11224,7 +11719,11 @@
       "exampleDe": "„Wird gehen“ ist das Futur von „gehen“.",
       "exampleEl": "Το «θα πάω» είναι ο μέλλοντας του «πηγαίνω».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zukunftsform"
+      ],
+      "altEl": []
     },
     {
       "de": "Kasus",
@@ -11234,7 +11733,11 @@
       "exampleDe": "Deutsch hat vier Kasus.",
       "exampleEl": "Τα γερμανικά έχουν τέσσερις πτώσεις.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fall"
+      ],
+      "altEl": []
     },
     {
       "de": "Konjugation",
@@ -11244,7 +11747,9 @@
       "exampleDe": "Die Konjugation dieses Verbs ist unregelmäßig.",
       "exampleEl": "Η κλίση αυτού του ρήματος είναι ανώμαλη.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Deklination",
@@ -11254,7 +11759,9 @@
       "exampleDe": "Im Russischen hat die Deklination sechs Fälle.",
       "exampleEl": "Η κλίση των ρωσικών ουσιαστικών έχει έξι πτώσεις.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Infinitiv",
@@ -11264,7 +11771,9 @@
       "exampleDe": "„Essen“ ist der Infinitiv von „isst“.",
       "exampleEl": "Το «to eat» είναι το απαρέμφατο του «eats».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zeichensetzung",
@@ -11274,7 +11783,11 @@
       "exampleDe": "Vergiss die Zeichensetzung am Ende nicht.",
       "exampleEl": "Μην ξεχάσεις τη στίξη στο τέλος.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Interpunktion"
+      ],
+      "altEl": []
     },
     {
       "de": "Komma",
@@ -11284,7 +11797,9 @@
       "exampleDe": "Setze nach dem ersten Wort ein Komma.",
       "exampleEl": "Βάλε ένα κόμμα μετά την πρώτη λέξη.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Punkt",
@@ -11294,7 +11809,9 @@
       "exampleDe": "Setze am Ende des Satzes einen Punkt.",
       "exampleEl": "Βάλε μια τελεία στο τέλος της πρότασης.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Fragezeichen",
@@ -11304,7 +11821,9 @@
       "exampleDe": "Setze am Ende ein Fragezeichen.",
       "exampleEl": "Βάλε ένα ερωτηματικό στο τέλος.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Großbuchstabe",
@@ -11314,7 +11833,11 @@
       "exampleDe": "Beginne jeden Satz mit einem Großbuchstaben.",
       "exampleEl": "Ξεκίνα κάθε πρόταση με κεφαλαίο γράμμα.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κεφαλαίο"
+      ]
     },
     {
       "de": "Abkürzung",
@@ -11324,7 +11847,9 @@
       "exampleDe": "„Dr.“ ist eine Abkürzung für „Doktor“.",
       "exampleEl": "Το «κ.» είναι συντομογραφία του «κύριος».",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wortschatz",
@@ -11334,7 +11859,11 @@
       "exampleDe": "Sie hat einen sehr großen englischen Wortschatz.",
       "exampleEl": "Έχει πολύ πλούσιο αγγλικό λεξιλόγιο.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Vokabular"
+      ],
+      "altEl": []
     },
     {
       "de": "Redewendung",
@@ -11344,7 +11873,13 @@
       "exampleDe": "„Es regnet in Strömen“ ist eine Redewendung.",
       "exampleEl": "Το «βρέχει καρεκλοπόδαρα» είναι ιδιωματισμός.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Idiom"
+      ],
+      "altEl": [
+        "ιδιωματική έκφραση"
+      ]
     },
     {
       "de": "Slang",
@@ -11354,7 +11889,9 @@
       "exampleDe": "Jugendliche benutzen oft viel Slang.",
       "exampleEl": "Οι έφηβοι χρησιμοποιούν συχνά πολλή αργκό.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dialekt",
@@ -11364,7 +11901,9 @@
       "exampleDe": "Im Süden spricht man einen anderen Dialekt.",
       "exampleEl": "Οι άνθρωποι στον νότο μιλούν διαφορετική διάλεκτο.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Muttersprachler",
@@ -11374,7 +11913,9 @@
       "exampleDe": "Mein Lehrer ist Muttersprachler im Englischen.",
       "exampleEl": "Ο δάσκαλός μου είναι φυσικός ομιλητής των αγγλικών.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Muttersprache",
@@ -11384,7 +11925,13 @@
       "exampleDe": "Spanisch ist ihre Muttersprache.",
       "exampleEl": "Η μητρική γλώσσα της είναι τα ισπανικά.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Erstsprache"
+      ],
+      "altEl": [
+        "μητρική"
+      ]
     },
     {
       "de": "Fremdsprache",
@@ -11394,7 +11941,9 @@
       "exampleDe": "Sie spricht drei Fremdsprachen.",
       "exampleEl": "Μιλάει τρεις ξένες γλώσσες.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "fließend",
@@ -11404,7 +11953,9 @@
       "exampleDe": "Sie spricht fließend Französisch.",
       "exampleEl": "Τα γαλλικά της είναι άπταιστα.",
       "topic": "language-learning",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Übersetzer",
@@ -11414,7 +11965,9 @@
       "exampleDe": "Meine Schwester arbeitet als Übersetzerin.",
       "exampleEl": "Η αδελφή μου δουλεύει ως μεταφράστρια.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Übung",
@@ -11424,7 +11977,9 @@
       "exampleDe": "Mach Übung fünf auf Seite zwanzig.",
       "exampleEl": "Κάνε την άσκηση πέντε στη σελίδα είκοσι.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Lehrbuch",
@@ -11434,7 +11989,13 @@
       "exampleDe": "Schlag dein Lehrbuch auf Seite zehn auf.",
       "exampleEl": "Άνοιξε το σχολικό βιβλίο στη σελίδα δέκα.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schulbuch"
+      ],
+      "altEl": [
+        "εγχειρίδιο"
+      ]
     },
     {
       "de": "Karteikarte",
@@ -11444,7 +12005,13 @@
       "exampleDe": "Ich mache für jedes neue Wort eine Karteikarte.",
       "exampleEl": "Φτιάχνω μια κάρτα μελέτης για κάθε νέα λέξη.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Lernkarte"
+      ],
+      "altEl": [
+        "καρτέλα"
+      ]
     },
     {
       "de": "Anfänger",
@@ -11454,7 +12021,9 @@
       "exampleDe": "Ich bin Anfänger in Englisch.",
       "exampleEl": "Είμαι αρχάριος στα αγγλικά.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "fortgeschritten",
@@ -11464,7 +12033,9 @@
       "exampleDe": "Sie ist im fortgeschrittenen Kurs.",
       "exampleEl": "Είναι στο προχωρημένο τμήμα.",
       "topic": "language-learning",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "mittler",
@@ -11474,7 +12045,9 @@
       "exampleDe": "Mein Englisch ist auf mittlerem Niveau.",
       "exampleEl": "Τα αγγλικά μου είναι σε μεσαίο επίπεδο.",
       "topic": "language-learning",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hörverstehen",
@@ -11484,7 +12057,11 @@
       "exampleDe": "Hörverstehen ist für mich schwerer als Lesen.",
       "exampleEl": "Η ακρόαση είναι πιο δύσκολη από την ανάγνωση για μένα.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zuhören"
+      ],
+      "altEl": []
     },
     {
       "de": "buchstabieren",
@@ -11494,7 +12071,9 @@
       "exampleDe": "Wie buchstabiert man deinen Namen?",
       "exampleEl": "Πώς συλλαβίζεις το όνομά σου;",
       "topic": "language-learning",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "auswendig lernen",
@@ -11504,7 +12083,13 @@
       "exampleDe": "Ich möchte jeden Tag zehn neue Wörter auswendig lernen.",
       "exampleEl": "Απομνημονεύω δέκα νέες λέξεις κάθε μέρα.",
       "topic": "language-learning",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "memorieren"
+      ],
+      "altEl": [
+        "αποστηθίζω"
+      ]
     },
     {
       "de": "Betonung",
@@ -11514,7 +12099,11 @@
       "exampleDe": "Die Betonung liegt auf der zweiten Silbe.",
       "exampleEl": "Ο τόνος πέφτει στη δεύτερη συλλαβή.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Akzent"
+      ],
+      "altEl": []
     },
     {
       "de": "Ausdruck",
@@ -11524,7 +12113,11 @@
       "exampleDe": "Dieser Ausdruck ist sehr gebräuchlich.",
       "exampleEl": "Αυτή η έκφραση είναι πολύ συνηθισμένη στα αγγλικά.",
       "topic": "language-learning",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "φράση"
+      ]
     },
     {
       "de": "Gartenarbeit",
@@ -11534,7 +12127,11 @@
       "exampleDe": "Gartenarbeit ist im Frühling ein gutes Hobby.",
       "exampleEl": "Η κηπουρική είναι καλό χόμπι για την άνοιξη.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Gärtnern"
+      ],
+      "altEl": []
     },
     {
       "de": "Angeln",
@@ -11544,7 +12141,9 @@
       "exampleDe": "Angeln ist sehr ruhig und entspannend.",
       "exampleEl": "Το ψάρεμα είναι πολύ ήσυχο και χαλαρωτικό.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Camping",
@@ -11554,7 +12153,11 @@
       "exampleDe": "Wir mögen Camping in den Bergen.",
       "exampleEl": "Μας αρέσει το κάμπινγκ στο βουνό.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κατασκήνωση"
+      ]
     },
     {
       "de": "Wandern",
@@ -11564,7 +12167,9 @@
       "exampleDe": "Wandern ist ein gutes Training.",
       "exampleEl": "Η πεζοπορία είναι εξαιρετική άσκηση.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Fotografie",
@@ -11574,7 +12179,9 @@
       "exampleDe": "Sie studiert Fotografie an der Kunsthochschule.",
       "exampleEl": "Σπουδάζει φωτογραφία στη σχολή τέχνης.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zeichnung",
@@ -11584,7 +12191,11 @@
       "exampleDe": "Sie hat eine Zeichnung von ihrem Hund gemacht.",
       "exampleEl": "Έκανε ένα σχέδιο του σκύλου της.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ζωγραφιά"
+      ]
     },
     {
       "de": "Stricken",
@@ -11594,7 +12205,9 @@
       "exampleDe": "Meine Tante widmet sich abends dem Stricken.",
       "exampleEl": "Η θεία μου κάνει πλέξιμο τα βράδια.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Nähen",
@@ -11604,7 +12217,9 @@
       "exampleDe": "Meine Mutter hat mir das Nähen beigebracht.",
       "exampleEl": "Η μητέρα μου με έμαθε ραπτική.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bastelarbeit",
@@ -11614,7 +12229,11 @@
       "exampleDe": "Die Kinder haben in der Schule Bastelarbeiten gemacht.",
       "exampleEl": "Τα παιδιά έφτιαξαν χειροτεχνίες στο σχολείο.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Handarbeit"
+      ],
+      "altEl": []
     },
     {
       "de": "Ehrenamt",
@@ -11624,7 +12243,9 @@
       "exampleDe": "Das Ehrenamt im Krankenhaus hat mir viel beigebracht.",
       "exampleEl": "Ο εθελοντισμός στο νοσοκομείο με δίδαξε πολλά.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Meditation",
@@ -11634,7 +12255,9 @@
       "exampleDe": "Ich mache jeden Morgen Meditation.",
       "exampleEl": "Κάνω διαλογισμό κάθε πρωί.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Töpferei",
@@ -11644,7 +12267,11 @@
       "exampleDe": "Sie macht dienstags einen Kurs in Töpferei.",
       "exampleEl": "Παρακολουθεί μάθημα κεραμικής τις Τρίτες.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Keramik"
+      ],
+      "altEl": []
     },
     {
       "de": "Holzarbeit",
@@ -11654,7 +12281,9 @@
       "exampleDe": "Holzarbeit ist das Hobby meines Vaters.",
       "exampleEl": "Η ξυλουργική είναι το χόμπι του πατέρα μου.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Origami",
@@ -11664,7 +12293,9 @@
       "exampleDe": "Sie hat mit Origami einen Papierkranich gemacht.",
       "exampleEl": "Έφτιαξε έναν χάρτινο γερανό με όριγκαμι.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kalligrafie",
@@ -11674,7 +12305,11 @@
       "exampleDe": "Sie lernt Kalligrafie.",
       "exampleEl": "Μαθαίνει καλλιγραφία.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kalligraphie"
+      ],
+      "altEl": []
     },
     {
       "de": "Vogelbeobachtung",
@@ -11684,7 +12319,11 @@
       "exampleDe": "Vogelbeobachtung ist früh am Morgen am schönsten.",
       "exampleEl": "Η παρατήρηση πουλιών είναι καλύτερη νωρίς το πρωί.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Birdwatching"
+      ],
+      "altEl": []
     },
     {
       "de": "Karaoke",
@@ -11694,7 +12333,9 @@
       "exampleDe": "Am Freitag waren wir in einer Karaoke-Bar.",
       "exampleEl": "Τραγουδήσαμε σε ένα μπαρ με καραόκε την Παρασκευή.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Blog",
@@ -11704,7 +12345,11 @@
       "exampleDe": "Sie schreibt einen Blog über ihre Reisen.",
       "exampleEl": "Γράφει ένα μπλογκ για τα ταξίδια της.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ιστολόγιο"
+      ]
     },
     {
       "de": "Heimwerken",
@@ -11714,7 +12359,12 @@
       "exampleDe": "Mein Mann liebt DIY-Projekte.",
       "exampleEl": "Ο άντρας μου λατρεύει τα έργα κάντο μόνος σου.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "DIY",
+        "Do-it-yourself"
+      ],
+      "altEl": []
     },
     {
       "de": "Zelt",
@@ -11724,7 +12374,9 @@
       "exampleDe": "Wir haben das Zelt neben dem Fluss aufgebaut.",
       "exampleEl": "Στήσαμε τη σκηνή δίπλα στο ποτάμι.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schlafsack",
@@ -11734,7 +12386,9 @@
       "exampleDe": "Vergiss deinen Schlafsack nicht.",
       "exampleEl": "Μην ξεχάσεις τον υπνόσακό σου.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Lagerfeuer",
@@ -11744,7 +12398,9 @@
       "exampleDe": "Wir haben das Abendessen auf dem Lagerfeuer gekocht.",
       "exampleEl": "Μαγειρέψαμε το δείπνο στη φωτιά κατασκήνωσης.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Campingplatz",
@@ -11754,7 +12410,13 @@
       "exampleDe": "Wir haben einen schönen Campingplatz am See gefunden.",
       "exampleEl": "Βρήκαμε έναν ωραίο χώρο κατασκήνωσης κοντά στη λίμνη.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zeltplatz"
+      ],
+      "altEl": [
+        "κάμπινγκ"
+      ]
     },
     {
       "de": "Freizeit",
@@ -11764,7 +12426,11 @@
       "exampleDe": "Was machst du in deiner Freizeit?",
       "exampleEl": "Τι κάνεις στον ελεύθερο χρόνο σου;",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "freie Zeit"
+      ],
+      "altEl": []
     },
     {
       "de": "Verein",
@@ -11774,7 +12440,14 @@
       "exampleDe": "Ich bin in der Schule einem Schach-Club beigetreten.",
       "exampleEl": "Μπήκα στη σκακιστική λέσχη του σχολείου.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Club"
+      ],
+      "altEl": [
+        "όμιλος",
+        "σύλλογος"
+      ]
     },
     {
       "de": "angeln gehen",
@@ -11784,7 +12457,11 @@
       "exampleDe": "Lass uns am Samstag angeln gehen.",
       "exampleEl": "Ας πάμε να ψαρέψουμε το Σάββατο.",
       "topic": "hobbies",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "πηγαίνω για ψάρεμα"
+      ]
     },
     {
       "de": "campen",
@@ -11794,7 +12471,13 @@
       "exampleDe": "Wir campen jeden Sommer am Fluss.",
       "exampleEl": "Κάθε καλοκαίρι κατασκηνώνουμε δίπλα στο ποτάμι.",
       "topic": "hobbies",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "zelten"
+      ],
+      "altEl": [
+        "κάνω κάμπινγκ"
+      ]
     },
     {
       "de": "fotografieren",
@@ -11804,7 +12487,13 @@
       "exampleDe": "Ich fotografiere gern, wenn ich reise.",
       "exampleEl": "Μου αρέσει να τραβάω φωτογραφίες όταν ταξιδεύω.",
       "topic": "hobbies",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "Fotos machen"
+      ],
+      "altEl": [
+        "βγάζω φωτογραφίες"
+      ]
     },
     {
       "de": "Journal",
@@ -11814,7 +12503,9 @@
       "exampleDe": "Sie schreibt jeden Abend in ihr Journal.",
       "exampleEl": "Γράφει στο σημειωματάριό της κάθε βράδυ.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Tagebuch",
@@ -11824,7 +12515,9 @@
       "exampleDe": "Sie hat in ihrem Tagebuch über ihren Tag geschrieben.",
       "exampleEl": "Έγραψε για τη μέρα της στο ημερολόγιό της.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zaubertrick",
@@ -11834,7 +12527,9 @@
       "exampleDe": "Er hat einen Zaubertrick mit einer Münze vorgeführt.",
       "exampleEl": "Έκανε ένα μαγικό κόλπο με ένα κέρμα.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Modellbausatz",
@@ -11844,7 +12539,9 @@
       "exampleDe": "Er hat einen Modellbausatz eines alten Flugzeugs gekauft.",
       "exampleEl": "Αγόρασε ένα κιτ μοντελισμού ενός παλιού αεροπλάνου.",
       "topic": "hobbies",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Fußball",
