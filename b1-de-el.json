@@ -6677,7 +6677,11 @@
       "exampleDe": "Ich habe den Vertrag als Einschreiben geschickt.",
       "exampleEl": "Έστειλα το συμβόλαιο με συστημένη επιστολή.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "συστημένο γράμμα"
+      ]
     },
     {
       "de": "Absender",
@@ -6687,7 +6691,9 @@
       "exampleDe": "Der Absender hat seinen Namen auf die Rückseite geschrieben.",
       "exampleEl": "Ο αποστολέας έγραψε το όνομά του στο πίσω μέρος.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Empfänger",
@@ -6697,7 +6703,13 @@
       "exampleDe": "Der Empfänger muss das Paket quittieren.",
       "exampleEl": "Ο παραλήπτης πρέπει να υπογράψει για το δέμα.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Adressat"
+      ],
+      "altEl": [
+        "αποδέκτης"
+      ]
     },
     {
       "de": "Postleitzahl",
@@ -6707,7 +6719,13 @@
       "exampleDe": "Wie lautet deine Postleitzahl?",
       "exampleEl": "Ποιος είναι ο ταχυδρομικός κώδικας της διεύθυνσής σου;",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "PLZ"
+      ],
+      "altEl": [
+        "ΤΚ"
+      ]
     },
     {
       "de": "Kurier",
@@ -6717,7 +6735,11 @@
       "exampleDe": "Der Kurier hat das Paket vor die Tür gestellt.",
       "exampleEl": "Ο κούριερ άφησε το κουτί στην πόρτα.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ταχυμεταφορέας"
+      ]
     },
     {
       "de": "Sendungsnummer",
@@ -6727,7 +6749,11 @@
       "exampleDe": "Hier ist deine Sendungsnummer.",
       "exampleEl": "Ορίστε ο αριθμός παρακολούθησης του δέματός σου.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Trackingnummer"
+      ],
+      "altEl": []
     },
     {
       "de": "Abholstelle",
@@ -6737,7 +6763,11 @@
       "exampleDe": "Mein Paket wartet an der Abholstelle.",
       "exampleEl": "Το δέμα μου περιμένει στο σημείο παραλαβής.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Paketshop"
+      ],
+      "altEl": []
     },
     {
       "de": "Handytarif",
@@ -6747,7 +6777,13 @@
       "exampleDe": "Ich suche einen günstigeren Handytarif.",
       "exampleEl": "Ψάχνω ένα φθηνότερο πρόγραμμα κινητής τηλεφωνίας.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Mobilfunktarif"
+      ],
+      "altEl": [
+        "πακέτο κινητής"
+      ]
     },
     {
       "de": "prepaid",
@@ -6757,7 +6793,9 @@
       "exampleDe": "Ich habe ein Prepaid-Handy.",
       "exampleEl": "Έχω ένα προπληρωμένο κινητό.",
       "topic": "telecom",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "SIM-Karte",
@@ -6767,7 +6805,9 @@
       "exampleDe": "Ich brauche eine neue SIM-Karte.",
       "exampleEl": "Χρειάζομαι μια καινούργια κάρτα SIM.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "aufladen",
@@ -6777,7 +6817,9 @@
       "exampleDe": "Ich muss mein Guthaben aufladen.",
       "exampleEl": "Πρέπει να ανανεώσω το κινητό μου.",
       "topic": "telecom",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "mobile Daten",
@@ -6787,7 +6829,13 @@
       "exampleDe": "Mir sind heute die mobilen Daten ausgegangen.",
       "exampleEl": "Σήμερα τελείωσαν τα δεδομένα κινητής τηλεφωνίας μου.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Datenvolumen"
+      ],
+      "altEl": [
+        "κινητά δεδομένα"
+      ]
     },
     {
       "de": "Roaming",
@@ -6797,7 +6845,11 @@
       "exampleDe": "Roaming ist in manchen Ländern sehr teuer.",
       "exampleEl": "Η περιαγωγή είναι πολύ ακριβή σε μερικές χώρες.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ρόουμινγκ"
+      ]
     },
     {
       "de": "Empfang",
@@ -6807,7 +6859,11 @@
       "exampleDe": "In diesem Raum gibt es keinen Empfang.",
       "exampleEl": "Δεν υπάρχει σήμα σε αυτό το δωμάτιο.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Netz"
+      ],
+      "altEl": []
     },
     {
       "de": "Mailbox",
@@ -6817,7 +6873,11 @@
       "exampleDe": "Ich habe dir heute Morgen auf die Mailbox gesprochen.",
       "exampleEl": "Σου άφησα ένα φωνητικό μήνυμα σήμερα το πρωί.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "τηλεφωνητής"
+      ]
     },
     {
       "de": "verpasster Anruf",
@@ -6827,7 +6887,11 @@
       "exampleDe": "Ich habe einen verpassten Anruf von meiner Mutter gesehen.",
       "exampleEl": "Είδα μια αναπάντητη κλήση από τη μητέρα μου.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Anruf in Abwesenheit"
+      ],
+      "altEl": []
     },
     {
       "de": "Kontakt",
@@ -6837,7 +6901,9 @@
       "exampleDe": "Ich habe sie zu meinen Kontakten hinzugefügt.",
       "exampleEl": "Την πρόσθεσα στις επαφές μου.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mobilfunkanbieter",
@@ -6847,7 +6913,14 @@
       "exampleDe": "Welchen Mobilfunkanbieter hast du?",
       "exampleEl": "Ποιον πάροχο τηλεφωνίας χρησιμοποιείς;",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Netzbetreiber",
+        "Provider"
+      ],
+      "altEl": [
+        "εταιρεία κινητής"
+      ]
     },
     {
       "de": "Router",
@@ -6857,7 +6930,11 @@
       "exampleDe": "Schalte den Router aus und wieder ein.",
       "exampleEl": "Κλείσε το ρούτερ και άνοιξέ το ξανά.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "δρομολογητής"
+      ]
     },
     {
       "de": "Internetverbindung",
@@ -6867,7 +6944,11 @@
       "exampleDe": "Ich habe eine sehr langsame Internetverbindung.",
       "exampleEl": "Έχω πολύ αργή σύνδεση στο διαδίκτυο.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σύνδεση στο ίντερνετ"
+      ]
     },
     {
       "de": "hochladen",
@@ -6877,7 +6958,9 @@
       "exampleDe": "Ich muss diese Fotos hochladen.",
       "exampleEl": "Πρέπει να ανεβάσω αυτές τις φωτογραφίες.",
       "topic": "telecom",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "sich einloggen",
@@ -6887,7 +6970,11 @@
       "exampleDe": "Ich kann mich nicht in mein Konto einloggen.",
       "exampleEl": "Δεν μπορώ να συνδεθώ στον λογαριασμό μου.",
       "topic": "telecom",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "sich anmelden"
+      ],
+      "altEl": []
     },
     {
       "de": "sich ausloggen",
@@ -6897,7 +6984,11 @@
       "exampleDe": "Vergiss nicht, dich am öffentlichen Computer auszuloggen.",
       "exampleEl": "Μην ξεχάσεις να αποσυνδεθείς σε δημόσιο υπολογιστή.",
       "topic": "telecom",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "sich abmelden"
+      ],
+      "altEl": []
     },
     {
       "de": "Benutzername",
@@ -6907,7 +6998,11 @@
       "exampleDe": "Bitte gib deinen Benutzernamen und dein Passwort ein.",
       "exampleEl": "Παρακαλώ εισαγάγετε το όνομα χρήστη και τον κωδικό σας.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Nutzername"
+      ],
+      "altEl": []
     },
     {
       "de": "E-Mail-Adresse",
@@ -6917,7 +7012,11 @@
       "exampleDe": "Wie lautet deine E-Mail-Adresse?",
       "exampleEl": "Ποια είναι η διεύθυνση ηλεκτρονικού ταχυδρομείου σου;",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ηλεκτρονική διεύθυνση"
+      ]
     },
     {
       "de": "Anhang",
@@ -6927,7 +7026,11 @@
       "exampleDe": "Ich habe dir den Bericht als Anhang geschickt.",
       "exampleEl": "Σου έστειλα την αναφορά ως συνημμένο.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "E-Mail-Anhang"
+      ],
+      "altEl": []
     },
     {
       "de": "Spam",
@@ -6937,7 +7040,11 @@
       "exampleDe": "Ich bekomme jeden Tag viel Spam.",
       "exampleEl": "Κάθε μέρα παίρνω πολλά ανεπιθύμητα μηνύματα.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σπαμ"
+      ]
     },
     {
       "de": "soziales Netzwerk",
@@ -6947,7 +7054,9 @@
       "exampleDe": "Meine Schwester verbringt Stunden in jedem sozialen Netzwerk.",
       "exampleEl": "Η αδελφή μου περνά ώρες σε κάθε κοινωνικό δίκτυο.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Videoanruf",
@@ -6957,7 +7066,14 @@
       "exampleDe": "Lass uns heute Abend einen Videoanruf machen.",
       "exampleEl": "Ας κάνουμε μια βιντεοκλήση απόψε.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Videotelefonat",
+        "Videochat"
+      ],
+      "altEl": [
+        "κλήση βίντεο"
+      ]
     },
     {
       "de": "Link",
@@ -6967,7 +7083,11 @@
       "exampleDe": "Ich schicke dir den Link per E-Mail.",
       "exampleEl": "Θα σου στείλω τον σύνδεσμο με ηλεκτρονικό ταχυδρομείο.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "λινκ"
+      ]
     },
     {
       "de": "QR-Code",
@@ -6977,7 +7097,9 @@
       "exampleDe": "Scanne den QR-Code mit deinem Handy.",
       "exampleEl": "Σάρωσε τον κωδικό QR με το κινητό σου.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Benachrichtigung",
@@ -6987,7 +7109,11 @@
       "exampleDe": "Ich habe eine Benachrichtigung von der Bank bekommen.",
       "exampleEl": "Πήρα μια ειδοποίηση από την τράπεζα.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Push-Nachricht"
+      ],
+      "altEl": []
     },
     {
       "de": "Festnetztelefon",
@@ -6997,7 +7123,13 @@
       "exampleDe": "Meine Oma hat nur ein Festnetztelefon.",
       "exampleEl": "Η γιαγιά μου έχει μόνο σταθερό τηλέφωνο.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Festnetz"
+      ],
+      "altEl": [
+        "σταθερό"
+      ]
     },
     {
       "de": "Postbote",
@@ -7007,7 +7139,12 @@
       "exampleDe": "Der Postbote kommt jeden Morgen um zehn.",
       "exampleEl": "Ο ταχυδρόμος έρχεται κάθε πρωί στις δέκα.",
       "topic": "telecom",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Briefträger",
+        "Zusteller"
+      ],
+      "altEl": []
     },
     {
       "de": "Rathaus",
@@ -7017,7 +7154,9 @@
       "exampleDe": "Die Hochzeit findet am Samstag im Rathaus statt.",
       "exampleEl": "Ο γάμος θα γίνει στο δημαρχείο το Σάββατο.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Feuerwache",
@@ -7027,7 +7166,11 @@
       "exampleDe": "Die Feuerwache liegt neben der Schule.",
       "exampleEl": "Ο πυροσβεστικός σταθμός είναι δίπλα στο σχολείο.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Feuerwehrwache"
+      ],
+      "altEl": []
     },
     {
       "de": "Moschee",
@@ -7037,7 +7180,9 @@
       "exampleDe": "Sie gehen jeden Freitag in die Moschee.",
       "exampleEl": "Πηγαίνουν στο τζαμί κάθε Παρασκευή.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Synagoge",
@@ -7047,7 +7192,9 @@
       "exampleDe": "Die Synagoge liegt an der Ecke der Hauptstraße.",
       "exampleEl": "Η συναγωγή βρίσκεται στη γωνία της κεντρικής οδού.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kathedrale",
@@ -7057,7 +7204,13 @@
       "exampleDe": "Die Kathedrale ist das älteste Gebäude der Stadt.",
       "exampleEl": "Ο καθεδρικός ναός είναι το αρχαιότερο κτίριο της πόλης.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Dom"
+      ],
+      "altEl": [
+        "μητρόπολη"
+      ]
     },
     {
       "de": "Waschsalon",
@@ -7067,7 +7220,9 @@
       "exampleDe": "Meine Waschmaschine ist kaputt, deshalb gehe ich in den Waschsalon.",
       "exampleEl": "Το πλυντήριό μου χάλασε, γι' αυτό πηγαίνω στο αυτοεξυπηρετούμενο πλυντήριο.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kunstgalerie",
@@ -7077,7 +7232,13 @@
       "exampleDe": "Wir haben den Nachmittag in der Kunstgalerie verbracht.",
       "exampleEl": "Περάσαμε το απόγευμα στην γκαλερί.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Galerie"
+      ],
+      "altEl": [
+        "πινακοθήκη"
+      ]
     },
     {
       "de": "Nachtclub",
@@ -7087,7 +7248,14 @@
       "exampleDe": "Sie haben die ganze Nacht im Nachtclub getanzt.",
       "exampleEl": "Χόρευαν όλη νύχτα στο κλαμπ.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Club",
+        "Disco"
+      ],
+      "altEl": [
+        "νυχτερινό κέντρο"
+      ]
     },
     {
       "de": "Altstadt",
@@ -7097,7 +7265,9 @@
       "exampleDe": "Nach dem Mittagessen sind wir durch die Altstadt gelaufen.",
       "exampleEl": "Περπατήσαμε στην παλιά πόλη μετά το μεσημεριανό.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wolkenkratzer",
@@ -7107,7 +7277,9 @@
       "exampleDe": "Von diesem Wolkenkratzer sieht man die ganze Stadt.",
       "exampleEl": "Από εκείνον τον ουρανοξύστη φαίνεται όλη η πόλη.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mehrfamilienhaus",
@@ -7117,7 +7289,12 @@
       "exampleDe": "Wir wohnen in einem großen Mehrfamilienhaus in der Nähe des Parks.",
       "exampleEl": "Μένουμε σε μια μεγάλη πολυκατοικία κοντά στο πάρκο.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Wohnblock",
+        "Mietshaus"
+      ],
+      "altEl": []
     },
     {
       "de": "Allee",
@@ -7127,7 +7304,11 @@
       "exampleDe": "Das Hotel liegt an einer breiten Allee mit vielen Bäumen.",
       "exampleEl": "Το ξενοδοχείο βρίσκεται σε μια φαρδιά λεωφόρο με πολλά δέντρα.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Boulevard"
+      ],
+      "altEl": []
     },
     {
       "de": "Fußgängerzone",
@@ -7137,7 +7318,9 @@
       "exampleDe": "Die Innenstadt ist eine Fußgängerzone.",
       "exampleEl": "Το κέντρο της πόλης είναι πεζόδρομος.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bank",
@@ -7147,7 +7330,9 @@
       "exampleDe": "Setzen wir uns kurz auf die Bank.",
       "exampleEl": "Ας καθίσουμε λίγο σε εκείνο το παγκάκι.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Springbrunnen",
@@ -7157,7 +7342,11 @@
       "exampleDe": "Kinder spielten am Springbrunnen.",
       "exampleEl": "Τα παιδιά έπαιζαν κοντά στο σιντριβάνι.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Brunnen"
+      ],
+      "altEl": []
     },
     {
       "de": "gegenüber",
@@ -7167,7 +7356,11 @@
       "exampleDe": "Die Bank ist der Post gegenüber.",
       "exampleEl": "Η τράπεζα είναι απέναντι από το ταχυδρομείο.",
       "topic": "city",
-      "pos": "prep"
+      "pos": "prep",
+      "altDe": [],
+      "altEl": [
+        "απέναντι"
+      ]
     },
     {
       "de": "Häuserblock",
@@ -7177,7 +7370,13 @@
       "exampleDe": "Der Laden ist nur zwei Blocks von hier entfernt.",
       "exampleEl": "Το κατάστημα είναι δύο τετράγωνα από εδώ.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Block"
+      ],
+      "altEl": [
+        "τετράγωνο"
+      ]
     },
     {
       "de": "Touristeninformation",
@@ -7187,7 +7386,13 @@
       "exampleDe": "Fragen wir in der Touristeninformation nach einem Stadtplan.",
       "exampleEl": "Ας ρωτήσουμε στο γραφείο τουριστικών πληροφοριών για έναν χάρτη.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Tourist-Info"
+      ],
+      "altEl": [
+        "τουριστικό γραφείο"
+      ]
     },
     {
       "de": "Wahrzeichen",
@@ -7197,7 +7402,11 @@
       "exampleDe": "Der Turm ist das berühmteste Wahrzeichen der Stadt.",
       "exampleEl": "Ο πύργος είναι το πιο διάσημο ορόσημο της πόλης.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σημείο αναφοράς"
+      ]
     },
     {
       "de": "Stadtrand",
@@ -7207,7 +7416,11 @@
       "exampleDe": "Sie wohnen am Stadtrand.",
       "exampleEl": "Μένουν στα περίχωρα της πόλης.",
       "topic": "city",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "προάστια"
+      ]
     },
     {
       "de": "Kirsche",
@@ -7217,7 +7430,9 @@
       "exampleDe": "Sie legte eine Kirsche auf die Torte.",
       "exampleEl": "Έβαλε ένα κεράσι πάνω από την τούρτα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pfirsich",
@@ -7227,7 +7442,9 @@
       "exampleDe": "Dieser Pfirsich ist süß und saftig.",
       "exampleEl": "Αυτό το ροδάκινο είναι γλυκό και ζουμερό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pflaume",
@@ -7237,7 +7454,9 @@
       "exampleDe": "Nach dem Mittagessen aß ich eine reife Pflaume.",
       "exampleEl": "Έφαγα ένα ώριμο δαμάσκηνο μετά το μεσημεριανό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wassermelone",
@@ -7247,7 +7466,9 @@
       "exampleDe": "Wir haben am Strand Wassermelone gegessen.",
       "exampleEl": "Φάγαμε καρπούζι στην παραλία.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Melone",
@@ -7257,7 +7478,9 @@
       "exampleDe": "Die Melone ist kalt aus dem Kühlschrank.",
       "exampleEl": "Το πεπόνι είναι κρύο από το ψυγείο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ananas",
@@ -7267,7 +7490,9 @@
       "exampleDe": "Ich mag keine Ananas auf der Pizza.",
       "exampleEl": "Δεν μου αρέσει ο ανανάς στην πίτσα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mango",
@@ -7277,7 +7502,9 @@
       "exampleDe": "Diese Mango ist weich und sehr süß.",
       "exampleEl": "Αυτό το μάνγκο είναι μαλακό και πολύ γλυκό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kiwi",
@@ -7287,7 +7514,9 @@
       "exampleDe": "Schäl die Kiwi, bevor du sie isst.",
       "exampleEl": "Ξεφλούδισε το ακτινίδιο πριν το φας.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Aprikose",
@@ -7297,7 +7526,9 @@
       "exampleDe": "Sie bestrich ihren Toast mit Aprikosenmarmelade.",
       "exampleEl": "Άλειψε μαρμελάδα βερίκοκο στο ψωμί της.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Himbeere",
@@ -7307,7 +7538,9 @@
       "exampleDe": "Ich hätte gern einen Himbeerjoghurt, bitte.",
       "exampleEl": "Θα ήθελα ένα γιαούρτι με σμέουρο, παρακαλώ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Granatapfel",
@@ -7317,7 +7550,9 @@
       "exampleDe": "Er schnitt den Granatapfel in der Mitte durch.",
       "exampleEl": "Έκοψε το ρόδι στη μέση.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Avocado",
@@ -7327,7 +7562,9 @@
       "exampleDe": "Ich hatte zum Frühstück Toast mit Avocado.",
       "exampleEl": "Έφαγα τοστ με αβοκάντο για πρωινό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kohl",
@@ -7337,7 +7574,9 @@
       "exampleDe": "Meine Oma kocht Suppe mit Kohl.",
       "exampleEl": "Η γιαγιά μου φτιάχνει σούπα με λάχανο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Paprika",
@@ -7347,7 +7586,11 @@
       "exampleDe": "Gib eine rote Paprika in den Salat.",
       "exampleEl": "Πρόσθεσε μια κόκκινη πιπεριά στη σαλάτα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Paprikaschote"
+      ],
+      "altEl": []
     },
     {
       "de": "Aubergine",
@@ -7357,7 +7600,9 @@
       "exampleDe": "Er grillte Scheiben von Aubergine.",
       "exampleEl": "Έψησε στη σχάρα φέτες μελιτζάνα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zucchini",
@@ -7367,7 +7612,9 @@
       "exampleDe": "Ich habe Zucchini in Olivenöl gebraten.",
       "exampleEl": "Τηγάνισα κολοκυθάκια σε ελαιόλαδο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Brokkoli",
@@ -7377,7 +7624,9 @@
       "exampleDe": "Kinder mögen oft keinen Brokkoli.",
       "exampleEl": "Στα παιδιά συχνά δεν αρέσει το μπρόκολο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kopfsalat",
@@ -7387,7 +7636,11 @@
       "exampleDe": "Bitte gib Kopfsalat und Tomate auf mein Sandwich.",
       "exampleEl": "Βάλε, παρακαλώ, μαρούλι και ντομάτα στο σάντουιτς μου.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Salat"
+      ],
+      "altEl": []
     },
     {
       "de": "Spinat",
@@ -7397,7 +7650,9 @@
       "exampleDe": "Spinat enthält viel Eisen.",
       "exampleEl": "Το σπανάκι είναι γεμάτο σίδηρο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Erbsen",
@@ -7407,7 +7662,9 @@
       "exampleDe": "Möchtest du Erbsen zu deinem Fisch?",
       "exampleEl": "Θα ήθελες λίγο αρακά με το ψάρι σου;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bohnen",
@@ -7417,7 +7674,9 @@
       "exampleDe": "Zum Abendessen gab es Reis und Bohnen.",
       "exampleEl": "Φάγαμε ρύζι και φασόλια για βραδινό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mais",
@@ -7427,7 +7686,11 @@
       "exampleDe": "Wir haben Mais auf dem Grill gegrillt.",
       "exampleEl": "Ψήσαμε καλαμπόκι στο μπάρμπεκιου.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "αραβόσιτος"
+      ]
     },
     {
       "de": "Kürbis",
@@ -7437,7 +7700,9 @@
       "exampleDe": "Wir haben zu Halloween einen Kürbis geschnitzt.",
       "exampleEl": "Σκαλίσαμε μια κολοκύθα για το Χάλοουιν.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rote Bete",
@@ -7447,7 +7712,11 @@
       "exampleDe": "Die Suppe ist wegen der Roten Beten rot.",
       "exampleEl": "Η σούπα είναι κόκκινη εξαιτίας των παντζαριών.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Rote Rübe"
+      ],
+      "altEl": []
     },
     {
       "de": "Olive",
@@ -7457,7 +7726,9 @@
       "exampleDe": "Möchtest du eine Olive zu deinem Getränk?",
       "exampleEl": "Θα ήθελες μια ελιά με το ποτό σου;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kräuter",
@@ -7467,7 +7738,9 @@
       "exampleDe": "Ich ziehe Kräuter auf meiner Küchenfensterbank.",
       "exampleEl": "Καλλιεργώ μυρωδικά στο περβάζι της κουζίνας μου.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Petersilie",
@@ -7477,7 +7750,9 @@
       "exampleDe": "Streu etwas Petersilie über die Kartoffeln.",
       "exampleEl": "Πασπάλισε λίγο μαϊντανό στις πατάτες.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dill",
@@ -7487,7 +7762,9 @@
       "exampleDe": "Lachs schmeckt mit Dill hervorragend.",
       "exampleEl": "Ο σολομός είναι υπέροχος με άνηθο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ingwer",
@@ -7497,7 +7774,9 @@
       "exampleDe": "Gib ein wenig Ingwer in die Pfanne.",
       "exampleEl": "Πρόσθεσε λίγο τζίντζερ στο σοτέ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Müsli",
@@ -7507,7 +7786,9 @@
       "exampleDe": "Ich esse jeden Morgen Müsli mit Milch.",
       "exampleEl": "Τρώω δημητριακά με γάλα κάθε πρωί.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Haferbrei",
@@ -7517,7 +7798,13 @@
       "exampleDe": "Ich hatte Haferbrei mit Honig und Beeren.",
       "exampleEl": "Έφαγα χυλό βρώμης με μέλι και μούρα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Porridge"
+      ],
+      "altEl": [
+        "κουάκερ"
+      ]
     },
     {
       "de": "Buchweizen",
@@ -7527,7 +7814,9 @@
       "exampleDe": "Zum Abendessen gab es Buchweizen mit Pilzen.",
       "exampleEl": "Φάγαμε φαγόπυρο με μανιτάρια για βραδινό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Brötchen",
@@ -7537,7 +7826,11 @@
       "exampleDe": "Kann ich ein Brötchen zur Suppe haben?",
       "exampleEl": "Μπορώ να έχω ένα ψωμάκι με τη σούπα μου;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Semmel"
+      ],
+      "altEl": []
     },
     {
       "de": "Toast",
@@ -7547,7 +7840,9 @@
       "exampleDe": "Ich hätte gern Toast und Eier, bitte.",
       "exampleEl": "Θα ήθελα αυγά και φρυγανισμένο ψωμί, παρακαλώ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Teigtaschen",
@@ -7557,7 +7852,9 @@
       "exampleDe": "Wir haben zum Feiertag Teigtaschen gemacht.",
       "exampleEl": "Φτιάξαμε ντάμπλινγκς για τις γιορτές.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pfannkuchen",
@@ -7567,7 +7864,11 @@
       "exampleDe": "Papa macht sonntagmorgens Pfannkuchen.",
       "exampleEl": "Ο μπαμπάς φτιάχνει τηγανίτες τις Κυριακές το πρωί.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Eierkuchen"
+      ],
+      "altEl": []
     },
     {
       "de": "Tofu",
@@ -7577,7 +7878,9 @@
       "exampleDe": "Sie briet den Tofu, bis er goldbraun war.",
       "exampleEl": "Τηγάνισε το τόφου μέχρι να γίνει χρυσαφί.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sojasauce",
@@ -7587,7 +7890,11 @@
       "exampleDe": "Reichst du mir bitte die Sojasauce?",
       "exampleEl": "Δώσε μου, παρακαλώ, τη σάλτσα σόγιας.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Sojasoße"
+      ],
+      "altEl": []
     },
     {
       "de": "Essig",
@@ -7597,7 +7904,11 @@
       "exampleDe": "Mische Öl und Essig für das Salatdressing.",
       "exampleEl": "Ανακάτεψε λάδι και ξίδι για το ντρέσινγκ της σαλάτας.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ξύδι"
+      ]
     },
     {
       "de": "Ketchup",
@@ -7607,7 +7918,9 @@
       "exampleDe": "Möchtest du Ketchup auf deine Pommes?",
       "exampleEl": "Θέλεις κέτσαπ στις πατάτες σου;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Senf",
@@ -7617,7 +7930,9 @@
       "exampleDe": "Ich mag Senf auf meinem Würstchen.",
       "exampleEl": "Μου αρέσει η μουστάρδα στο χοτ ντογκ μου.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sahne",
@@ -7627,7 +7942,11 @@
       "exampleDe": "Möchten Sie Sahne in Ihrem Kaffee?",
       "exampleEl": "Θα ήθελες κρέμα γάλακτος στον καφέ σου;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κρέμα"
+      ]
     },
     {
       "de": "saure Sahne",
@@ -7637,7 +7956,11 @@
       "exampleDe": "Borschtsch schmeckt gut mit saurer Sahne.",
       "exampleEl": "Το μπορς είναι νόστιμο με ξινή κρέμα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schmand"
+      ],
+      "altEl": []
     },
     {
       "de": "Quark",
@@ -7647,7 +7970,11 @@
       "exampleDe": "Sie isst zum Frühstück Quark mit Obst.",
       "exampleEl": "Τρώει τυρί κότατζ με φρούτα για πρωινό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hüttenkäse"
+      ],
+      "altEl": []
     },
     {
       "de": "Lammfleisch",
@@ -7657,7 +7984,9 @@
       "exampleDe": "Zu Ostern gab es gebratenes Lammfleisch.",
       "exampleEl": "Φάγαμε ψητό αρνί για το Πασχαλινό τραπέζι.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Putenfleisch",
@@ -7667,7 +7996,11 @@
       "exampleDe": "Wir essen an Thanksgiving Truthahn.",
       "exampleEl": "Τρώμε γαλοπούλα για την Ημέρα των Ευχαριστιών.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Truthahn"
+      ],
+      "altEl": []
     },
     {
       "de": "Schinken",
@@ -7677,7 +8010,9 @@
       "exampleDe": "Ich hätte gern ein Sandwich mit Schinken und Käse.",
       "exampleEl": "Θα ήθελα ένα σάντουιτς με ζαμπόν και τυρί.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Speck",
@@ -7687,7 +8022,11 @@
       "exampleDe": "Ich rieche Speck in der Küche.",
       "exampleEl": "Μυρίζω μπέικον στην κουζίνα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bacon"
+      ],
+      "altEl": []
     },
     {
       "de": "Steak",
@@ -7697,7 +8036,9 @@
       "exampleDe": "Wie möchten Sie Ihr Steak?",
       "exampleEl": "Πώς θα θέλατε την μπριζόλα σας;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hackfleisch",
@@ -7707,7 +8048,12 @@
       "exampleDe": "Brate das Hackfleisch in einer großen Pfanne an.",
       "exampleEl": "Σοτάρισε τον κιμά σε ένα μεγάλο τηγάνι.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hack",
+        "Gehacktes"
+      ],
+      "altEl": []
     },
     {
       "de": "Lachs",
@@ -7717,7 +8063,9 @@
       "exampleDe": "Ich nehme bitte den gegrillten Lachs.",
       "exampleEl": "Θα πάρω τον ψητό σολομό, παρακαλώ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Thunfisch",
@@ -7727,7 +8075,9 @@
       "exampleDe": "Sie machte sich ein Sandwich mit Thunfisch.",
       "exampleEl": "Έφτιαξε σάντουιτς με τόνο για μεσημεριανό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Garnele",
@@ -7737,7 +8087,12 @@
       "exampleDe": "Wir haben frittierte Garnelen als Vorspeise bestellt.",
       "exampleEl": "Παραγγείλαμε τηγανητές γαρίδες για ορεκτικό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Krabbe",
+        "Shrimp"
+      ],
+      "altEl": []
     },
     {
       "de": "Meeresfrüchte",
@@ -7747,7 +8102,11 @@
       "exampleDe": "Dieses Restaurant serviert frische Meeresfrüchte.",
       "exampleEl": "Αυτό το εστιατόριο σερβίρει φρέσκα θαλασσινά.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Seafood"
+      ],
+      "altEl": []
     },
     {
       "de": "Sushi",
@@ -7757,7 +8116,9 @@
       "exampleDe": "Lass uns heute Abend Sushi essen.",
       "exampleEl": "Ας φάμε σούσι για βραδινό απόψε.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Burger",
@@ -7767,7 +8128,13 @@
       "exampleDe": "Ich nehme einen Burger und eine Limo.",
       "exampleEl": "Θα πάρω ένα μπέργκερ και ένα αναψυκτικό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hamburger"
+      ],
+      "altEl": [
+        "χάμπουργκερ"
+      ]
     },
     {
       "de": "Pommes frites",
@@ -7777,7 +8144,11 @@
       "exampleDe": "Möchten Sie Pommes frites dazu?",
       "exampleEl": "Θα θέλατε τηγανητές πατάτες μαζί;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Pommes"
+      ],
+      "altEl": []
     },
     {
       "de": "Omelett",
@@ -7787,7 +8158,11 @@
       "exampleDe": "Ich hätte gern ein Omelett mit Käse, bitte.",
       "exampleEl": "Θα ήθελα μια ομελέτα με τυρί, παρακαλώ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Omelette"
+      ],
+      "altEl": []
     },
     {
       "de": "Eintopf",
@@ -7797,7 +8172,11 @@
       "exampleDe": "Mein Opa kocht einen tollen Rindereintopf.",
       "exampleEl": "Ο παππούς μου φτιάχνει υπέροχο μοσχαρίσιο στιφάδο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κοκκινιστό"
+      ]
     },
     {
       "de": "Barbecue",
@@ -7807,7 +8186,12 @@
       "exampleDe": "Wir veranstalten am Samstag ein Barbecue im Garten.",
       "exampleEl": "Το Σάββατο κάνουμε μπάρμπεκιου στην αυλή.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Grillfest",
+        "Grillparty"
+      ],
+      "altEl": []
     },
     {
       "de": "Curry",
@@ -7817,7 +8201,9 @@
       "exampleDe": "Ich habe zum Abendessen Hähnchen-Curry gemacht.",
       "exampleEl": "Έφτιαξα κοτόπουλο κάρι για βραδινό.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pie",
@@ -7827,7 +8213,9 @@
       "exampleDe": "Oma hat einen Apfel-Pie gebacken.",
       "exampleEl": "Η γιαγιά έψησε μια πίτα με μήλα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mineralwasser",
@@ -7837,7 +8225,13 @@
       "exampleDe": "Ich hätte gern eine Flasche Mineralwasser, bitte.",
       "exampleEl": "Θα πάρω ένα μπουκάλι μεταλλικό νερό, παρακαλώ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Sprudel"
+      ],
+      "altEl": [
+        "ανθρακούχο νερό"
+      ]
     },
     {
       "de": "Limonade",
@@ -7847,7 +8241,9 @@
       "exampleDe": "Die Kinder verkauften an der Ecke Limonade.",
       "exampleEl": "Τα παιδιά πουλούσαν λεμονάδα στη γωνία.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Cocktail",
@@ -7857,7 +8253,9 @@
       "exampleDe": "Sie bestellte an der Bar einen Cocktail.",
       "exampleEl": "Παρήγγειλε ένα κοκτέιλ στο μπαρ.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wodka",
@@ -7867,7 +8265,9 @@
       "exampleDe": "Er schenkte ein Glas Wodka ein.",
       "exampleEl": "Έβαλε ένα ποτήρι βότκα.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kakao",
@@ -7877,7 +8277,13 @@
       "exampleDe": "In kalten Winternächten trinke ich Kakao.",
       "exampleEl": "Πίνω κακάο τις κρύες χειμωνιάτικες νύχτες.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "heiße Schokolade"
+      ],
+      "altEl": [
+        "ζεστή σοκολάτα"
+      ]
     },
     {
       "de": "Portion",
@@ -7887,7 +8293,9 @@
       "exampleDe": "Die Portionen in diesem Restaurant sind riesig.",
       "exampleEl": "Οι μερίδες σε αυτό το εστιατόριο είναι τεράστιες.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Essen zum Mitnehmen",
@@ -7897,7 +8305,11 @@
       "exampleDe": "Lass uns heute Abend Essen zum Mitnehmen bestellen.",
       "exampleEl": "Ας παραγγείλουμε πακέτο απόψε.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Take-away"
+      ],
+      "altEl": []
     },
     {
       "de": "Essenslieferung",
@@ -7907,7 +8319,13 @@
       "exampleDe": "An stressigen Tagen nutze ich eine Essenslieferungs-App.",
       "exampleEl": "Χρησιμοποιώ εφαρμογή για ντελίβερι τις πολυάσχολες μέρες.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Lieferdienst"
+      ],
+      "altEl": [
+        "διανομή φαγητού"
+      ]
     },
     {
       "de": "vegetarisch",
@@ -7917,7 +8335,9 @@
       "exampleDe": "Meine Schwester isst vegetarisch.",
       "exampleEl": "Η αδελφή μου είναι χορτοφάγος.",
       "topic": "food",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "vegan",
@@ -7927,7 +8347,9 @@
       "exampleDe": "Er hat sich letztes Jahr vegan ernährt.",
       "exampleEl": "Έγινε βίγκαν πέρσι.",
       "topic": "food",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "glutenfrei",
@@ -7937,7 +8359,9 @@
       "exampleDe": "Sie isst nur glutenfreies Brot.",
       "exampleEl": "Τρώει μόνο ψωμί χωρίς γλουτένη.",
       "topic": "food",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "biologisch",
@@ -7947,7 +8371,11 @@
       "exampleDe": "Wir kaufen biologisches Gemüse auf dem Wochenmarkt.",
       "exampleEl": "Αγοράζουμε βιολογικά λαχανικά στη λαϊκή αγορά.",
       "topic": "food",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "Bio"
+      ],
+      "altEl": []
     },
     {
       "de": "Kalorie",
@@ -7957,7 +8385,9 @@
       "exampleDe": "Dieses Dessert hat vierhundert Kalorien.",
       "exampleEl": "Αυτό το επιδόρπιο έχει τετρακόσιες θερμίδες.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Vitamin",
@@ -7967,7 +8397,9 @@
       "exampleDe": "Orangen sind reich an Vitamin C.",
       "exampleEl": "Τα πορτοκάλια είναι πλούσια σε βιταμίνες.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Diät",
@@ -7977,7 +8409,11 @@
       "exampleDe": "Eine gesunde Diät enthält viel Gemüse.",
       "exampleEl": "Η υγιεινή διατροφή περιλαμβάνει πολλά λαχανικά.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "δίαιτα"
+      ]
     },
     {
       "de": "Appetit",
@@ -7987,7 +8423,9 @@
       "exampleDe": "Als ich krank war, verlor ich meinen Appetit.",
       "exampleEl": "Έχασα την όρεξή μου όταν ήμουν άρρωστος.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Scheibe",
@@ -7997,7 +8435,9 @@
       "exampleDe": "Kann ich eine Scheibe Brot haben?",
       "exampleEl": "Μπορώ να έχω μια φέτα ψωμί;",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Glas",
@@ -8007,7 +8447,11 @@
       "exampleDe": "Sie bewahrt die Marmelade in einem Glas auf.",
       "exampleEl": "Φυλάει τη μαρμελάδα σε ένα βάζο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Einmachglas"
+      ],
+      "altEl": []
     },
     {
       "de": "Picknick",
@@ -8017,7 +8461,9 @@
       "exampleDe": "Wir haben am See ein Picknick gemacht.",
       "exampleEl": "Κάναμε πικνίκ δίπλα στη λίμνη.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Metzgerei",
@@ -8027,7 +8473,11 @@
       "exampleDe": "Ich habe die Würstchen in der Metzgerei gekauft.",
       "exampleEl": "Αγόρασα τα λουκάνικα από το κρεοπωλείο.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fleischerei"
+      ],
+      "altEl": []
     },
     {
       "de": "Lebensmittelgeschäft",
@@ -8037,7 +8487,14 @@
       "exampleDe": "Ich gehe nach der Arbeit ins Lebensmittelgeschäft.",
       "exampleEl": "Θα πάω στο μπακάλικο μετά τη δουλειά.",
       "topic": "food",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Tante-Emma-Laden"
+      ],
+      "altEl": [
+        "παντοπωλείο",
+        "μίνι μάρκετ"
+      ]
     },
     {
       "de": "Wasserkocher",
