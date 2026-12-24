@@ -3130,6 +3130,416 @@
       "exampleEl": "Μεγάλωσαν τρία παιδιά σε μια μικρή πόλη.",
       "topic": "family",
       "pos": "verb"
+    },
+    {
+      "de": "Freude",
+      "article": "die",
+      "plural": "",
+      "el": "χαρά",
+      "exampleDe": "Die Kinder schrien vor Freude, als sie den Schnee sahen.",
+      "exampleEl": "Τα παιδιά φώναξαν από χαρά όταν είδαν το χιόνι.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Traurigkeit",
+      "article": "die",
+      "plural": "",
+      "el": "λύπη",
+      "exampleDe": "Sie empfand tiefe Traurigkeit, als ihre Freundin wegzog.",
+      "exampleEl": "Ένιωσε βαθιά λύπη όταν ο φίλος της έφυγε μακριά.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Wut",
+      "article": "die",
+      "plural": "",
+      "el": "θυμός",
+      "exampleDe": "Er schlug vor Wut die Tür zu.",
+      "exampleEl": "Έκλεισε την πόρτα με δύναμη από θυμό.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Scham",
+      "article": "die",
+      "plural": "",
+      "el": "ντροπή",
+      "exampleDe": "Er empfand Scham, nachdem er seine Eltern belogen hatte.",
+      "exampleEl": "Ένιωσε ντροπή αφού είπε ψέματα στους γονείς του.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Schuld",
+      "article": "die",
+      "plural": "",
+      "el": "ενοχή",
+      "exampleDe": "Nachdem ich ihren Geburtstag vergessen hatte, plagte mich die Schuld.",
+      "exampleEl": "Ένιωσα μεγάλη ενοχή όταν ξέχασα τα γενέθλιά της.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Stolz",
+      "article": "der",
+      "plural": "",
+      "el": "περηφάνια",
+      "exampleDe": "Er sah seine Tochter voller Stolz an.",
+      "exampleEl": "Κοίταξε την κόρη του με περηφάνια.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Neid",
+      "article": "der",
+      "plural": "",
+      "el": "ζήλια",
+      "exampleDe": "Sie sah das neue Auto ihrer Freundin mit Neid an.",
+      "exampleEl": "Κοίταξε το καινούργιο αυτοκίνητο της φίλης της με ζήλια.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Einsamkeit",
+      "article": "die",
+      "plural": "",
+      "el": "μοναξιά",
+      "exampleDe": "Viele alte Menschen leiden unter Einsamkeit.",
+      "exampleEl": "Πολλοί ηλικιωμένοι υποφέρουν από μοναξιά.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "Glück",
+      "article": "das",
+      "plural": "",
+      "el": "ευτυχία",
+      "exampleDe": "Geld kann kein Glück kaufen.",
+      "exampleEl": "Τα λεφτά δεν αγοράζουν την ευτυχία.",
+      "topic": "feelings",
+      "pos": "noun"
+    },
+    {
+      "de": "wütend",
+      "article": "",
+      "plural": "",
+      "el": "έξαλλος",
+      "exampleDe": "Mein Vater war wütend, als er das kaputte Fenster sah.",
+      "exampleEl": "Ο πατέρας μου ήταν έξαλλος όταν είδε το σπασμένο τζάμι.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "fröhlich",
+      "article": "",
+      "plural": "",
+      "el": "χαρούμενος",
+      "exampleDe": "Morgens ist sie immer fröhlich.",
+      "exampleEl": "Είναι πάντα χαρούμενη το πρωί.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "deprimiert",
+      "article": "",
+      "plural": "",
+      "el": "καταθλιπτικός",
+      "exampleDe": "Er war deprimiert, nachdem er seine Arbeit verloren hatte.",
+      "exampleEl": "Ένιωσε καταθλιπτικός αφού έχασε τη δουλειά του.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "entspannt",
+      "article": "",
+      "plural": "",
+      "el": "χαλαρός",
+      "exampleDe": "Im Urlaub fühle ich mich sehr entspannt.",
+      "exampleEl": "Νιώθω πολύ χαλαρός στις διακοπές.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "gestresst",
+      "article": "",
+      "plural": "",
+      "el": "αγχωμένος",
+      "exampleDe": "Ich bin wegen der Prüfungen gestresst.",
+      "exampleEl": "Είμαι αγχωμένος εξαιτίας των εξετάσεων.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "beschämt",
+      "article": "",
+      "plural": "",
+      "el": "ντροπιασμένος",
+      "exampleDe": "Er war beschämt über sein schlechtes Benehmen.",
+      "exampleEl": "Ήταν ντροπιασμένος για την κακή του συμπεριφορά.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "schuldig",
+      "article": "",
+      "plural": "",
+      "el": "ένοχος",
+      "exampleDe": "Ich fühle mich schuldig, weil ich dich nicht angerufen habe.",
+      "exampleEl": "Νιώθω ένοχος που δεν σε πήρα τηλέφωνο.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "selbstbewusst",
+      "article": "",
+      "plural": "",
+      "el": "αυτοπεποιθημένος",
+      "exampleDe": "Sie ist zuversichtlich, dass sie die Prüfung besteht.",
+      "exampleEl": "Είναι σίγουρη ότι θα περάσει το διαγώνισμα.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "optimistisch",
+      "article": "",
+      "plural": "",
+      "el": "αισιόδοξος",
+      "exampleDe": "Ich bin optimistisch, was die Zukunft angeht.",
+      "exampleEl": "Είμαι αισιόδοξος για το μέλλον.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "pessimistisch",
+      "article": "",
+      "plural": "",
+      "el": "απαισιόδοξος",
+      "exampleDe": "Sei nicht so pessimistisch; es wird schon gut gehen.",
+      "exampleEl": "Μην είσαι τόσο απαισιόδοξος· όλα θα πάνε καλά.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "emotional",
+      "article": "",
+      "plural": "",
+      "el": "συναισθηματικός",
+      "exampleDe": "Der Film war sehr emotional.",
+      "exampleEl": "Η ταινία ήταν πολύ συναισθηματική.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "sensibel",
+      "article": "",
+      "plural": "",
+      "el": "ευαίσθητος",
+      "exampleDe": "Sie ist sehr sensibel und weint schnell.",
+      "exampleEl": "Είναι πολύ ευαίσθητη και κλαίει εύκολα.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "romantisch",
+      "article": "",
+      "plural": "",
+      "el": "ρομαντικός",
+      "exampleDe": "Sie hatten ein romantisches Abendessen am Meer.",
+      "exampleEl": "Έφαγαν ένα ρομαντικό δείπνο δίπλα στη θάλασσα.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "egoistisch",
+      "article": "",
+      "plural": "",
+      "el": "εγωιστής",
+      "exampleDe": "Sei nicht egoistisch; teil dein Spielzeug.",
+      "exampleEl": "Μην είσαι εγωιστής· μοίρασε τα παιχνίδια σου.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "gierig",
+      "article": "",
+      "plural": "",
+      "el": "άπληστος",
+      "exampleDe": "Der gierige Junge aß alle Kekse.",
+      "exampleEl": "Το άπληστο αγόρι έφαγε όλα τα μπισκότα.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "stur",
+      "article": "",
+      "plural": "",
+      "el": "πεισματάρης",
+      "exampleDe": "Mein Großvater ist sehr stur.",
+      "exampleEl": "Ο παππούς μου είναι πολύ πεισματάρης.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "gesprächig",
+      "article": "",
+      "plural": "",
+      "el": "ομιλητικός",
+      "exampleDe": "Meine Schwester ist auf Partys sehr gesprächig.",
+      "exampleEl": "Η αδερφή μου είναι πολύ ομιλητική στα πάρτι.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "verantwortlich",
+      "article": "",
+      "plural": "",
+      "el": "υπεύθυνος",
+      "exampleDe": "Sie ist eine sehr verantwortungsbewusste Schülerin.",
+      "exampleEl": "Είναι μια πολύ υπεύθυνη μαθήτρια.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "zuverlässig",
+      "article": "",
+      "plural": "",
+      "el": "αξιόπιστος",
+      "exampleDe": "Er ist ein zuverlässiger Freund.",
+      "exampleEl": "Είναι ένας αξιόπιστος φίλος.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "ehrgeizig",
+      "article": "",
+      "plural": "",
+      "el": "φιλόδοξος",
+      "exampleDe": "Sie ist eine junge, ehrgeizige Anwältin.",
+      "exampleEl": "Είναι μια νέα και φιλόδοξη δικηγόρος.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "bescheiden",
+      "article": "",
+      "plural": "",
+      "el": "σεμνός",
+      "exampleDe": "Er ist sehr bescheiden, was seinen Erfolg angeht.",
+      "exampleEl": "Είναι πολύ σεμνός για την επιτυχία του.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "arrogant",
+      "article": "",
+      "plural": "",
+      "el": "αλαζονικός",
+      "exampleDe": "Er ist so arrogant, dass ihn niemand mag.",
+      "exampleEl": "Είναι τόσο αλαζονικός που δεν τον συμπαθεί κανείς.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "naiv",
+      "article": "",
+      "plural": "",
+      "el": "αφελής",
+      "exampleDe": "Sie war zu naiv, um die Gefahr zu sehen.",
+      "exampleEl": "Ήταν πολύ αφελής για να δει τον κίνδυνο.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "grausam",
+      "article": "",
+      "plural": "",
+      "el": "σκληρός",
+      "exampleDe": "Es ist grausam, einen Hund den ganzen Tag allein zu lassen.",
+      "exampleEl": "Είναι σκληρό να αφήνεις έναν σκύλο μόνο όλη μέρα.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "charmant",
+      "article": "",
+      "plural": "",
+      "el": "γοητευτικός",
+      "exampleDe": "Sie ist eine charmante Frau.",
+      "exampleEl": "Είναι μια γοητευτική γυναίκα.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "nervig",
+      "article": "",
+      "plural": "",
+      "el": "ενοχλητικός",
+      "exampleDe": "Dieses Geräusch ist wirklich nervig.",
+      "exampleEl": "Αυτός ο θόρυβος είναι πραγματικά ενοχλητικός.",
+      "topic": "feelings",
+      "pos": "adj"
+    },
+    {
+      "de": "bewundern",
+      "article": "",
+      "plural": "",
+      "el": "θαυμάζω",
+      "exampleDe": "Ich bewundere meine Mutter für ihre Stärke.",
+      "exampleEl": "Θαυμάζω τη μητέρα μου για τη δύναμή της.",
+      "topic": "feelings",
+      "pos": "verb"
+    },
+    {
+      "de": "bereuen",
+      "article": "",
+      "plural": "",
+      "el": "μετανιώνω",
+      "exampleDe": "Ich bereue, was ich gestern gesagt habe.",
+      "exampleEl": "Μετανιώνω γι' αυτά που είπα χθες.",
+      "topic": "feelings",
+      "pos": "verb"
+    },
+    {
+      "de": "aufmuntern",
+      "article": "",
+      "plural": "",
+      "el": "φτιάχνω το κέφι",
+      "exampleDe": "Ich möchte dich ein bisschen aufmuntern.",
+      "exampleEl": "Φτιάξε το κέφι σου! Τα πράγματα θα καλυτερέψουν.",
+      "topic": "feelings",
+      "pos": "verb"
+    },
+    {
+      "de": "sich verlieben",
+      "article": "",
+      "plural": "",
+      "el": "ερωτεύομαι",
+      "exampleDe": "Sie haben sich im Studium verliebt.",
+      "exampleEl": "Ερωτεύτηκαν στο πανεπιστήμιο.",
+      "topic": "feelings",
+      "pos": "verb"
+    },
+    {
+      "de": "sich trennen",
+      "article": "",
+      "plural": "",
+      "el": "χωρίζω",
+      "exampleDe": "Sie haben sich nach zwei Jahren getrennt.",
+      "exampleEl": "Χώρισαν μετά από δύο χρόνια.",
+      "topic": "feelings",
+      "pos": "verb"
+    },
+    {
+      "de": "trösten",
+      "article": "",
+      "plural": "",
+      "el": "παρηγορώ",
+      "exampleDe": "Sie versuchte, das weinende Kind zu trösten.",
+      "exampleEl": "Προσπάθησε να παρηγορήσει το παιδί που έκλαιγε.",
+      "topic": "feelings",
+      "pos": "verb"
     }
   ]
 }
