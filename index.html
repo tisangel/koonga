@@ -134,8 +134,15 @@ function cardExtra(c){
  return c.plural?'<p><b>Plural:</b> '+esc(c.plural)+'</p>':'';
 }
 function sentenceForCard(c){
- const sentence=c.exampleDe||c.example||('Ich lerne heute das Wort „'+(c.front||'')+'“.');
- return esc(sentence);
+ const examples={
+  'schlank':{de:'Sie ist schlank und geht regelmäßig schwimmen.',el:'Είναι λεπτή και πηγαίνει τακτικά για κολύμπι.'}
+ };
+ const key=String(c.front||'').replace(/^(der|die|das)\\s+/i,'').trim().toLocaleLowerCase('de');
+ const example=examples[key];
+ const de=c.exampleDe||c.example||example?.de;
+ const el=c.exampleEl||example?.el;
+ if(!de)return '<span>Ein passender Beispielsatz wird noch ergänzt.</span>';
+ return '<div>'+esc(de)+'</div>'+(el?'<div style="margin-top:7px;color:var(--muted)">'+esc(el)+'</div>':'');
 }
 function toggleSentence(event){
  event.stopPropagation();
