@@ -162,3 +162,13 @@ References: [PONS: Praktikant](https://de.pons.com/übersetzung/deutsch-griechis
 | Everyday B1 | Heizkörper (der), no plural marker in PONS | PONS: *σώμα (του καλοριφέρ)*. | Keep colloquial *καλοριφέρ* and the added full equivalent. |
 
 References: [PONS: Wohnzimmer](https://de.pons.com/übersetzung/deutsch-griechisch/Wohnzimmer); [PONS: Esszimmer](https://de.pons.com/übersetzung/deutsch-griechisch/Esszimmer); [PONS: Wohnraum](https://de.pons.com/übersetzung/deutsch-griechisch/Wohnraum); [PONS: Bügeleisen](https://de.pons.com/übersetzung/deutsch-griechisch/Bügeleisen); [PONS: Heizgerät](https://de.pons.com/übersetzung/deutsch-griechisch/Heizgerät); [PONS: Heizkörper](https://de.pons.com/übersetzung/deutsch-griechisch/Heizkörper).
+
+## Tool and household repair vocabulary checks (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Zange (die), plural Zangen | PONS gives *λαβίδα*, *πένσα*, *τανάλια* for the tool sense, and *τσιμπίδα* for a serving/fire tong. | Kept *πένσα* and added the other tool equivalents. |
+| Everyday B1 | Schraubenschlüssel (der) | PONS gives generic *κλειδί* and *γερμανικό κλειδί* for the basic wrench. | Kept *γαλλικό κλειδί* for the common wrench sense and added the broader equivalents. |
+| Everyday B1 | Klebeband (das), plural Klebebänder | PONS gives *κολλητική ταινία* and *σελοτέιπ*. | Kept colloquial *σελοτέιπ* and added the full equivalent. |
+
+References: [PONS: Zange](https://de.pons.com/übersetzung/deutsch-griechisch/Zange); [PONS: Schraubenschlüssel](https://de.pons.com/übersetzung/deutsch-griechisch/Schraubenschlüssel); [PONS: Klebeband](https://de.pons.com/übersetzung/deutsch-griechisch/Klebeband); [PONS: Säge](https://de.pons.com/übersetzung/deutsch-griechisch/Säge).
