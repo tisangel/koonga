@@ -6460,6 +6460,406 @@
       "exampleEl": "Θα πάω στο μπακάλικο μετά τη δουλειά.",
       "topic": "food",
       "pos": "noun"
+    },
+    {
+      "de": "Wasserkocher",
+      "article": "der",
+      "plural": "Wasserkocher",
+      "el": "βραστήρας",
+      "exampleDe": "Stell den Wasserkocher an, ich mache Tee.",
+      "exampleEl": "Βάλε τον βραστήρα να βράσει, κι εγώ θα φτιάξω τσάι.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Deckel",
+      "article": "der",
+      "plural": "Deckel",
+      "el": "καπάκι",
+      "exampleDe": "Mach den Deckel auf den Topf.",
+      "exampleEl": "Βάλε το καπάκι στην κατσαρόλα.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Schneidebrett",
+      "article": "das",
+      "plural": "Schneidebretter",
+      "el": "ξύλο κοπής",
+      "exampleDe": "Schneide die Zwiebeln auf dem Schneidebrett.",
+      "exampleEl": "Κόψε τα κρεμμύδια πάνω στο ξύλο κοπής.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Reibe",
+      "article": "die",
+      "plural": "Reiben",
+      "el": "τρίφτης",
+      "exampleDe": "Nimm eine Reibe für den Käse.",
+      "exampleEl": "Χρησιμοποίησε τον τρίφτη για το τυρί.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Schöpfkelle",
+      "article": "die",
+      "plural": "Schöpfkellen",
+      "el": "κουτάλα",
+      "exampleDe": "Nimm die Schöpfkelle, um die Suppe zu servieren.",
+      "exampleEl": "Σέρβιρε τη σούπα με την κουτάλα.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Mikrowelle",
+      "article": "die",
+      "plural": "Mikrowellen",
+      "el": "φούρνος μικροκυμάτων",
+      "exampleDe": "Erhitze die Suppe zwei Minuten in der Mikrowelle.",
+      "exampleEl": "Ζέστανε τη σούπα στον φούρνο μικροκυμάτων για δύο λεπτά.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Herd",
+      "article": "der",
+      "plural": "Herde",
+      "el": "κουζίνα",
+      "exampleDe": "Mach den Herd aus, bevor du gehst.",
+      "exampleEl": "Κλείσε την κουζίνα πριν φύγεις.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Mixer",
+      "article": "der",
+      "plural": "Mixer",
+      "el": "μπλέντερ",
+      "exampleDe": "Ich habe im Mixer einen Smoothie gemacht.",
+      "exampleEl": "Έφτιαξα ένα σμούθι στο μπλέντερ.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Geschirrspüler",
+      "article": "der",
+      "plural": "Geschirrspüler",
+      "el": "πλυντήριο πιάτων",
+      "exampleDe": "Bitte stell die Teller in den Geschirrspüler.",
+      "exampleEl": "Βάλε τα πιάτα στο πλυντήριο πιάτων, παρακαλώ.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Toaster",
+      "article": "der",
+      "plural": "Toaster",
+      "el": "φρυγανιέρα",
+      "exampleDe": "Leg zwei Scheiben Brot in den Toaster.",
+      "exampleEl": "Βάλε δύο φέτες ψωμί στη φρυγανιέρα.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Kaffeemaschine",
+      "article": "die",
+      "plural": "Kaffeemaschinen",
+      "el": "καφετιέρα",
+      "exampleDe": "Ich schalte jeden Morgen die Kaffeemaschine ein.",
+      "exampleEl": "Ανοίγω την καφετιέρα κάθε πρωί.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Gefrierschrank",
+      "article": "der",
+      "plural": "Gefrierschränke",
+      "el": "καταψύκτης",
+      "exampleDe": "Stell das Eis in den Gefrierschrank.",
+      "exampleEl": "Βάλε το παγωτό στον καταψύκτη.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Teelöffel",
+      "article": "der",
+      "plural": "Teelöffel",
+      "el": "κουταλάκι του γλυκού",
+      "exampleDe": "Gib einen Teelöffel Zucker dazu.",
+      "exampleEl": "Πρόσθεσε ένα κουταλάκι του γλυκού ζάχαρη.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Esslöffel",
+      "article": "der",
+      "plural": "Esslöffel",
+      "el": "κουτάλι της σούπας",
+      "exampleDe": "Gib zwei Esslöffel Olivenöl dazu.",
+      "exampleEl": "Πρόσθεσε δύο κουτάλια της σούπας ελαιόλαδο.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "hacken",
+      "article": "",
+      "plural": "",
+      "el": "ψιλοκόβω",
+      "exampleDe": "Hacke bitte die Zwiebeln.",
+      "exampleEl": "Ψιλόκοψε τα κρεμμύδια, παρακαλώ.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "in Scheiben schneiden",
+      "article": "",
+      "plural": "",
+      "el": "κόβω σε φέτες",
+      "exampleDe": "Schneide die Tomaten in Scheiben und lege sie aufs Brot.",
+      "exampleEl": "Κόψε σε φέτες τις ντομάτες και βάλε τες πάνω στο ψωμί.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "schälen",
+      "article": "",
+      "plural": "",
+      "el": "ξεφλουδίζω",
+      "exampleDe": "Kannst du die Kartoffeln schälen?",
+      "exampleEl": "Μπορείς να ξεφλουδίσεις τις πατάτες;",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "reiben",
+      "article": "",
+      "plural": "",
+      "el": "τρίβω",
+      "exampleDe": "Reibe etwas Käse über die Nudeln.",
+      "exampleEl": "Τρίψε λίγο τυρί πάνω από τα μακαρόνια.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "verquirlen",
+      "article": "",
+      "plural": "",
+      "el": "χτυπώ",
+      "exampleDe": "Verquirle die Eier mit etwas Milch.",
+      "exampleEl": "Χτύπησε τα αυγά με λίγο γάλα.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "im Ofen braten",
+      "article": "",
+      "plural": "",
+      "el": "ψήνω στον φούρνο",
+      "exampleDe": "Wir braten jeden Sonntag ein Hähnchen im Ofen.",
+      "exampleEl": "Ψήνουμε στον φούρνο ένα κοτόπουλο κάθε Κυριακή.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "grillen",
+      "article": "",
+      "plural": "",
+      "el": "ψήνω στη σχάρα",
+      "exampleDe": "Im Sommer grillen wir Fisch.",
+      "exampleEl": "Το καλοκαίρι ψήνουμε στη σχάρα ψάρι.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "dämpfen",
+      "article": "",
+      "plural": "",
+      "el": "μαγειρεύω στον ατμό",
+      "exampleDe": "Dämpfe den Brokkoli fünf Minuten.",
+      "exampleEl": "Μαγείρεψε στον ατμό το μπρόκολο για πέντε λεπτά.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "auftauen",
+      "article": "",
+      "plural": "",
+      "el": "ξεπαγώνω",
+      "exampleDe": "Ich muss das Hähnchen auftauen.",
+      "exampleEl": "Πρέπει να ξεπαγώσω το κοτόπουλο.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "marinieren",
+      "article": "",
+      "plural": "",
+      "el": "μαριναρίζω",
+      "exampleDe": "Marin­iere das Hähnchen zwei Stunden lang.",
+      "exampleEl": "Μαρινάρισε το κοτόπουλο για δύο ώρες.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "würzen",
+      "article": "",
+      "plural": "",
+      "el": "καρυκεύω",
+      "exampleDe": "Würze die Suppe mit Salz und Pfeffer.",
+      "exampleEl": "Καρύκευσε τη σούπα με αλάτι και πιπέρι.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "den Tisch decken",
+      "article": "",
+      "plural": "",
+      "el": "στρώνω το τραπέζι",
+      "exampleDe": "Kannst du bitte den Tisch decken?",
+      "exampleEl": "Μπορείς να στρώσεις το τραπέζι, παρακαλώ;",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "abwaschen",
+      "article": "",
+      "plural": "",
+      "el": "πλένω τα πιάτα",
+      "exampleDe": "Ich werde nach dem Essen abwaschen.",
+      "exampleEl": "Θα πλύνω τα πιάτα μετά το δείπνο.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "kneten",
+      "article": "",
+      "plural": "",
+      "el": "ζυμώνω",
+      "exampleDe": "Knete den Teig zehn Minuten lang.",
+      "exampleEl": "Ζύμωσε τη ζύμη για δέκα λεπτά.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "abkühlen lassen",
+      "article": "",
+      "plural": "",
+      "el": "αφήνω να κρυώσει",
+      "exampleDe": "Lass den Kuchen abkühlen, bevor du ihn anschneidest.",
+      "exampleEl": "Άφησε να κρυώσει το κέικ πριν το κόψεις.",
+      "topic": "cooking",
+      "pos": "verb"
+    },
+    {
+      "de": "gekocht",
+      "article": "",
+      "plural": "",
+      "el": "μαγειρεμένος",
+      "exampleDe": "Das Hähnchen ist noch nicht gekocht.",
+      "exampleEl": "Το κοτόπουλο δεν είναι ακόμα μαγειρεμένο.",
+      "topic": "cooking",
+      "pos": "adj"
+    },
+    {
+      "de": "knusprig",
+      "article": "",
+      "plural": "",
+      "el": "τραγανός",
+      "exampleDe": "Ich mag meinen Speck knusprig.",
+      "exampleEl": "Μου αρέσει το μπέικον μου τραγανό.",
+      "topic": "cooking",
+      "pos": "adj"
+    },
+    {
+      "de": "saftig",
+      "article": "",
+      "plural": "",
+      "el": "ζουμερός",
+      "exampleDe": "Diese Orange ist sehr saftig.",
+      "exampleEl": "Αυτό το πορτοκάλι είναι πολύ ζουμερό.",
+      "topic": "cooking",
+      "pos": "adj"
+    },
+    {
+      "de": "Zutat",
+      "article": "die",
+      "plural": "Zutaten",
+      "el": "υλικό",
+      "exampleDe": "Eier sind die wichtigste Zutat in diesem Rezept.",
+      "exampleEl": "Τα αυγά είναι το βασικό υλικό σε αυτή τη συνταγή.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Prise",
+      "article": "die",
+      "plural": "Prisen",
+      "el": "πρέζα",
+      "exampleDe": "Gib eine Prise Salz dazu.",
+      "exampleEl": "Πρόσθεσε μια πρέζα αλάτι.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Teig",
+      "article": "der",
+      "plural": "Teige",
+      "el": "ζύμη",
+      "exampleDe": "Lass den Teig eine Stunde ruhen.",
+      "exampleEl": "Άφησε τη ζύμη να ξεκουραστεί για μία ώρα.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Hefe",
+      "article": "die",
+      "plural": "",
+      "el": "μαγιά",
+      "exampleDe": "Brot braucht Hefe, um aufzugehen.",
+      "exampleEl": "Το ψωμί χρειάζεται μαγιά για να φουσκώσει.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Backpulver",
+      "article": "das",
+      "plural": "",
+      "el": "μπέικιν πάουντερ",
+      "exampleDe": "Gib einen Teelöffel Backpulver zum Mehl.",
+      "exampleEl": "Πρόσθεσε ένα κουταλάκι μπέικιν πάουντερ στο αλεύρι.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Zimt",
+      "article": "der",
+      "plural": "",
+      "el": "κανέλα",
+      "exampleDe": "Ich gebe Zimt in meinen Kaffee.",
+      "exampleEl": "Βάζω κανέλα στον καφέ μου.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Brühe",
+      "article": "die",
+      "plural": "Brühen",
+      "el": "ζωμός",
+      "exampleDe": "Für die Suppe nimmt man Gemüse und Brühe.",
+      "exampleEl": "Η σούπα φτιάχνεται με ζωμό κοτόπουλου.",
+      "topic": "cooking",
+      "pos": "noun"
+    },
+    {
+      "de": "Kochen",
+      "article": "das",
+      "plural": "",
+      "el": "μαγείρεμα",
+      "exampleDe": "Kochen ist mein liebstes Hobby.",
+      "exampleEl": "Το μαγείρεμα είναι το αγαπημένο μου χόμπι.",
+      "topic": "cooking",
+      "pos": "noun"
     }
   ]
 }
