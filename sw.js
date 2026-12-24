@@ -1,4 +1,4 @@
-const CACHE='koonga-v29';
+const CACHE='koonga-v30';
 const FILES=['./','./index.html','./manifest.json','./icon.svg','./b1-de-el.json'];
 
 self.addEventListener('install',event=>{
