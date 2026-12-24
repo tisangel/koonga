@@ -5097,7 +5097,9 @@
       "exampleDe": "Ich habe Kaffee über meine Tastatur geschüttet.",
       "exampleEl": "Έχυσα καφέ στο πληκτρολόγιό μου.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Computermaus",
@@ -5107,7 +5109,11 @@
       "exampleDe": "Meine Computermaus funktioniert seit heute Morgen nicht mehr.",
       "exampleEl": "Το ποντίκι μου σταμάτησε να δουλεύει σήμερα το πρωί.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Maus"
+      ],
+      "altEl": []
     },
     {
       "de": "Speicher",
@@ -5117,7 +5123,13 @@
       "exampleDe": "Auf meinem Handy ist kein Speicher mehr frei.",
       "exampleEl": "Στο κινητό μου τελείωσε ο χώρος αποθήκευσης.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Speicherplatz"
+      ],
+      "altEl": [
+        "μνήμη"
+      ]
     },
     {
       "de": "USB-Stick",
@@ -5127,7 +5139,11 @@
       "exampleDe": "Speichere die Datei auf einem USB-Stick.",
       "exampleEl": "Αποθήκευσε το αρχείο σε ένα στικάκι.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Speicherstick"
+      ],
+      "altEl": []
     },
     {
       "de": "Cloud-Speicher",
@@ -5137,7 +5153,9 @@
       "exampleDe": "Ich bewahre meine Fotos im Cloud-Speicher auf.",
       "exampleEl": "Κρατάω τις φωτογραφίες μου με αποθήκευση στο σύννεφο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Software",
@@ -5147,7 +5165,9 @@
       "exampleDe": "Wir brauchen neue Software für das Büro.",
       "exampleEl": "Χρειαζόμαστε νέο λογισμικό για το γραφείο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hardware",
@@ -5157,7 +5177,9 @@
       "exampleDe": "Die Hardware ist alt, funktioniert aber noch.",
       "exampleEl": "Το υλικό είναι παλιό αλλά δουλεύει ακόμα.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Computerprogramm",
@@ -5167,7 +5189,11 @@
       "exampleDe": "Sie hat ein Computerprogramm geschrieben, um die Daten zu sortieren.",
       "exampleEl": "Έγραψε ένα πρόγραμμα για να ταξινομήσει τα δεδομένα.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Programm"
+      ],
+      "altEl": []
     },
     {
       "de": "Code",
@@ -5177,7 +5203,11 @@
       "exampleDe": "Er hat den Code an einem Nachmittag geschrieben.",
       "exampleEl": "Έγραψε τον κώδικα μέσα σε ένα απόγευμα.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Programmcode"
+      ],
+      "altEl": []
     },
     {
       "de": "Programmierung",
@@ -5187,7 +5217,9 @@
       "exampleDe": "Ich lerne in der Abendschule Programmierung.",
       "exampleEl": "Μαθαίνω προγραμματισμό σε βραδινό σχολείο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Algorithmus",
@@ -5197,7 +5229,9 @@
       "exampleDe": "Die App nutzt einen Algorithmus, um Lieder vorzuschlagen.",
       "exampleEl": "Η εφαρμογή χρησιμοποιεί έναν αλγόριθμο για να προτείνει τραγούδια.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Datenbank",
@@ -5207,7 +5241,9 @@
       "exampleDe": "Die Datenbank enthält die Namen aller unserer Kunden.",
       "exampleEl": "Η βάση δεδομένων περιέχει τα ονόματα όλων των πελατών μας.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Browser",
@@ -5217,7 +5253,13 @@
       "exampleDe": "Öffne deinen Browser und geh auf die Seite.",
       "exampleEl": "Άνοιξε το πρόγραμμα περιήγησης και πήγαινε στον ιστότοπο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Webbrowser"
+      ],
+      "altEl": [
+        "φυλλομετρητής"
+      ]
     },
     {
       "de": "Suchmaschine",
@@ -5227,7 +5269,9 @@
       "exampleDe": "Ich habe die Frage in eine Suchmaschine eingegeben.",
       "exampleEl": "Πληκτρολόγησα την ερώτηση σε μια μηχανή αναζήτησης.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "online suchen",
@@ -5237,7 +5281,13 @@
       "exampleDe": "Ich habe nach billigen Flügen online gesucht.",
       "exampleEl": "Έψαξα στο διαδίκτυο για φτηνές πτήσεις.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "im Internet suchen"
+      ],
+      "altEl": [
+        "ψάχνω στο ίντερνετ"
+      ]
     },
     {
       "de": "klicken",
@@ -5247,7 +5297,9 @@
       "exampleDe": "Klicke auf den blauen Button, um fortzufahren.",
       "exampleEl": "Κάνε κλικ στο μπλε κουμπί για να συνεχίσεις.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "scrollen",
@@ -5257,7 +5309,11 @@
       "exampleDe": "Scrolle nach unten, um den Preis zu sehen.",
       "exampleEl": "Κάνε κύλιση προς τα κάτω για να δεις την τιμή.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "σκρολάρω"
+      ]
     },
     {
       "de": "tippen",
@@ -5267,7 +5323,11 @@
       "exampleDe": "Tippe auf das Symbol, um die App zu öffnen.",
       "exampleEl": "Πάτα το εικονίδιο για να ανοίξεις την εφαρμογή.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "αγγίζω"
+      ]
     },
     {
       "de": "wischen",
@@ -5277,7 +5337,9 @@
       "exampleDe": "Wische nach links, um die Nachricht zu löschen.",
       "exampleEl": "Σύρε προς τα αριστερά για να διαγράψεις το μήνυμα.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "einfügen",
@@ -5287,7 +5349,9 @@
       "exampleDe": "Kopiere den Link und füge ihn hier ein.",
       "exampleEl": "Αντίγραψε τον σύνδεσμο και επικόλλησέ τον εδώ.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "rückgängig machen",
@@ -5297,7 +5361,9 @@
       "exampleDe": "Drücke Strg-Z, um die Änderung rückgängig zu machen.",
       "exampleEl": "Πάτησε το κατάλληλο πλήκτρο για να αναιρέσεις την αλλαγή.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ordner",
@@ -5307,7 +5373,9 @@
       "exampleDe": "Leg die Fotos in einen neuen Ordner.",
       "exampleEl": "Βάλε τις φωτογραφίες σε έναν νέο φάκελο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Screenshot",
@@ -5317,7 +5385,11 @@
       "exampleDe": "Ich habe einen Screenshot von der Nachricht gemacht.",
       "exampleEl": "Τράβηξα ένα στιγμιότυπο οθόνης του μηνύματος.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bildschirmfoto"
+      ],
+      "altEl": []
     },
     {
       "de": "aktualisieren",
@@ -5327,7 +5399,13 @@
       "exampleDe": "Du solltest dein Handy heute aktualisieren.",
       "exampleEl": "Πρέπει να ενημερώσεις το κινητό σου σήμερα.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "updaten"
+      ],
+      "altEl": [
+        "αναβαθμίζω"
+      ]
     },
     {
       "de": "deinstallieren",
@@ -5337,7 +5415,9 @@
       "exampleDe": "Ich möchte dieses Spiel deinstallieren.",
       "exampleEl": "Θέλω να απεγκαταστήσω αυτό το παιχνίδι.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Fehler",
@@ -5347,7 +5427,9 @@
       "exampleDe": "Auf dem Bildschirm wurde ein Fehler angezeigt.",
       "exampleEl": "Στην οθόνη εμφανίστηκε ένα μήνυμα σφάλματος.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hacker",
@@ -5357,7 +5439,9 @@
       "exampleDe": "Ein Hacker hat Tausende Passwörter gestohlen.",
       "exampleEl": "Ένας χάκερ έκλεψε χιλιάδες κωδικούς.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Backup",
@@ -5367,7 +5451,11 @@
       "exampleDe": "Mach ein Backup, bevor du aktualisierst.",
       "exampleEl": "Κάνε ένα αντίγραφο ασφαλείας πριν από την ενημέρωση.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Sicherungskopie"
+      ],
+      "altEl": []
     },
     {
       "de": "Künstliche Intelligenz",
@@ -5377,7 +5465,11 @@
       "exampleDe": "Künstliche Intelligenz kann Sprachen schnell übersetzen.",
       "exampleEl": "Η τεχνητή νοημοσύνη μπορεί να μεταφράζει γλώσσες γρήγορα.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "KI"
+      ],
+      "altEl": []
     },
     {
       "de": "Smartphone",
@@ -5387,7 +5479,9 @@
       "exampleDe": "Ich lese die Nachrichten auf meinem Smartphone.",
       "exampleEl": "Διαβάζω τις ειδήσεις στο έξυπνο κινητό μου.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Scanner",
@@ -5397,7 +5491,9 @@
       "exampleDe": "Leg die Seite auf den Scanner.",
       "exampleEl": "Βάλε τη σελίδα στον σαρωτή.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Webcam",
@@ -5407,7 +5503,9 @@
       "exampleDe": "Schalte für die Besprechung deine Webcam ein.",
       "exampleEl": "Άνοιξε τη διαδικτυακή κάμερα για τη σύσκεψη.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bluetooth",
@@ -5417,7 +5515,9 @@
       "exampleDe": "Schalte Bluetooth ein, um den Lautsprecher zu verbinden.",
       "exampleEl": "Άνοιξε το μπλουτούθ για να συνδέσεις το ηχείο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "offline",
@@ -5427,7 +5527,11 @@
       "exampleDe": "Die Website ist gerade offline.",
       "exampleEl": "Ο ιστότοπος είναι αυτή τη στιγμή εκτός σύνδεσης.",
       "topic": "tech",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": [
+        "εκτός δικτύου"
+      ]
     },
     {
       "de": "elektronisch",
@@ -5437,7 +5541,9 @@
       "exampleDe": "Ich habe heute ein paar elektronische Teile gekauft.",
       "exampleEl": "Αγόρασα σήμερα ηλεκτρονικό εξοπλισμό.",
       "topic": "tech",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Streaming",
@@ -5447,7 +5553,9 @@
       "exampleDe": "Streaming verbraucht viele Daten.",
       "exampleEl": "Η ροή πολυμέσων χρησιμοποιεί πολλά δεδομένα.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Podcast",
@@ -5457,7 +5565,9 @@
       "exampleDe": "Auf dem Weg zur Arbeit höre ich einen Podcast.",
       "exampleEl": "Ακούω ένα πόντκαστ στον δρόμο για τη δουλειά.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Emoji",
@@ -5467,7 +5577,9 @@
       "exampleDe": "Sie beendete die Nachricht mit einem lächelnden Emoji.",
       "exampleEl": "Τελείωσε το μήνυμα με ένα χαμογελαστό εμότζι.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Selfie",
@@ -5477,7 +5589,9 @@
       "exampleDe": "Wir haben ein Selfie vor dem Turm gemacht.",
       "exampleEl": "Βγάλαμε μια σέλφι μπροστά στον πύργο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Follower",
@@ -5487,7 +5601,9 @@
       "exampleDe": "Sie hat zehntausend Follower.",
       "exampleEl": "Έχει δέκα χιλιάδες ακόλουθους.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kommentar",
@@ -5497,7 +5613,9 @@
       "exampleDe": "Sie hat einen netten Kommentar unter mein Foto geschrieben.",
       "exampleEl": "Άφησε ένα ωραίο σχόλιο κάτω από τη φωτογραφία μου.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "posten",
@@ -5507,7 +5625,13 @@
       "exampleDe": "Ich poste jedes Wochenende Fotos.",
       "exampleEl": "Ανεβάζω φωτογραφίες κάθε Σαββατοκύριακο.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "veröffentlichen"
+      ],
+      "altEl": [
+        "αναρτώ"
+      ]
     },
     {
       "de": "abonnieren",
@@ -5517,7 +5641,11 @@
       "exampleDe": "Abonniere unseren Newsletter, um Neuigkeiten zu bekommen.",
       "exampleEl": "Εγγράψου στο ενημερωτικό μας δελτίο για νέα.",
       "topic": "tech",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "κάνω συνδρομή"
+      ]
     },
     {
       "de": "Privatsphäre",
@@ -5527,7 +5655,9 @@
       "exampleDe": "Mir ist meine Privatsphäre im Internet wichtig.",
       "exampleEl": "Με νοιάζει η ιδιωτικότητά μου στο διαδίκτυο.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Nutzer",
@@ -5537,7 +5667,11 @@
       "exampleDe": "Jeder Nutzer braucht ein Passwort.",
       "exampleEl": "Κάθε χρήστης χρειάζεται κωδικό πρόσβασης.",
       "topic": "tech",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Benutzer"
+      ],
+      "altEl": []
     },
     {
       "de": "Hitze",
@@ -5547,7 +5681,11 @@
       "exampleDe": "Die Hitze im Juli war schrecklich.",
       "exampleEl": "Η ζέστη τον Ιούλιο ήταν τρομερή.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hitzewelle"
+      ],
+      "altEl": []
     },
     {
       "de": "Frost",
@@ -5557,7 +5695,9 @@
       "exampleDe": "Heute Morgen lag Frost auf dem Auto.",
       "exampleEl": "Σήμερα το πρωί είχε παγετό πάνω στο αυτοκίνητο.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hagel",
@@ -5567,7 +5707,9 @@
       "exampleDe": "Der Hagel hat das Dach unseres Hauses beschädigt.",
       "exampleEl": "Το χαλάζι χάλασε τη στέγη του σπιτιού μας.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Luftfeuchtigkeit",
@@ -5577,7 +5719,11 @@
       "exampleDe": "Die Luftfeuchtigkeit ist heute sehr hoch.",
       "exampleEl": "Η υγρασία σήμερα είναι πολύ υψηλή.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Feuchtigkeit"
+      ],
+      "altEl": []
     },
     {
       "de": "Dürre",
@@ -5587,7 +5733,9 @@
       "exampleDe": "Die Dürre dauerte drei Jahre.",
       "exampleEl": "Η ξηρασία κράτησε τρία χρόνια.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wettervorhersage",
@@ -5597,7 +5745,13 @@
       "exampleDe": "Hast du die Wettervorhersage für morgen gesehen?",
       "exampleEl": "Έλεγξες την πρόγνωση καιρού για αύριο;",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Wetterbericht"
+      ],
+      "altEl": [
+        "μετεωρολογικό δελτίο"
+      ]
     },
     {
       "de": "Schatten",
@@ -5607,7 +5761,9 @@
       "exampleDe": "Lass uns einen Moment im Schatten sitzen.",
       "exampleEl": "Ας καθίσουμε λίγο στη σκιά.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schneefall",
@@ -5617,7 +5773,9 @@
       "exampleDe": "Der starke Schneefall sperrte die Straßen.",
       "exampleEl": "Η έντονη χιονόπτωση έκλεισε τους δρόμους.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dunst",
@@ -5627,7 +5785,11 @@
       "exampleDe": "Heute Morgen lag ein dünner Dunst über dem Tal.",
       "exampleEl": "Μια λεπτή καταχνιά σκέπαζε την κοιλάδα σήμερα το πρωί.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "αχλή"
+      ]
     },
     {
       "de": "Pfütze",
@@ -5637,7 +5799,11 @@
       "exampleDe": "Die Kinder sprangen in jede Pfütze.",
       "exampleEl": "Τα παιδιά πηδούσαν σε κάθε λακκούβα με νερό.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "νερόλακκος"
+      ]
     },
     {
       "de": "Busch",
@@ -5647,7 +5813,11 @@
       "exampleDe": "Ein kleiner Vogel versteckte sich im Busch.",
       "exampleEl": "Ένα μικρό πουλί κρυβόταν στο θάμνο.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Strauch"
+      ],
+      "altEl": []
     },
     {
       "de": "Kiefer",
@@ -5657,7 +5827,9 @@
       "exampleDe": "Das Zimmer roch nach Kiefer.",
       "exampleEl": "Το δωμάτιο μύριζε πεύκο.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Eiche",
@@ -5667,7 +5839,11 @@
       "exampleDe": "Vor der Schule steht eine alte Eiche.",
       "exampleEl": "Μια παλιά βελανιδιά στέκεται μπροστά στο σχολείο.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "δρυς"
+      ]
     },
     {
       "de": "Birke",
@@ -5677,7 +5853,9 @@
       "exampleDe": "Neben unserem Haus wächst eine weiße Birke.",
       "exampleEl": "Μια λευκή σημύδα φυτρώνει δίπλα στο σπίτι μας.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Palme",
@@ -5687,7 +5865,9 @@
       "exampleDe": "Wir saßen am Strand unter einer Palme.",
       "exampleEl": "Καθίσαμε κάτω από έναν φοίνικα στην παραλία.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Tulpe",
@@ -5697,7 +5877,9 @@
       "exampleDe": "Sie kaufte einen Strauß roter Tulpen.",
       "exampleEl": "Αγόρασε ένα μάτσο κόκκινες τουλίπες.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sonnenblume",
@@ -5707,7 +5889,9 @@
       "exampleDe": "In der Nähe unseres Dorfes gibt es ein Feld mit Sonnenblumen.",
       "exampleEl": "Υπάρχει ένα χωράφι με ηλιοτρόπια κοντά στο χωριό μας.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kaktus",
@@ -5717,7 +5901,9 @@
       "exampleDe": "Vorsicht, dieser Kaktus hat spitze Stacheln.",
       "exampleEl": "Πρόσεχε, αυτός ο κάκτος έχει αιχμηρά αγκάθια.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Moos",
@@ -5727,7 +5913,9 @@
       "exampleDe": "Auf der Nordseite der Bäume wächst Moos.",
       "exampleEl": "Το βρύο φυτρώνει στη βόρεια πλευρά των δέντρων.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wiese",
@@ -5737,7 +5925,9 @@
       "exampleDe": "Die Kühe fressen Gras auf der Wiese.",
       "exampleEl": "Οι αγελάδες τρώνε χορτάρι στο λιβάδι.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sumpf",
@@ -5747,7 +5937,11 @@
       "exampleDe": "Im Sumpf leben Alligatoren.",
       "exampleEl": "Στο βάλτο ζουν αλιγάτορες.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "έλος"
+      ]
     },
     {
       "de": "Vulkan",
@@ -5757,7 +5951,9 @@
       "exampleDe": "Der Vulkan ist letzte Nacht ausgebrochen.",
       "exampleEl": "Το ηφαίστειο εξερράγη χθες το βράδυ.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gletscher",
@@ -5767,7 +5963,9 @@
       "exampleDe": "Der Gletscher wird jedes Jahr kleiner.",
       "exampleEl": "Ο παγετώνας μικραίνει κάθε χρόνο.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gipfel",
@@ -5777,7 +5975,11 @@
       "exampleDe": "Wir erreichten den Gipfel vor Mittag.",
       "exampleEl": "Φτάσαμε στην κορυφή πριν το μεσημέρι.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bergspitze"
+      ],
+      "altEl": []
     },
     {
       "de": "Felsen",
@@ -5787,7 +5989,11 @@
       "exampleDe": "Er saß auf einem großen Felsen am Wasser.",
       "exampleEl": "Κάθισε σε έναν μεγάλο βράχο κοντά στο νερό.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fels"
+      ],
+      "altEl": []
     },
     {
       "de": "Klippe",
@@ -5797,7 +6003,11 @@
       "exampleDe": "Steh nicht so nah am Rand der Klippe.",
       "exampleEl": "Μη στέκεσαι τόσο κοντά στην άκρη του γκρεμού.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Steilküste"
+      ],
+      "altEl": []
     },
     {
       "de": "Bucht",
@@ -5807,7 +6017,11 @@
       "exampleDe": "Bei Sturm bleiben die Boote in der Bucht.",
       "exampleEl": "Οι βάρκες μένουν στον κόλπο όταν έχει καταιγίδα.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "όρμος"
+      ]
     },
     {
       "de": "Ufer",
@@ -5817,7 +6031,9 @@
       "exampleDe": "Wir gingen bei Sonnenuntergang am Ufer entlang.",
       "exampleEl": "Περπατήσαμε κατά μήκος της ακτής στο ηλιοβασίλεμα.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bach",
@@ -5827,7 +6043,9 @@
       "exampleDe": "Auf dem Wanderweg überquerten wir einen kleinen Bach.",
       "exampleEl": "Περάσαμε ένα μικρό ρυάκι στο μονοπάτι.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Teich",
@@ -5837,7 +6055,11 @@
       "exampleDe": "Enten schwammen auf dem Teich.",
       "exampleEl": "Πάπιες κολυμπούσαν στη λιμνούλα.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "μικρή λίμνη"
+      ]
     },
     {
       "de": "Landschaft",
@@ -5847,7 +6069,9 @@
       "exampleDe": "Die Landschaft hier ist wunderschön.",
       "exampleEl": "Το τοπίο εδώ είναι υπέροχο.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Horizont",
@@ -5857,7 +6081,9 @@
       "exampleDe": "Die Sonne sank langsam unter den Horizont.",
       "exampleEl": "Ο ήλιος βυθίστηκε αργά κάτω από τον ορίζοντα.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Erde",
@@ -5867,7 +6093,13 @@
       "exampleDe": "Diese Erde eignet sich gut für den Anbau von Tomaten.",
       "exampleEl": "Αυτό το χώμα είναι καλό για ντομάτες.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Boden"
+      ],
+      "altEl": [
+        "έδαφος"
+      ]
     },
     {
       "de": "Nationalpark",
@@ -5877,7 +6109,9 @@
       "exampleDe": "Letzten Sommer haben wir in einem Nationalpark gezeltet.",
       "exampleEl": "Κάναμε κάμπινγκ σε ένα εθνικό πάρκο το περασμένο καλοκαίρι.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Naturschutzgebiet",
@@ -5887,7 +6121,13 @@
       "exampleDe": "Im Naturschutzgebiet leben viele seltene Vögel.",
       "exampleEl": "Στην προστατευόμενη περιοχή ζουν πολλά σπάνια πουλιά.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schutzgebiet"
+      ],
+      "altEl": [
+        "καταφύγιο άγριας ζωής"
+      ]
     },
     {
       "de": "Umweltschutz",
@@ -5897,7 +6137,9 @@
       "exampleDe": "Umweltschutz ist wichtig für unsere Zukunft.",
       "exampleEl": "Η προστασία του περιβάλλοντος είναι σημαντική για το μέλλον μας.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Klimawandel",
@@ -5907,7 +6149,13 @@
       "exampleDe": "Der Klimawandel betrifft den ganzen Planeten.",
       "exampleEl": "Η κλιματική αλλαγή επηρεάζει ολόκληρο τον πλανήτη.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "globale Erwärmung"
+      ],
+      "altEl": [
+        "υπερθέρμανση του πλανήτη"
+      ]
     },
     {
       "de": "erneuerbare Energie",
@@ -5917,7 +6165,13 @@
       "exampleDe": "Das Land will mehr erneuerbare Energie nutzen.",
       "exampleEl": "Η χώρα θέλει να χρησιμοποιεί περισσότερη ανανεώσιμη ενέργεια.",
       "topic": "nature",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "regenerative Energie"
+      ],
+      "altEl": [
+        "ανανεώσιμες πηγές ενέργειας"
+      ]
     },
     {
       "de": "Geldautomat",
@@ -5927,7 +6181,11 @@
       "exampleDe": "Neben dem Supermarkt gibt es einen Geldautomaten.",
       "exampleEl": "Υπάρχει ένα ΑΤΜ δίπλα στο σούπερ μάρκετ.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "μηχάνημα ανάληψης"
+      ]
     },
     {
       "de": "PIN",
@@ -5937,7 +6195,13 @@
       "exampleDe": "Bitte geben Sie Ihre PIN ein.",
       "exampleEl": "Παρακαλώ πληκτρολογήστε το ΠΙΝ σας.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Geheimzahl"
+      ],
+      "altEl": [
+        "προσωπικός κωδικός"
+      ]
     },
     {
       "de": "Währung",
@@ -5947,7 +6211,9 @@
       "exampleDe": "Was ist die Währung in Mexiko?",
       "exampleEl": "Ποιο είναι το νόμισμα του Μεξικού;",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wechselkurs",
@@ -5957,7 +6223,13 @@
       "exampleDe": "Der Wechselkurs ist bei der Bank besser.",
       "exampleEl": "Η ισοτιμία είναι καλύτερη στην τράπεζα.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Umrechnungskurs"
+      ],
+      "altEl": [
+        "συναλλαγματική ισοτιμία"
+      ]
     },
     {
       "de": "Wechselstube",
@@ -5967,7 +6239,11 @@
       "exampleDe": "Am Flughafen gibt es eine Wechselstube.",
       "exampleEl": "Υπάρχει ένα ανταλλακτήριο συναλλάγματος στο αεροδρόμιο.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "γραφείο συναλλάγματος"
+      ]
     },
     {
       "de": "Überweisung",
@@ -5977,7 +6253,11 @@
       "exampleDe": "Sie können per Überweisung bezahlen.",
       "exampleEl": "Μπορείς να πληρώσεις με τραπεζική μεταφορά.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "έμβασμα"
+      ]
     },
     {
       "de": "überweisen",
@@ -5987,7 +6267,11 @@
       "exampleDe": "Ich muss meiner Schwester Geld überweisen.",
       "exampleEl": "Πρέπει να μεταφέρω χρήματα στην αδελφή μου.",
       "topic": "money",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "στέλνω χρήματα"
+      ]
     },
     {
       "de": "einzahlen",
@@ -5997,7 +6281,11 @@
       "exampleDe": "Ich möchte Geld auf mein Konto einzahlen.",
       "exampleEl": "Θέλω να καταθέσω χρήματα στον λογαριασμό μου.",
       "topic": "money",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "βάζω χρήματα στον λογαριασμό"
+      ]
     },
     {
       "de": "Kontostand",
@@ -6007,7 +6295,9 @@
       "exampleDe": "Kannst du meinen Kontostand prüfen?",
       "exampleEl": "Μπορείς να ελέγξεις το υπόλοιπο του λογαριασμού μου;",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zinssatz",
@@ -6017,7 +6307,9 @@
       "exampleDe": "Der Zinssatz für diesen Kredit ist sehr hoch.",
       "exampleEl": "Το επιτόκιο σε αυτό το δάνειο είναι πολύ υψηλό.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ersparnisse",
@@ -6027,7 +6319,13 @@
       "exampleDe": "Ich halte meine Ersparnisse auf einem eigenen Konto.",
       "exampleEl": "Κρατάω τις οικονομίες μου σε ξεχωριστό λογαριασμό.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Spargeld"
+      ],
+      "altEl": [
+        "αποταμιεύσεις"
+      ]
     },
     {
       "de": "Rate",
@@ -6037,7 +6335,11 @@
       "exampleDe": "Ich zahle das Auto in monatlichen Raten.",
       "exampleEl": "Πληρώνω το αυτοκίνητο με μηνιαίες δόσεις.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Teilzahlung"
+      ],
+      "altEl": []
     },
     {
       "de": "Zahlung",
@@ -6047,7 +6349,9 @@
       "exampleDe": "Wir haben Ihre Zahlung gestern erhalten.",
       "exampleEl": "Λάβαμε την πληρωμή σας χθες.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Onlinebanking",
@@ -6057,7 +6361,13 @@
       "exampleDe": "Ich bezahle meine Rechnungen mit Onlinebanking.",
       "exampleEl": "Χρησιμοποιώ την ηλεκτρονική τραπεζική για να πληρώνω τους λογαριασμούς μου.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Internetbanking"
+      ],
+      "altEl": [
+        "διαδικτυακή τραπεζική"
+      ]
     },
     {
       "de": "IBAN",
@@ -6067,7 +6377,9 @@
       "exampleDe": "Bitte schick mir deine IBAN.",
       "exampleEl": "Στείλε μου, παρακαλώ, τον ΙΒΑΝ σου.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kontoauszug",
@@ -6077,7 +6389,11 @@
       "exampleDe": "Ich brauche einen Kontoauszug für mein Visum.",
       "exampleEl": "Χρειάζομαι ένα αντίγραφο λογαριασμού για τη βίζα μου.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κινήσεις λογαριασμού"
+      ]
     },
     {
       "de": "Steuererklärung",
@@ -6087,7 +6403,9 @@
       "exampleDe": "Ich muss meine Steuererklärung bis April abgeben.",
       "exampleEl": "Πρέπει να υποβάλω τη φορολογική δήλωση μέχρι τον Απρίλιο.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mehrwertsteuer",
@@ -6097,7 +6415,13 @@
       "exampleDe": "Der Preis enthält die Mehrwertsteuer.",
       "exampleEl": "Η τιμή περιλαμβάνει ΦΠΑ.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Umsatzsteuer"
+      ],
+      "altEl": [
+        "φόρος προστιθέμενης αξίας"
+      ]
     },
     {
       "de": "Budget",
@@ -6107,7 +6431,9 @@
       "exampleDe": "Wir haben ein kleines Budget für die Reise.",
       "exampleEl": "Έχουμε έναν μικρό προϋπολογισμό για το ταξίδι.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ausgabe",
@@ -6117,7 +6443,11 @@
       "exampleDe": "Die Miete ist unsere größte Ausgabe.",
       "exampleEl": "Το ενοίκιο είναι το μεγαλύτερο έξοδό μας.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "δαπάνη"
+      ]
     },
     {
       "de": "Gewinn",
@@ -6127,7 +6457,9 @@
       "exampleDe": "Der Laden hat dieses Jahr einen kleinen Gewinn gemacht.",
       "exampleEl": "Το μαγαζί έκανε μικρό κέρδος φέτος.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Investition",
@@ -6137,7 +6469,11 @@
       "exampleDe": "Ein Hauskauf ist eine große Investition.",
       "exampleEl": "Η αγορά σπιτιού είναι μεγάλη επένδυση.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Geldanlage"
+      ],
+      "altEl": []
     },
     {
       "de": "Aktien",
@@ -6147,7 +6483,9 @@
       "exampleDe": "Er hat Aktien eines Technologieunternehmens gekauft.",
       "exampleEl": "Αγόρασε μετοχές σε μια εταιρεία τεχνολογίας.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Inflation",
@@ -6157,7 +6495,11 @@
       "exampleDe": "Die Inflation macht alles teurer.",
       "exampleEl": "Ο πληθωρισμός κάνει τα πάντα πιο ακριβά.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Teuerung"
+      ],
+      "altEl": []
     },
     {
       "de": "Betrug",
@@ -6167,7 +6509,9 @@
       "exampleDe": "Er musste wegen Betrugs ins Gefängnis.",
       "exampleEl": "Πήγε φυλακή για απάτη.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Filiale",
@@ -6177,7 +6521,13 @@
       "exampleDe": "Die nächste Filiale ist in der Hauptstraße.",
       "exampleEl": "Το πλησιέστερο υποκατάστημα τράπεζας είναι στην Κεντρική οδό.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bankfiliale"
+      ],
+      "altEl": [
+        "κατάστημα τράπεζας"
+      ]
     },
     {
       "de": "Euro",
@@ -6187,7 +6537,9 @@
       "exampleDe": "Der Kaffee kostet zwei Euro.",
       "exampleEl": "Ο καφές κοστίζει δύο ευρώ.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dollar",
@@ -6197,7 +6549,9 @@
       "exampleDe": "Das Ticket kostet zehn Dollar.",
       "exampleEl": "Το εισιτήριο κοστίζει δέκα δολάρια.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pfund Sterling",
@@ -6207,7 +6561,13 @@
       "exampleDe": "Eine Tasse Tee kostet zwei Pfund.",
       "exampleEl": "Ένα τσάι κοστίζει δύο λίρες στερλίνες.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Pfund"
+      ],
+      "altEl": [
+        "βρετανική λίρα"
+      ]
     },
     {
       "de": "Rubel",
@@ -6217,7 +6577,9 @@
       "exampleDe": "Das Brot kostet vierzig Rubel.",
       "exampleEl": "Το ψωμί κοστίζει σαράντα ρούβλια.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dinar",
@@ -6227,7 +6589,9 @@
       "exampleDe": "Das Taxi hat fünfhundert Dinar gekostet.",
       "exampleEl": "Το ταξί κόστισε πεντακόσια δηνάρια.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Yen",
@@ -6237,7 +6601,9 @@
       "exampleDe": "Die Fahrkarte kostet tausend Yen.",
       "exampleEl": "Το εισιτήριο κοστίζει χίλια γιεν.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Yuan",
@@ -6247,7 +6613,13 @@
       "exampleDe": "Diese Tasche kostet zweihundert Yuan.",
       "exampleEl": "Αυτή η τσάντα κοστίζει διακόσια γουάν.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Renminbi"
+      ],
+      "altEl": [
+        "ρενμίνμπι"
+      ]
     },
     {
       "de": "Zloty",
@@ -6257,7 +6629,9 @@
       "exampleDe": "Das Mittagessen hat dreißig Zloty gekostet.",
       "exampleEl": "Το γεύμα κόστισε τριάντα ζλότι.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Won",
@@ -6267,7 +6641,9 @@
       "exampleDe": "Die Busfahrkarte kostet tausend Won.",
       "exampleEl": "Το εισιτήριο του λεωφορείου κοστίζει χίλια γουόν.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Lira",
@@ -6277,7 +6653,9 @@
       "exampleDe": "Der Tee kostet zwanzig Lira.",
       "exampleEl": "Το τσάι κοστίζει είκοσι λίρες.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dram",
@@ -6287,7 +6665,9 @@
       "exampleDe": "Das Brot kostet zweihundert Dram.",
       "exampleEl": "Το ψωμί κοστίζει διακόσια ντραμ.",
       "topic": "money",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Einschreiben",
