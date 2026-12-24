@@ -1,0 +1,315 @@
+{
+  "attribution": "Adapted from Ankenning (https://github.com/xenohunter/ankenning), CC BY-SA 4.0.",
+  "entries": [
+    {
+      "de": "Lebenslauf",
+      "article": "der",
+      "plural": "Lebensläufe",
+      "el": "βιογραφικό",
+      "exampleDe": "Ich habe gestern Abend meinen Lebenslauf aktualisiert.",
+      "exampleEl": "Ενημέρωσα το βιογραφικό μου χθες το βράδυ.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "freie Stelle",
+      "article": "die",
+      "plural": "freie Stellen",
+      "el": "κενή θέση",
+      "exampleDe": "Die Firma hat dieses Jahr nur eine freie Stelle.",
+      "exampleEl": "Η εταιρεία έχει δύο κενές θέσεις στο λογιστήριο.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Jobangebot",
+      "article": "das",
+      "plural": "Jobangebote",
+      "el": "πρόταση εργασίας",
+      "exampleDe": "Sie hat das Jobangebot am Montag angenommen.",
+      "exampleEl": "Δέχτηκε την πρόταση εργασίας τη Δευτέρα.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Vollzeit",
+      "article": "",
+      "plural": "",
+      "el": "πλήρους απασχόλησης",
+      "exampleDe": "Sie arbeitet Vollzeit bei der Bank.",
+      "exampleEl": "Έχει δουλειά πλήρους απασχόλησης στην τράπεζα.",
+      "topic": "work",
+      "pos": "adj"
+    },
+    {
+      "de": "Teilzeit",
+      "article": "",
+      "plural": "",
+      "el": "μερικής απασχόλησης",
+      "exampleDe": "Ich arbeite in Teilzeit in einer Buchhandlung.",
+      "exampleEl": "Έχω δουλειά μερικής απασχόλησης σε ένα βιβλιοπωλείο.",
+      "topic": "work",
+      "pos": "adj"
+    },
+    {
+      "de": "Überstunden",
+      "article": "die",
+      "plural": "",
+      "el": "υπερωρία",
+      "exampleDe": "Ich habe gestern zwei Überstunden gemacht.",
+      "exampleEl": "Έκανα χθες δύο ώρες υπερωρία.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Krankschreibung",
+      "article": "die",
+      "plural": "Krankschreibungen",
+      "el": "αναρρωτική άδεια",
+      "exampleDe": "Er hat diese Woche eine Krankschreibung.",
+      "exampleEl": "Είναι σε αναρρωτική άδεια αυτή την εβδομάδα.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Mutterschutz",
+      "article": "der",
+      "plural": "",
+      "el": "άδεια μητρότητας",
+      "exampleDe": "Sie ist bis zum nächsten Frühling im Mutterschutz.",
+      "exampleEl": "Είναι σε άδεια μητρότητας μέχρι την επόμενη άνοιξη.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "kündigen",
+      "article": "",
+      "plural": "",
+      "el": "παραιτούμαι",
+      "exampleDe": "Er beschloss nach dem Streit zu kündigen.",
+      "exampleEl": "Αποφάσισε να παραιτηθεί μετά τον καβγά.",
+      "topic": "work",
+      "pos": "verb"
+    },
+    {
+      "de": "in Rente gehen",
+      "article": "",
+      "plural": "",
+      "el": "συνταξιοδοτούμαι",
+      "exampleDe": "Mein Vater wird nächstes Jahr in Rente gehen.",
+      "exampleEl": "Ο πατέρας μου θα συνταξιοδοτηθεί του χρόνου.",
+      "topic": "work",
+      "pos": "verb"
+    },
+    {
+      "de": "Beförderung",
+      "article": "die",
+      "plural": "Beförderungen",
+      "el": "προαγωγή",
+      "exampleDe": "Er hat nach zwei Jahren eine Beförderung bekommen.",
+      "exampleEl": "Πήρε προαγωγή μετά από δύο χρόνια.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Gehaltserhöhung",
+      "article": "die",
+      "plural": "Gehaltserhöhungen",
+      "el": "αύξηση μισθού",
+      "exampleDe": "Ich habe meinen Chef um eine Gehaltserhöhung gebeten.",
+      "exampleEl": "Ζήτησα από το αφεντικό μου αύξηση μισθού.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Bonus",
+      "article": "der",
+      "plural": "Boni",
+      "el": "μπόνους",
+      "exampleDe": "Wir bekommen alle am Jahresende einen Bonus.",
+      "exampleEl": "Όλοι παίρνουμε μπόνους στο τέλος της χρονιάς.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Qualifikation",
+      "article": "die",
+      "plural": "Qualifikationen",
+      "el": "προσόν",
+      "exampleDe": "Welche Qualifikationen braucht man für diese Stelle?",
+      "exampleEl": "Τι προσόντα χρειάζεται αυτή η δουλειά;",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Personal",
+      "article": "das",
+      "plural": "",
+      "el": "προσωπικό",
+      "exampleDe": "Das Personal in diesem Restaurant ist sehr freundlich.",
+      "exampleEl": "Το προσωπικό αυτού του εστιατορίου είναι πολύ φιλικό.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Abteilung",
+      "article": "die",
+      "plural": "Abteilungen",
+      "el": "τμήμα",
+      "exampleDe": "Sie arbeitet in der Abteilung für Marketing.",
+      "exampleEl": "Δουλεύει στο τμήμα μάρκετινγκ.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Arbeitsplatz",
+      "article": "der",
+      "plural": "Arbeitsplätze",
+      "el": "χώρος εργασίας",
+      "exampleDe": "Sicherheit ist an jedem Arbeitsplatz wichtig.",
+      "exampleEl": "Η ασφάλεια είναι σημαντική σε κάθε χώρο εργασίας.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Präsentation",
+      "article": "die",
+      "plural": "Präsentationen",
+      "el": "παρουσίαση",
+      "exampleDe": "Ich muss morgen eine Präsentation halten.",
+      "exampleEl": "Πρέπει να κάνω μια παρουσίαση αύριο.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Bericht",
+      "article": "der",
+      "plural": "Berichte",
+      "el": "αναφορά",
+      "exampleDe": "Ich muss diesen Bericht bis Freitag fertigstellen.",
+      "exampleEl": "Πρέπει να τελειώσω αυτή την αναφορά μέχρι την Παρασκευή.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Konferenz",
+      "article": "die",
+      "plural": "Konferenzen",
+      "el": "συνέδριο",
+      "exampleDe": "Sie nimmt an einer Konferenz in Chicago teil.",
+      "exampleEl": "Παρακολουθεί ένα συνέδριο στο Σικάγο.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Geschäftsreise",
+      "article": "die",
+      "plural": "Geschäftsreisen",
+      "el": "επαγγελματικό ταξίδι",
+      "exampleDe": "Er ist diese Woche auf Geschäftsreise.",
+      "exampleEl": "Είναι σε επαγγελματικό ταξίδι αυτή την εβδομάδα.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Auftraggeber",
+      "article": "der",
+      "plural": "Auftraggeber",
+      "el": "πελάτης",
+      "exampleDe": "Um zehn habe ich einen Termin mit einem Auftraggeber.",
+      "exampleEl": "Έχω συνάντηση με έναν πελάτη στις δέκα.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Gewerkschaft",
+      "article": "die",
+      "plural": "Gewerkschaften",
+      "el": "συνδικάτο",
+      "exampleDe": "Er ist Mitglied in einer Gewerkschaft.",
+      "exampleEl": "Είναι μέλος ενός συνδικάτου.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Streik",
+      "article": "der",
+      "plural": "Streiks",
+      "el": "απεργία",
+      "exampleDe": "Die Busfahrer sind heute im Streik.",
+      "exampleEl": "Οι οδηγοί των λεωφορείων κάνουν απεργία σήμερα.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Arbeitslosigkeit",
+      "article": "die",
+      "plural": "",
+      "el": "ανεργία",
+      "exampleDe": "In dieser Region ist die Arbeitslosigkeit hoch.",
+      "exampleEl": "Η ανεργία είναι υψηλή σε αυτή την περιοχή.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Jobcenter",
+      "article": "das",
+      "plural": "Jobcenter",
+      "el": "γραφείο απασχόλησης",
+      "exampleDe": "Ich war im Jobcenter, um Arbeit zu suchen.",
+      "exampleEl": "Πήγα στο γραφείο απασχόλησης για να ψάξω δουλειά.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Freiberufler",
+      "article": "der",
+      "plural": "Freiberufler",
+      "el": "ελεύθερος επαγγελματίας",
+      "exampleDe": "Sie arbeitet als Freiberuflerin für mehrere Zeitschriften.",
+      "exampleEl": "Δουλεύει ως ελεύθερη επαγγελματίας για αρκετά περιοδικά.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "selbstständig",
+      "article": "",
+      "plural": "",
+      "el": "αυτοαπασχολούμενος",
+      "exampleDe": "Meine Schwester ist selbstständig.",
+      "exampleEl": "Η αδελφή μου είναι αυτοαπασχολούμενη.",
+      "topic": "work",
+      "pos": "adj"
+    },
+    {
+      "de": "Unternehmer",
+      "article": "der",
+      "plural": "Unternehmer",
+      "el": "επιχειρηματίας",
+      "exampleDe": "Sie ist eine junge Unternehmerin mit drei Läden.",
+      "exampleEl": "Είναι μια νέα επιχειρηματίας με τρία καταστήματα.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Praktikant",
+      "article": "der",
+      "plural": "Praktikanten",
+      "el": "ασκούμενος",
+      "exampleDe": "Er arbeitet als Praktikant in einer Anwaltskanzlei.",
+      "exampleEl": "Δουλεύει ως ασκούμενος σε ένα δικηγορικό γραφείο.",
+      "topic": "work",
+      "pos": "noun"
+    },
+    {
+      "de": "Homeoffice",
+      "article": "das",
+      "plural": "",
+      "el": "τηλεργασία",
+      "exampleDe": "Das Homeoffice spart mir zwei Stunden Pendeln.",
+      "exampleEl": "Η τηλεργασία μου γλιτώνει δύο ώρες μετακίνησης.",
+      "topic": "work",
+      "pos": "noun"
+    }
+  ]
+}
