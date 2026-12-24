@@ -75,3 +75,13 @@ References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griech
 | Everyday B1 | Abteilung (die), plural Abteilungen | τμήμα | PONS lists *Abteilung* as feminine, plural *-en*, with *τμήμα* for a company/clinic department. | Keep translation and noun metadata. |
 | Everyday B1 | Zähler (der) | μετρητής | PONS lists *Zähler* as masculine; instrument sense = *μετρητής*. | Keep translation; no plural marker in PONS entry. |
 | Everyday B1 | Garten (der), plural Gärten | αυλή | PONS lists *Garten* as masculine, plural *Gärten*, with *κήπος* (also *περιβόλι*). | Corrected primary gloss and example translation from courtyard/yard to garden. |
+
+## Household vocabulary checks (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Heizgerät (das), plural Heizgeräte | PONS: neuter, plural *-e*; *θερμάστρα*, *σόμπα*. | Keep *θερμάστρα*; noun metadata matches. |
+| Everyday B1 | Heizkörper (der), no plural marker in PONS | PONS: masculine; *σώμα (του καλοριφέρ)*. | Keep colloquial *καλοριφέρ* and add *σώμα καλοριφέρ*. |
+| Everyday B1 | Glühbirne (die), plural Glühbirnen | PONS: feminine, plural *-n*; *λάμπα*, *γλόμπος*, *λαμπτήρας*. | Keep *λαμπτήρας* and add common alternatives. |
+| Everyday B1 | Verlängerungskabel (das), plural Verlängerungskabel | PONS identifies it as neuter and gives *καλώδιο επέκτασης*; also lists *μπαλαντέζα*. | Keep colloquial *μπαλαντέζα* and add the transparent equivalent. |
+| Everyday B1 | Wasserhahn (der), plural Wasserhähne | PONS: masculine, plural *-hähne*; *βρύση*. | Keep translation and noun metadata. |
