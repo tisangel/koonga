@@ -565,13 +565,15 @@
       "de": "Garten",
       "article": "der",
       "plural": "Gärten",
-      "el": "αυλή",
+      "el": "κήπος",
       "exampleDe": "Die Kinder spielen im Garten.",
-      "exampleEl": "Τα παιδιά παίζουν στην αυλή.",
+      "exampleEl": "Τα παιδιά παίζουν στον κήπο.",
       "topic": "housing",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "περιβόλι"
+      ]
     },
     {
       "de": "Hypothek",
