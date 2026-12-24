@@ -6860,6 +6860,486 @@
       "exampleEl": "Το μαγείρεμα είναι το αγαπημένο μου χόμπι.",
       "topic": "cooking",
       "pos": "noun"
+    },
+    {
+      "de": "Visum",
+      "article": "das",
+      "plural": "Visa",
+      "el": "βίζα",
+      "exampleDe": "Man braucht ein Visum, um in das Land einzureisen.",
+      "exampleEl": "Χρειάζεσαι βίζα για να μπεις στη χώρα.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Aufenthaltstitel",
+      "article": "der",
+      "plural": "Aufenthaltstitel",
+      "el": "άδεια διαμονής",
+      "exampleDe": "Er hat einen Aufenthaltstitel für zwei Jahre.",
+      "exampleEl": "Έχει άδεια διαμονής για δύο χρόνια.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Niederlassungserlaubnis",
+      "article": "die",
+      "plural": "Niederlassungserlaubnisse",
+      "el": "μόνιμη διαμονή",
+      "exampleDe": "Nach fünf Jahren kannst du die Niederlassungserlaubnis beantragen.",
+      "exampleEl": "Μετά από πέντε χρόνια μπορείς να κάνεις αίτηση για μόνιμη διαμονή.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "befristete Aufenthaltserlaubnis",
+      "article": "die",
+      "plural": "befristete Aufenthaltserlaubnisse",
+      "el": "προσωρινή διαμονή",
+      "exampleDe": "Sie hat eine befristete Aufenthaltserlaubnis, solange sie hier studiert.",
+      "exampleEl": "Έχει προσωρινή διαμονή όσο σπουδάζει εδώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Arbeitserlaubnis",
+      "article": "die",
+      "plural": "Arbeitserlaubnisse",
+      "el": "άδεια εργασίας",
+      "exampleDe": "Ohne Arbeitserlaubnis kannst du die Stelle nicht antreten.",
+      "exampleEl": "Δεν μπορείς να ξεκινήσεις τη δουλειά χωρίς άδεια εργασίας.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Staatsbürgerschaft",
+      "article": "die",
+      "plural": "Staatsbürgerschaften",
+      "el": "ιθαγένεια",
+      "exampleDe": "Sie hat die kanadische Staatsbürgerschaft.",
+      "exampleEl": "Έχει καναδική ιθαγένεια.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Einbürgerung",
+      "article": "die",
+      "plural": "Einbürgerungen",
+      "el": "πολιτογράφηση",
+      "exampleDe": "Die Einbürgerung dauert meist mehrere Jahre.",
+      "exampleEl": "Η πολιτογράφηση συνήθως διαρκεί αρκετά χρόνια.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Einwanderung",
+      "article": "die",
+      "plural": "Einwanderungen",
+      "el": "μετανάστευση",
+      "exampleDe": "Die Einwanderung in dieses Land hat zugenommen.",
+      "exampleEl": "Η μετανάστευση προς αυτή τη χώρα έχει αυξηθεί.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Einwanderungsbehörde",
+      "article": "die",
+      "plural": "Einwanderungsbehörden",
+      "el": "υπηρεσία μετανάστευσης",
+      "exampleDe": "Wir haben um neun Uhr einen Termin bei der Einwanderungsbehörde.",
+      "exampleEl": "Έχουμε ραντεβού στην υπηρεσία μετανάστευσης στις εννιά.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Konsulat",
+      "article": "das",
+      "plural": "Konsulate",
+      "el": "προξενείο",
+      "exampleDe": "Das Konsulat liegt in der Innenstadt, in der Nähe des Parks.",
+      "exampleEl": "Το προξενείο είναι στο κέντρο, κοντά στο πάρκο.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Antrag",
+      "article": "der",
+      "plural": "Anträge",
+      "el": "αίτηση",
+      "exampleDe": "Bitte füllen Sie diesen Antrag sorgfältig aus.",
+      "exampleEl": "Συμπλήρωσε προσεκτικά αυτή την αίτηση, παρακαλώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Unterschrift",
+      "article": "die",
+      "plural": "Unterschriften",
+      "el": "υπογραφή",
+      "exampleDe": "Bitte setzen Sie Ihre Unterschrift unten hin.",
+      "exampleEl": "Βάλε την υπογραφή σου στο κάτω μέρος, παρακαλώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Stempel",
+      "article": "der",
+      "plural": "Stempel",
+      "el": "σφραγίδα",
+      "exampleDe": "Der Sachbearbeiter hat einen Stempel auf die Seite gesetzt.",
+      "exampleEl": "Ο υπάλληλος έβαλε σφραγίδα στη σελίδα.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Originaldokument",
+      "article": "das",
+      "plural": "Originaldokumente",
+      "el": "πρωτότυπο έγγραφο",
+      "exampleDe": "Bitte bringen Sie das Originaldokument mit, keine Kopie.",
+      "exampleEl": "Φέρτε το πρωτότυπο έγγραφο, όχι αντίγραφο, παρακαλώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "beglaubigte Kopie",
+      "article": "die",
+      "plural": "beglaubigte Kopien",
+      "el": "επικυρωμένο αντίγραφο",
+      "exampleDe": "Ich brauche eine beglaubigte Kopie meines Diploms.",
+      "exampleEl": "Χρειάζομαι ένα επικυρωμένο αντίγραφο του πτυχίου μου.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "vereidigter Übersetzer",
+      "article": "der",
+      "plural": "vereidigte Übersetzer",
+      "el": "ορκωτός μεταφραστής",
+      "exampleDe": "Die Botschaft akzeptiert nur Papiere von einem vereidigten Übersetzer.",
+      "exampleEl": "Η πρεσβεία δέχεται μόνο έγγραφα από ορκωτό μεταφραστή.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Notar",
+      "article": "der",
+      "plural": "Notare",
+      "el": "συμβολαιογράφος",
+      "exampleDe": "Wir haben den Vertrag vor einem Notar unterschrieben.",
+      "exampleEl": "Υπογράψαμε το συμβόλαιο μπροστά σε συμβολαιογράφο.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Apostille",
+      "article": "die",
+      "plural": "Apostillen",
+      "el": "σφραγίδα της Χάγης",
+      "exampleDe": "Dieses Dokument braucht eine Apostille, bevor wir es im Ausland verwenden können.",
+      "exampleEl": "Αυτό το έγγραφο χρειάζεται σφραγίδα της Χάγης πριν το χρησιμοποιήσουμε στο εξωτερικό.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Legalisation",
+      "article": "die",
+      "plural": "Legalisationen",
+      "el": "νομιμοποίηση",
+      "exampleDe": "Die Legalisation ausländischer Dokumente kann Wochen dauern.",
+      "exampleEl": "Η νομιμοποίηση ξένων εγγράφων μπορεί να πάρει εβδομάδες.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Geburtsurkunde",
+      "article": "die",
+      "plural": "Geburtsurkunden",
+      "el": "πιστοποιητικό γέννησης",
+      "exampleDe": "Bitte bringen Sie Ihre Geburtsurkunde mit.",
+      "exampleEl": "Φέρτε το πιστοποιητικό γέννησης σας, παρακαλώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Heiratsurkunde",
+      "article": "die",
+      "plural": "Heiratsurkunden",
+      "el": "πιστοποιητικό γάμου",
+      "exampleDe": "Wir brauchen eine Kopie Ihrer Heiratsurkunde.",
+      "exampleEl": "Χρειαζόμαστε αντίγραφο του πιστοποιητικού γάμου σας.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Führungszeugnis",
+      "article": "das",
+      "plural": "Führungszeugnisse",
+      "el": "πιστοποιητικό ποινικού μητρώου",
+      "exampleDe": "Ich habe bei der Polizei ein Führungszeugnis beantragt.",
+      "exampleEl": "Ζήτησα από την αστυνομία πιστοποιητικό ποινικού μητρώου.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Krankenversicherung",
+      "article": "die",
+      "plural": "Krankenversicherungen",
+      "el": "ασφάλιση υγείας",
+      "exampleDe": "Hast du eine Krankenversicherung?",
+      "exampleEl": "Έχεις ασφάλιση υγείας;",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Wohnsitznachweis",
+      "article": "der",
+      "plural": "Wohnsitznachweise",
+      "el": "αποδεικτικό διεύθυνσης",
+      "exampleDe": "Ein Kontoauszug kann als Wohnsitznachweis dienen.",
+      "exampleEl": "Μια κίνηση τραπεζικού λογαριασμού μπορεί να είναι αποδεικτικό διεύθυνσης.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Einkommensnachweis",
+      "article": "der",
+      "plural": "Einkommensnachweise",
+      "el": "αποδεικτικό εισοδήματος",
+      "exampleDe": "Der Vermieter hat einen Einkommensnachweis verlangt.",
+      "exampleEl": "Ο ιδιοκτήτης ζήτησε αποδεικτικό εισοδήματος.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Passfoto",
+      "article": "das",
+      "plural": "Passfotos",
+      "el": "φωτογραφία διαβατηρίου",
+      "exampleDe": "Ich brauche ein neues Passfoto.",
+      "exampleEl": "Χρειάζομαι μια νέα φωτογραφία διαβατηρίου.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Fingerabdruck",
+      "article": "der",
+      "plural": "Fingerabdrücke",
+      "el": "δακτυλικά αποτυπώματα",
+      "exampleDe": "Im Amt haben sie meine Fingerabdrücke genommen.",
+      "exampleEl": "Πήραν τα δακτυλικά αποτυπώματά μου στην υπηρεσία.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Gebühr",
+      "article": "die",
+      "plural": "Gebühren",
+      "el": "τέλος",
+      "exampleDe": "Die Gebühr beträgt fünfzig Euro.",
+      "exampleEl": "Το τέλος είναι πενήντα ευρώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Verlängerung",
+      "article": "die",
+      "plural": "Verlängerungen",
+      "el": "παράταση",
+      "exampleDe": "Ich habe eine Verlängerung meines Visums beantragt.",
+      "exampleEl": "Έκανα αίτηση για παράταση της βίζας μου.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "verlängern",
+      "article": "",
+      "plural": "",
+      "el": "ανανεώνω",
+      "exampleDe": "Ich muss dieses Jahr meinen Pass erneuern.",
+      "exampleEl": "Πρέπει να ανανεώσω το διαβατήριό μου φέτος.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "ablaufen",
+      "article": "",
+      "plural": "",
+      "el": "λήγω",
+      "exampleDe": "Ich weiß, dass mein Pass im Juni abläuft.",
+      "exampleEl": "Το διαβατήριό μου θα λήξει τον Ιούνιο.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "gültig",
+      "article": "",
+      "plural": "",
+      "el": "έγκυρος",
+      "exampleDe": "Dein Pass muss noch sechs Monate gültig sein.",
+      "exampleEl": "Το διαβατήριό σου πρέπει να είναι έγκυρο για έξι μήνες.",
+      "topic": "residence",
+      "pos": "adj"
+    },
+    {
+      "de": "ungültig",
+      "article": "",
+      "plural": "",
+      "el": "άκυρος",
+      "exampleDe": "Ohne Unterschrift ist das Formular ungültig.",
+      "exampleEl": "Το έντυπο είναι άκυρο χωρίς υπογραφή.",
+      "topic": "residence",
+      "pos": "adj"
+    },
+    {
+      "de": "genehmigen",
+      "article": "",
+      "plural": "",
+      "el": "εγκρίνω",
+      "exampleDe": "Das Amt wird Ihren Antrag bald genehmigen.",
+      "exampleEl": "Η υπηρεσία θα εγκρίνει σύντομα το αίτημά σου.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "ablehnen",
+      "article": "",
+      "plural": "",
+      "el": "απορρίπτω",
+      "exampleDe": "Sie könnten Ihren Antrag ablehnen.",
+      "exampleEl": "Μπορεί να απορρίψουν την αίτησή σου.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "Widerspruch einlegen",
+      "article": "",
+      "plural": "",
+      "el": "προσφεύγω",
+      "exampleDe": "Du kannst innerhalb von dreißig Tagen Widerspruch einlegen.",
+      "exampleEl": "Μπορείς να προσφύγεις κατά της απόφασης εντός τριάντα ημερών.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "Ministerium",
+      "article": "das",
+      "plural": "Ministerien",
+      "el": "υπουργείο",
+      "exampleDe": "Das Ministerium hat heute neue Regeln veröffentlicht.",
+      "exampleEl": "Το υπουργείο δημοσίευσε σήμερα νέους κανόνες.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Gemeinde",
+      "article": "die",
+      "plural": "Gemeinden",
+      "el": "δήμος",
+      "exampleDe": "Die Gemeinde erhebt die örtlichen Steuern.",
+      "exampleEl": "Ο δήμος εισπράττει τους τοπικούς φόρους.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Wohnsitzanmeldung",
+      "article": "die",
+      "plural": "Wohnsitzanmeldungen",
+      "el": "δήλωση διεύθυνσης",
+      "exampleDe": "Die Wohnsitzanmeldung ist innerhalb von zwei Wochen Pflicht.",
+      "exampleEl": "Η δήλωση διεύθυνσης απαιτείται εντός δύο εβδομάδων.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "den Wohnsitz anmelden",
+      "article": "",
+      "plural": "",
+      "el": "δηλώνω διεύθυνση",
+      "exampleDe": "Du musst innerhalb einer Woche deinen Wohnsitz anmelden.",
+      "exampleEl": "Πρέπει να δηλώσεις διεύθυνση μέσα σε μία εβδομάδα.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "sich abmelden",
+      "article": "",
+      "plural": "",
+      "el": "διαγράφομαι",
+      "exampleDe": "Vergiss nicht, dich vor der Ausreise abzumelden.",
+      "exampleEl": "Μην ξεχάσεις να διαγραφείς πριν φύγεις από τη χώρα.",
+      "topic": "residence",
+      "pos": "verb"
+    },
+    {
+      "de": "Steuernummer",
+      "article": "die",
+      "plural": "Steuernummern",
+      "el": "ΑΦΜ",
+      "exampleDe": "Ich brauche eine Steuernummer, um mit der Arbeit anzufangen.",
+      "exampleEl": "Χρειάζομαι ΑΦΜ για να ξεκινήσω δουλειά.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Personenkennzahl",
+      "article": "die",
+      "plural": "Personenkennzahlen",
+      "el": "αριθμός ταυτότητας",
+      "exampleDe": "Jeder Bürger hat eine Personenkennzahl.",
+      "exampleEl": "Κάθε πολίτης έχει αριθμό ταυτότητας.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Aufenthaltskarte",
+      "article": "die",
+      "plural": "Aufenthaltskarten",
+      "el": "δελτίο διαμονής",
+      "exampleDe": "Bitte zeigen Sie Ihre Aufenthaltskarte.",
+      "exampleEl": "Δείξτε το δελτίο διαμονής σας, παρακαλώ.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Abschiebung",
+      "article": "die",
+      "plural": "Abschiebungen",
+      "el": "απέλαση",
+      "exampleDe": "Ihm droht die Abschiebung, wenn er bleibt.",
+      "exampleEl": "Αντιμετωπίζει απέλαση αν μείνει.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Asyl",
+      "article": "das",
+      "plural": "",
+      "el": "άσυλο",
+      "exampleDe": "Sie hat Asyl beantragt, nachdem der Krieg begonnen hatte.",
+      "exampleEl": "Έκανε αίτηση για άσυλο όταν ξεκίνησε ο πόλεμος.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Flüchtling",
+      "article": "der",
+      "plural": "Flüchtlinge",
+      "el": "πρόσφυγας",
+      "exampleDe": "Die Familie kam als Flüchtlinge in dieses Land.",
+      "exampleEl": "Η οικογένεια ήρθε σε αυτή τη χώρα ως πρόσφυγες.",
+      "topic": "residence",
+      "pos": "noun"
+    },
+    {
+      "de": "Familiennachzug",
+      "article": "der",
+      "plural": "",
+      "el": "οικογενειακή επανένωση",
+      "exampleDe": "Der Familiennachzug erlaubt es Ehepartnern, zusammen zu leben.",
+      "exampleEl": "Η οικογενειακή επανένωση επιτρέπει σε συζύγους να ζουν μαζί.",
+      "topic": "residence",
+      "pos": "noun"
     }
   ]
 }
