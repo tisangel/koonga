@@ -53,3 +53,14 @@ Continue through all 1,000 core headwords and all 1,000 B1 headwords. Update a c
 ## Audit coverage
 
 The checks above are individually inspected PONS entries. They do **not** constitute a completed audit of all 2,000 cards. Search-engine results are not a substitute for opening and checking each individual headword, and unreturned results are not counted as checked.
+
+
+## Further individually inspected entries (24 December 2026)
+
+| Deck | German headword | Current Greek | PONS check | Decision |
+|---|---|---|---|---|
+| Everyday B1 | Mutterschutz (der) | προστασία μητρότητας | PONS lists *Mutterschutz* as *προστασία μητρότητας* and separately *Mutterschutzurlaub* as *άδεια μητρότητας*. | Changed primary gloss to the general term; retained leave translation as an alternative. |
+| Everyday B1 | Konferenz (die), plural Konferenzen | συνέδριο | PONS lists *(συν)διάσκεψη*. | Kept the useful existing equivalent and added PONS equivalents as accepted alternatives. |
+| Everyday B1 | Arbeitsplatz (der), plural Arbeitsplätze | χώρος εργασίας | PONS distinguishes *χώρος εργασίας* (workplace/site) and *θέση εργασίας* (job position). | Kept current site/workplace sense; added *θέση εργασίας* as an accepted alternative. |
+
+References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griechisch/Mutterschutz); [PONS: Konferenz](https://de.pons.com/übersetzung/deutsch-griechisch/Konferenz); [PONS: Arbeitsplatz](https://de.pons.com/übersetzung/deutsch-griechisch/Arbeitsplätze).
