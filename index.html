@@ -243,6 +243,12 @@ function updateStudyProgress(){
 function applyScore(c,result,deckId){
  if(result==='alternative')return;
  if(result==='wrong')c.everWrong=true;
+ // Keep the app-wide legacy total in sync, while maintaining a separate state per deck.
+ data.score=data.score||{correct:0,wrong:0};
+ if(!c.scoreState||c.scoreState==='new'){if(result==='correct'){data.score.correct++;c.scoreState='correct'}else{data.score.wrong++;c.scoreState='wrong_pending';c.pendingCorrects=0}}
+ else if(c.scoreState==='correct'&&result==='wrong'){data.score.correct=Math.max(0,data.score.correct-1);c.scoreState='lost'}
+ else if(c.scoreState==='wrong_pending'&&result==='correct'){c.pendingCorrects=(c.pendingCorrects||0)+1;if(c.pendingCorrects>=2){data.score.wrong=Math.max(0,data.score.wrong-1);data.score.correct++;c.scoreState='correct';c.pendingCorrects=0}}
+ else if(c.scoreState==='lost'&&result==='correct'){data.score.correct++;c.scoreState='correct'}
  c.deckScoreStates=c.deckScoreStates||{};
  let state=c.deckScoreStates[deckId];
  if(!state){state={state:c.scoreState||'new',pendingCorrects:c.pendingCorrects||0};c.deckScoreStates[deckId]=state}
