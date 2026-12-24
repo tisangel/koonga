@@ -1952,7 +1952,7 @@
       "de": "Schnupfen",
       "article": "der",
       "plural": "",
-      "el": "καταρροή",
+      "el": "συνάχι",
       "exampleDe": "Das Baby ist erkältet und hat Schnupfen.",
       "exampleEl": "Το μωρό έχει κρυολόγημα και καταρροή.",
       "topic": "health",
@@ -1960,7 +1960,9 @@
       "altDe": [
         "laufende Nase"
       ],
-      "altEl": []
+      "altEl": [
+        "καταρροή"
+      ]
     },
     {
       "de": "niesen",
@@ -2216,7 +2218,8 @@
         "Hypertonie"
       ],
       "altEl": [
-        "υπέρταση"
+        "υπέρταση",
+        "υψηλή πίεση αίματος"
       ]
     },
     {
@@ -2583,7 +2586,11 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "χανζαπλάστ",
+        "τραυμαπλάστ",
+        "έμπλαστρο"
+      ]
     },
     {
       "de": "Thermometer",
@@ -2699,7 +2706,8 @@
         "Vorsorgeuntersuchung"
       ],
       "altEl": [
-        "τσεκάπ"
+        "τσεκάπ",
+        "τσεκ-απ"
       ]
     },
     {
@@ -3237,7 +3245,9 @@
       "altDe": [
         "Motorroller"
       ],
-      "altEl": []
+      "altEl": [
+        "βέσπα"
+      ]
     },
     {
       "de": "trampen",
