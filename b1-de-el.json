@@ -66,7 +66,7 @@
       "altEl": []
     },
     {
-      "de": "Überstunden",
+      "de": "Überstunde",
       "article": "die",
       "plural": "Überstunden",
       "el": "υπερωρία",
@@ -81,13 +81,15 @@
       "de": "Krankschreibung",
       "article": "die",
       "plural": "Krankschreibungen",
-      "el": "αναρρωτική άδεια",
+      "el": "πιστοποιητικό ασθενείας",
       "exampleDe": "Er hat diese Woche eine Krankschreibung.",
       "exampleEl": "Είναι σε αναρρωτική άδεια αυτή την εβδομάδα.",
       "topic": "work",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "αναρρωτική άδεια"
+      ]
     },
     {
       "de": "Mutterschutz",
