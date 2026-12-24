@@ -1604,7 +1604,9 @@
       "exampleDe": "Er wischte sich den Schweiß von der Stirn.",
       "exampleEl": "Σκούπισε τον ιδρώτα από το μέτωπό του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Augenbraue",
@@ -1614,7 +1616,11 @@
       "exampleDe": "Sie zog eine Augenbraue hoch und lächelte.",
       "exampleEl": "Σήκωσε το ένα φρύδι και χαμογέλασε.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Braue"
+      ],
+      "altEl": []
     },
     {
       "de": "Wange",
@@ -1624,7 +1630,11 @@
       "exampleDe": "Sie küsste ihre Großmutter auf die Wange.",
       "exampleEl": "Φίλησε τη γιαγιά της στο μάγουλο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Backe"
+      ],
+      "altEl": []
     },
     {
       "de": "Kinn",
@@ -1634,7 +1644,9 @@
       "exampleDe": "Er stützte sein Kinn auf die Hand.",
       "exampleEl": "Ακούμπησε το πηγούνι του στο χέρι του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rachen",
@@ -1644,7 +1656,11 @@
       "exampleDe": "Beim Schlucken tut mir der Rachen weh.",
       "exampleEl": "Πονάει ο λαιμός μου όταν καταπίνω.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kehle"
+      ],
+      "altEl": []
     },
     {
       "de": "Handgelenk",
@@ -1654,7 +1670,9 @@
       "exampleDe": "Sie trägt eine silberne Uhr am Handgelenk.",
       "exampleEl": "Φοράει ένα ασημένιο ρολόι στον καρπό της.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Handfläche",
@@ -1664,7 +1682,11 @@
       "exampleDe": "Er hielt die Münze in der Handfläche.",
       "exampleEl": "Κρατούσε το νόμισμα στην παλάμη του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Handteller"
+      ],
+      "altEl": []
     },
     {
       "de": "Daumen",
@@ -1674,7 +1696,9 @@
       "exampleDe": "Das Baby lutscht an seinem Daumen.",
       "exampleEl": "Το μωρό πιπιλάει τον αντίχειρα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zeh",
@@ -1684,7 +1708,11 @@
       "exampleDe": "Ich habe mir den Zeh an der Tür gestoßen.",
       "exampleEl": "Χτύπησα το δάχτυλο του ποδιού μου στην πόρτα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zehe"
+      ],
+      "altEl": []
     },
     {
       "de": "Nagel",
@@ -1694,7 +1722,11 @@
       "exampleDe": "Sie hat sich die Nägel rot lackiert.",
       "exampleEl": "Έβαψε τα νύχια της κόκκινα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fingernagel"
+      ],
+      "altEl": []
     },
     {
       "de": "Knöchel",
@@ -1704,7 +1736,9 @@
       "exampleDe": "Sie hat sich beim Laufen den Knöchel verdreht.",
       "exampleEl": "Στραμπούλιξε τον αστράγαλό της ενώ έτρεχε.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ferse",
@@ -1714,7 +1748,9 @@
       "exampleDe": "Ich habe eine Blase an der Ferse.",
       "exampleEl": "Έχω μια φουσκάλα στη φτέρνα μου.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Hüfte",
@@ -1724,7 +1760,11 @@
       "exampleDe": "Mein Großvater hatte eine Operation an der Hüfte.",
       "exampleEl": "Ο παππούς μου έκανε εγχείρηση στο ισχίο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ισχίο"
+      ]
     },
     {
       "de": "Taille",
@@ -1734,7 +1774,9 @@
       "exampleDe": "Der Gürtel sitzt eng um ihre Taille.",
       "exampleEl": "Η ζώνη σφίγγει τη μέση της.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gesäß",
@@ -1744,7 +1786,11 @@
       "exampleDe": "Das Baby hat einen Ausschlag am Gesäß.",
       "exampleEl": "Το μωρό έχει ερεθισμό στον πισινό του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Po"
+      ],
+      "altEl": []
     },
     {
       "de": "Lunge",
@@ -1754,7 +1800,11 @@
       "exampleDe": "Rauchen kann deine Lunge schädigen.",
       "exampleEl": "Το κάπνισμα μπορεί να βλάψει τους πνεύμονες.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "πνευμόνι"
+      ]
     },
     {
       "de": "Leber",
@@ -1764,7 +1814,11 @@
       "exampleDe": "Die Leber reinigt das Blut.",
       "exampleEl": "Το συκώτι καθαρίζει το αίμα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ήπαρ"
+      ]
     },
     {
       "de": "Niere",
@@ -1774,7 +1828,9 @@
       "exampleDe": "Sie hat ihrem Bruder eine Niere gespendet.",
       "exampleEl": "Δώρισε ένα νεφρό στον αδελφό της.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Gelenk",
@@ -1784,7 +1840,9 @@
       "exampleDe": "Das Knie ist das größte Gelenk im Körper.",
       "exampleEl": "Το γόνατο είναι η μεγαλύτερη άρθρωση του σώματος.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wirbelsäule",
@@ -1794,7 +1852,13 @@
       "exampleDe": "Sie hat sich bei einem Autounfall die Wirbelsäule verletzt.",
       "exampleEl": "Τραυμάτισε τη σπονδυλική στήλη της σε τροχαίο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Rückgrat"
+      ],
+      "altEl": [
+        "ραχοκοκαλιά"
+      ]
     },
     {
       "de": "Zahnschmerzen",
@@ -1804,7 +1868,11 @@
       "exampleDe": "Wegen meiner Zahnschmerzen konnte ich nicht schlafen.",
       "exampleEl": "Δεν μπορούσα να κοιμηθώ από τον πονόδοντο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zahnweh"
+      ],
+      "altEl": []
     },
     {
       "de": "Bauchschmerzen",
@@ -1814,7 +1882,14 @@
       "exampleDe": "Ich habe Bauchschmerzen, weil ich zu viel gegessen habe.",
       "exampleEl": "Έχω στομαχόπονο επειδή έφαγα πολύ.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Magenschmerzen",
+        "Bauchweh"
+      ],
+      "altEl": [
+        "πόνος στο στομάχι"
+      ]
     },
     {
       "de": "Halsschmerzen",
@@ -1824,7 +1899,11 @@
       "exampleDe": "Ich habe Halsschmerzen und Husten.",
       "exampleEl": "Έχω πονόλαιμο και βήχα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Halsweh"
+      ],
+      "altEl": []
     },
     {
       "de": "Schnupfen",
@@ -1834,7 +1913,11 @@
       "exampleDe": "Das Baby ist erkältet und hat Schnupfen.",
       "exampleEl": "Το μωρό έχει κρυολόγημα και καταρροή.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "laufende Nase"
+      ],
+      "altEl": []
     },
     {
       "de": "niesen",
@@ -1844,7 +1927,9 @@
       "exampleDe": "Der Pollen lässt mich den ganzen Frühling lang niesen.",
       "exampleEl": "Η γύρη με κάνει να φτερνίζομαι όλη την άνοιξη.",
       "topic": "health",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Übelkeit",
@@ -1854,7 +1939,9 @@
       "exampleDe": "Der Geruch von Fisch verursacht mir Übelkeit.",
       "exampleEl": "Η μυρωδιά του ψαριού μου προκαλεί ναυτία.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "sich übergeben",
@@ -1864,7 +1951,13 @@
       "exampleDe": "Das Baby hat sich nach dem Trinken der Milch übergeben.",
       "exampleEl": "Το μωρό ξέρασε αφού ήπιε το γάλα του.",
       "topic": "health",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "erbrechen"
+      ],
+      "altEl": [
+        "κάνω εμετό"
+      ]
     },
     {
       "de": "Durchfall",
@@ -1874,7 +1967,9 @@
       "exampleDe": "Nach dem verdorbenen Essen hatte er Durchfall.",
       "exampleEl": "Έπαθε διάρροια αφού έφαγε χαλασμένο φαγητό.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Verstopfung",
@@ -1884,7 +1979,9 @@
       "exampleDe": "Ballaststoffe können Verstopfung vorbeugen.",
       "exampleEl": "Οι φυτικές ίνες βοηθούν να αποφύγεις τη δυσκοιλιότητα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "schwindelig",
@@ -1894,7 +1991,9 @@
       "exampleDe": "Mir wurde schwindelig, als ich schnell aufstand.",
       "exampleEl": "Ένιωσα ζαλισμένος όταν σηκώθηκα γρήγορα.",
       "topic": "health",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ausschlag",
@@ -1904,7 +2003,9 @@
       "exampleDe": "Das Baby hat einen roten Ausschlag am Rücken.",
       "exampleEl": "Το μωρό έχει ένα κόκκινο εξάνθημα στην πλάτη.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "jucken",
@@ -1914,7 +2015,9 @@
       "exampleDe": "Mein Arm hat nach dem Mückenstich angefangen zu jucken.",
       "exampleEl": "Το χέρι μου άρχισε να φαγουρίζει μετά το τσίμπημα του κουνουπιού.",
       "topic": "health",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schwellung",
@@ -1924,7 +2027,11 @@
       "exampleDe": "Um sein Auge herum ist eine leichte Schwellung.",
       "exampleEl": "Υπάρχει λίγο πρήξιμο γύρω από το μάτι του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "οίδημα"
+      ]
     },
     {
       "de": "Bluterguss",
@@ -1934,7 +2041,13 @@
       "exampleDe": "Sie hat einen großen Bluterguss am Bein.",
       "exampleEl": "Έχει μια μεγάλη μελανιά στο πόδι.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "blauer Fleck"
+      ],
+      "altEl": [
+        "μώλωπας"
+      ]
     },
     {
       "de": "Wunde",
@@ -1944,7 +2057,9 @@
       "exampleDe": "Die Krankenschwester reinigte die Wunde.",
       "exampleEl": "Η νοσοκόμα καθάρισε την πληγή.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Verbrennung",
@@ -1954,7 +2069,9 @@
       "exampleDe": "Vom heißen Öl hat sie sich eine schlimme Verbrennung zugezogen.",
       "exampleEl": "Έπαθε σοβαρό έγκαυμα από το καυτό λάδι.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "bluten",
@@ -1964,7 +2081,11 @@
       "exampleDe": "Mein Finger fing an zu bluten.",
       "exampleEl": "Το δάχτυλό μου άρχισε να ματώνει.",
       "topic": "health",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "αιμορραγώ"
+      ]
     },
     {
       "de": "Knochenbruch",
@@ -1974,7 +2095,11 @@
       "exampleDe": "Das Röntgenbild zeigte einen Knochenbruch im Bein.",
       "exampleEl": "Η ακτινογραφία έδειξε κάταγμα στο πόδι του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fraktur"
+      ],
+      "altEl": []
     },
     {
       "de": "Verstauchung",
@@ -1984,7 +2109,9 @@
       "exampleDe": "Sie hat eine schlimme Verstauchung im Knöchel.",
       "exampleEl": "Έχει ένα σοβαρό διάστρεμμα στον αστράγαλο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Infektion",
@@ -1994,7 +2121,11 @@
       "exampleDe": "Der Arzt sagte, ich habe eine Infektion im Ohr.",
       "exampleEl": "Ο γιατρός είπε ότι έχω μόλυνση στο αυτί.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "λοίμωξη"
+      ]
     },
     {
       "de": "Allergie",
@@ -2004,7 +2135,9 @@
       "exampleDe": "Ich habe eine Allergie gegen Erdnüsse.",
       "exampleEl": "Έχω αλλεργία στα φιστίκια.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Entzündung",
@@ -2014,7 +2147,9 @@
       "exampleDe": "Der Arzt fand eine Entzündung in meinem Knie.",
       "exampleEl": "Ο γιατρός βρήκε φλεγμονή στο γόνατό μου.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bluthochdruck",
@@ -2024,7 +2159,13 @@
       "exampleDe": "Mein Vater hat Bluthochdruck.",
       "exampleEl": "Ο πατέρας μου έχει υψηλή πίεση.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hypertonie"
+      ],
+      "altEl": [
+        "υπέρταση"
+      ]
     },
     {
       "de": "Schlaflosigkeit",
@@ -2034,7 +2175,11 @@
       "exampleDe": "Der Stress hat ihm Schlaflosigkeit gebracht.",
       "exampleEl": "Το άγχος του προκάλεσε αϋπνία.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Insomnie"
+      ],
+      "altEl": []
     },
     {
       "de": "Krampf",
@@ -2044,7 +2189,9 @@
       "exampleDe": "Ich bin mit einem Krampf im Bein aufgewacht.",
       "exampleEl": "Ξύπνησα με κράμπα στο πόδι.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "ohnmächtig werden",
@@ -2054,7 +2201,11 @@
       "exampleDe": "Sie fühlte sich schwach und wäre fast ohnmächtig geworden.",
       "exampleEl": "Ένιωσε αδύναμη και παραλίγο να λιποθυμήσει.",
       "topic": "health",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "umkippen"
+      ],
+      "altEl": []
     },
     {
       "de": "Diabetes",
@@ -2064,7 +2215,11 @@
       "exampleDe": "Meine Großmutter hat Diabetes.",
       "exampleEl": "Η γιαγιά μου έχει διαβήτη.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zuckerkrankheit"
+      ],
+      "altEl": []
     },
     {
       "de": "Asthma",
@@ -2074,7 +2229,9 @@
       "exampleDe": "Sie benutzt ein Spray gegen ihr Asthma.",
       "exampleEl": "Χρησιμοποιεί εισπνευστήρα για το άσθμα της.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Krebs",
@@ -2084,7 +2241,9 @@
       "exampleDe": "Ihr Großvater ist an Krebs gestorben.",
       "exampleEl": "Ο παππούς της πέθανε από καρκίνο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Depression",
@@ -2094,7 +2253,9 @@
       "exampleDe": "Er lässt sich wegen seiner Depression helfen.",
       "exampleEl": "Παίρνει βοήθεια για την κατάθλιψή του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Angstgefühl",
@@ -2104,7 +2265,11 @@
       "exampleDe": "Vor jeder Prüfung verspürt sie ein starkes Angstgefühl.",
       "exampleEl": "Νιώθει άγχος πριν από κάθε εξέταση.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Besorgnis"
+      ],
+      "altEl": []
     },
     {
       "de": "Schwangerschaft",
@@ -2114,7 +2279,9 @@
       "exampleDe": "Sie ist im sechsten Monat ihrer Schwangerschaft.",
       "exampleEl": "Είναι στον έκτο μήνα της εγκυμοσύνης της.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Behinderung",
@@ -2124,7 +2291,9 @@
       "exampleDe": "Das Gebäude ist für Menschen mit Behinderung zugänglich.",
       "exampleEl": "Το κτίριο έχει πρόσβαση για άτομα με αναπηρία.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Epidemie",
@@ -2134,7 +2303,9 @@
       "exampleDe": "Wegen der Epidemie wurden viele Schulen geschlossen.",
       "exampleEl": "Η επιδημία γρίπης έκλεισε πολλά σχολεία.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zahnarzt",
@@ -2144,7 +2315,9 @@
       "exampleDe": "Ich habe morgen einen Termin beim Zahnarzt.",
       "exampleEl": "Έχω ραντεβού με τον οδοντίατρο αύριο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kinderarzt",
@@ -2154,7 +2327,11 @@
       "exampleDe": "Wir sind mit dem Baby zum Kinderarzt gegangen.",
       "exampleEl": "Πήγαμε το μωρό στον παιδίατρο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Pädiater"
+      ],
+      "altEl": []
     },
     {
       "de": "Frauenarzt",
@@ -2164,7 +2341,11 @@
       "exampleDe": "Sie hat einen Termin bei ihrer Frauenärztin gemacht.",
       "exampleEl": "Έκλεισε ραντεβού με τη γυναικολόγο της.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Gynäkologe"
+      ],
+      "altEl": []
     },
     {
       "de": "Chirurg",
@@ -2174,7 +2355,9 @@
       "exampleDe": "Der Chirurg erklärte uns den Eingriff.",
       "exampleEl": "Ο χειρουργός μας εξήγησε την επέμβαση.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Facharzt",
@@ -2184,7 +2367,13 @@
       "exampleDe": "Mein Arzt hat mich zu einem Facharzt überwiesen.",
       "exampleEl": "Ο γιατρός μου με έστειλε σε ειδικό.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Spezialist"
+      ],
+      "altEl": [
+        "ειδικός γιατρός"
+      ]
     },
     {
       "de": "Hausarzt",
@@ -2194,7 +2383,11 @@
       "exampleDe": "Ich habe heute Morgen meinen Hausarzt angerufen.",
       "exampleEl": "Πήρα τηλέφωνο τον οικογενειακό γιατρό μου σήμερα το πρωί.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "προσωπικός γιατρός"
+      ]
     },
     {
       "de": "Wartezimmer",
@@ -2204,7 +2397,9 @@
       "exampleDe": "Wir saßen eine Stunde im Wartezimmer.",
       "exampleEl": "Καθίσαμε στην αίθουσα αναμονής για μία ώρα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rezept",
@@ -2214,7 +2409,9 @@
       "exampleDe": "Für dieses Medikament brauchst du ein Rezept.",
       "exampleEl": "Χρειάζεσαι συνταγή για αυτό το φάρμακο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sirup",
@@ -2224,7 +2421,11 @@
       "exampleDe": "Das Kind nahm einen Löffel Hustensaft.",
       "exampleEl": "Το παιδί ήπιε ένα κουτάλι σιρόπι για τον βήχα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hustensaft"
+      ],
+      "altEl": []
     },
     {
       "de": "Tropfen",
@@ -2234,7 +2435,9 @@
       "exampleDe": "Gib drei Tropfen in jedes Ohr.",
       "exampleEl": "Βάλε τρεις σταγόνες σε κάθε αυτί.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Salbe",
@@ -2244,7 +2447,11 @@
       "exampleDe": "Trag etwas Salbe auf die Verbrennung auf.",
       "exampleEl": "Βάλε λίγη αλοιφή στο έγκαυμα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Creme"
+      ],
+      "altEl": []
     },
     {
       "de": "Schmerzmittel",
@@ -2254,7 +2461,11 @@
       "exampleDe": "Ich habe wegen meiner Kopfschmerzen ein Schmerzmittel genommen.",
       "exampleEl": "Πήρα ένα παυσίπονο για τον πονοκέφαλο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schmerztablette"
+      ],
+      "altEl": []
     },
     {
       "de": "Antibiotikum",
@@ -2264,7 +2475,9 @@
       "exampleDe": "Der Arzt hat mir ein Antibiotikum gegeben.",
       "exampleEl": "Ο γιατρός μου έδωσε ένα αντιβιοτικό.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Impfstoff",
@@ -2274,7 +2487,9 @@
       "exampleDe": "Die Kinder bekamen in der Schule einen neuen Impfstoff.",
       "exampleEl": "Τα παιδιά έκαναν ένα νέο εμβόλιο στο σχολείο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Injektion",
@@ -2284,7 +2499,11 @@
       "exampleDe": "Die Krankenschwester gab ihm eine Spritze in den Arm.",
       "exampleEl": "Η νοσοκόμα του έκανε μια ένεση στο μπράτσο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Spritze"
+      ],
+      "altEl": []
     },
     {
       "de": "Verband",
@@ -2294,7 +2513,9 @@
       "exampleDe": "Die Krankenschwester legte mir einen Verband am Knie an.",
       "exampleEl": "Η νοσοκόμα έβαλε έναν επίδεσμο στο γόνατό μου.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Pflaster",
@@ -2304,7 +2525,9 @@
       "exampleDe": "Hast du ein Pflaster?",
       "exampleEl": "Έχεις κανένα τσιρότο;",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Thermometer",
@@ -2314,7 +2537,11 @@
       "exampleDe": "Steck dir das Thermometer unter die Zunge.",
       "exampleEl": "Βάλε το θερμόμετρο κάτω από τη γλώσσα σου.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fieberthermometer"
+      ],
+      "altEl": []
     },
     {
       "de": "Blutuntersuchung",
@@ -2324,7 +2551,14 @@
       "exampleDe": "Ich muss morgen eine Blutuntersuchung machen lassen.",
       "exampleEl": "Πρέπει να κάνω εξέταση αίματος αύριο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bluttest",
+        "Blutabnahme"
+      ],
+      "altEl": [
+        "αιματολογική εξέταση"
+      ]
     },
     {
       "de": "Röntgenbild",
@@ -2334,7 +2568,11 @@
       "exampleDe": "Der Arzt ordnete ein Röntgenbild meiner Brust an.",
       "exampleEl": "Ο γιατρός παρήγγειλε ακτινογραφία του θώρακα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Röntgenaufnahme"
+      ],
+      "altEl": []
     },
     {
       "de": "Diagnose",
@@ -2344,7 +2582,9 @@
       "exampleDe": "Der Arzt teilte uns heute die Diagnose mit.",
       "exampleEl": "Ο γιατρός μας είπε σήμερα τη διάγνωση.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Behandlung",
@@ -2354,7 +2594,9 @@
       "exampleDe": "Er bekommt eine Behandlung für seinen Rücken.",
       "exampleEl": "Κάνει θεραπεία για την πλάτη του.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Operation",
@@ -2364,7 +2606,13 @@
       "exampleDe": "Er hatte eine Operation am Knie.",
       "exampleEl": "Έκανε εγχείρηση στο γόνατο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Eingriff"
+      ],
+      "altEl": [
+        "χειρουργική επέμβαση"
+      ]
     },
     {
       "de": "heilen",
@@ -2374,7 +2622,13 @@
       "exampleDe": "Der Schnitt heilt in ein paar Tagen.",
       "exampleEl": "Το κόψιμο θα γιατρευτεί σε λίγες μέρες.",
       "topic": "health",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "verheilen"
+      ],
+      "altEl": [
+        "επουλώνομαι"
+      ]
     },
     {
       "de": "Check-up",
@@ -2384,7 +2638,13 @@
       "exampleDe": "Ich gehe jedes Jahr zum Check-up.",
       "exampleEl": "Πηγαίνω στον γιατρό για γενική εξέταση κάθε χρόνο.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Vorsorgeuntersuchung"
+      ],
+      "altEl": [
+        "τσεκάπ"
+      ]
     },
     {
       "de": "Nebenwirkung",
@@ -2394,7 +2654,9 @@
       "exampleDe": "Müdigkeit ist eine häufige Nebenwirkung dieser Tablette.",
       "exampleEl": "Η νύστα είναι μια συχνή παρενέργεια αυτού του χαπιού.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Dosis",
@@ -2404,7 +2666,9 @@
       "exampleDe": "Nimm eine Dosis am Morgen.",
       "exampleEl": "Πάρε μία δόση το πρωί.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kontaktlinsen",
@@ -2414,7 +2678,9 @@
       "exampleDe": "Ich trage Kontaktlinsen statt einer Brille.",
       "exampleEl": "Φοράω φακούς επαφής αντί για γυαλιά.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rollstuhl",
@@ -2424,7 +2690,9 @@
       "exampleDe": "Er benutzt einen Rollstuhl, um sich fortzubewegen.",
       "exampleEl": "Χρησιμοποιεί αναπηρικό αμαξίδιο για να μετακινείται.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Krücken",
@@ -2434,7 +2702,11 @@
       "exampleDe": "Nach dem Unfall ging er an Krücken.",
       "exampleEl": "Περπατούσε με πατερίτσες μετά το ατύχημα.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Gehstützen"
+      ],
+      "altEl": []
     },
     {
       "de": "Patient",
@@ -2444,7 +2716,9 @@
       "exampleDe": "Der Arzt ist gerade bei einem Patienten.",
       "exampleEl": "Ο γιατρός είναι τώρα με έναν ασθενή.",
       "topic": "health",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Eisenbahn",
@@ -2454,7 +2728,9 @@
       "exampleDe": "Die Eisenbahn verläuft am Fluss entlang.",
       "exampleEl": "Ο σιδηρόδρομος περνάει δίπλα από το ποτάμι.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Waggon",
@@ -2464,7 +2740,11 @@
       "exampleDe": "Unsere Plätze sind im letzten Waggon.",
       "exampleEl": "Οι θέσεις μας είναι στο τελευταίο βαγόνι.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Eisenbahnwagen"
+      ],
+      "altEl": []
     },
     {
       "de": "Zugbegleiter",
@@ -2474,7 +2754,13 @@
       "exampleDe": "Der Zugbegleiter hat unsere Fahrkarten kontrolliert.",
       "exampleEl": "Ο ελεγκτής έλεγξε τα εισιτήριά μας.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schaffner"
+      ],
+      "altEl": [
+        "εισπράκτορας"
+      ]
     },
     {
       "de": "Fahrkartenkontrolleur",
@@ -2484,7 +2770,11 @@
       "exampleDe": "An der nächsten Haltestelle ist ein Fahrkartenkontrolleur eingestiegen.",
       "exampleEl": "Ένας ελεγκτής εισιτηρίων ανέβηκε στην επόμενη στάση.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kontrolleur"
+      ],
+      "altEl": []
     },
     {
       "de": "Anschluss",
@@ -2494,7 +2784,9 @@
       "exampleDe": "Wir haben unseren Anschluss in Chicago verpasst.",
       "exampleEl": "Χάσαμε την ανταπόκρισή μας στο Σικάγο.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Einzelfahrkarte",
@@ -2504,7 +2796,11 @@
       "exampleDe": "Ich hätte gern eine Einzelfahrkarte nach Hamburg.",
       "exampleEl": "Θα ήθελα ένα απλό εισιτήριο για τη Βοστώνη.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "εισιτήριο χωρίς επιστροφή"
+      ]
     },
     {
       "de": "Rückfahrkarte",
@@ -2514,7 +2810,11 @@
       "exampleDe": "Ich habe eine Rückfahrkarte nach München gekauft.",
       "exampleEl": "Αγόρασα εισιτήριο με επιστροφή για το Μαϊάμι.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Hin- und Rückfahrkarte"
+      ],
+      "altEl": []
     },
     {
       "de": "Monatskarte",
@@ -2524,7 +2824,14 @@
       "exampleDe": "Ich fahre mit einer Monatskarte zur Arbeit.",
       "exampleEl": "Χρησιμοποιώ μηνιαία κάρτα για να πηγαίνω στη δουλειά.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zeitkarte",
+        "Dauerkarte"
+      ],
+      "altEl": [
+        "μηνιαία κάρτα"
+      ]
     },
     {
       "de": "Fahrpreis",
@@ -2534,7 +2841,11 @@
       "exampleDe": "Der Fahrpreis für den Bus beträgt zwei Euro.",
       "exampleEl": "Το ναύλο του λεωφορείου είναι δύο ευρώ.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κόμιστρο"
+      ]
     },
     {
       "de": "Fahrkartenautomat",
@@ -2544,7 +2855,11 @@
       "exampleDe": "Der Fahrkartenautomat nimmt nur Karten.",
       "exampleEl": "Το μηχάνημα έκδοσης εισιτηρίων δέχεται μόνο κάρτες.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "αυτόματο πώλησης εισιτηρίων"
+      ]
     },
     {
       "de": "Fahrkartenschalter",
@@ -2554,7 +2869,11 @@
       "exampleDe": "Der Fahrkartenschalter schließt um sechs Uhr.",
       "exampleEl": "Το εκδοτήριο εισιτηρίων κλείνει στις έξι.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ταμείο"
+      ]
     },
     {
       "de": "entwerten",
@@ -2564,7 +2883,9 @@
       "exampleDe": "Denk daran, deine Fahrkarte vor dem Einsteigen zu entwerten.",
       "exampleEl": "Θυμήσου να ακυρώσεις το εισιτήριό σου πριν επιβιβαστείς.",
       "topic": "transport",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "erste Klasse",
@@ -2574,7 +2895,9 @@
       "exampleDe": "Wir sind in der ersten Klasse gereist.",
       "exampleEl": "Ταξιδέψαμε στην πρώτη θέση.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Handgepäck",
@@ -2584,7 +2907,9 @@
       "exampleDe": "Mein Handgepäck passt unter den Sitz.",
       "exampleEl": "Η χειραποσκευή μου χωράει κάτω από το κάθισμα.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Check-in",
@@ -2594,7 +2919,9 @@
       "exampleDe": "Der Check-in öffnet drei Stunden vor dem Flug.",
       "exampleEl": "Το τσεκ-ιν ανοίγει τρεις ώρες πριν από την πτήση.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bordkarte",
@@ -2604,7 +2931,11 @@
       "exampleDe": "Bitte zeigen Sie Ihre Bordkarte.",
       "exampleEl": "Παρακαλώ δείξτε την κάρτα επιβίβασης σας.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Boardingpass"
+      ],
+      "altEl": []
     },
     {
       "de": "Gate",
@@ -2614,7 +2945,11 @@
       "exampleDe": "Unser Flug geht von Gate 12 ab.",
       "exampleEl": "Η πτήση μας φεύγει από την πύλη δώδεκα.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Flugsteig"
+      ],
+      "altEl": []
     },
     {
       "de": "Terminal",
@@ -2624,7 +2959,9 @@
       "exampleDe": "Der Bus fährt zwischen den beiden Terminals.",
       "exampleEl": "Το λεωφορείο κάνει δρομολόγια ανάμεσα στους δύο αεροσταθμούς.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "abheben",
@@ -2634,7 +2971,11 @@
       "exampleDe": "Das Flugzeug wird in zehn Minuten abheben.",
       "exampleEl": "Το αεροπλάνο θα απογειωθεί σε δέκα λεπτά.",
       "topic": "transport",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "starten"
+      ],
+      "altEl": []
     },
     {
       "de": "Flugbegleiter",
@@ -2644,7 +2985,9 @@
       "exampleDe": "Der Flugbegleiter hat uns Wasser gebracht.",
       "exampleEl": "Η αεροσυνοδός μας έφερε λίγο νερό.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sicherheitskontrolle",
@@ -2654,7 +2997,9 @@
       "exampleDe": "Die Sicherheitskontrolle hat zwanzig Minuten gedauert.",
       "exampleEl": "Ο έλεγχος ασφαλείας κράτησε είκοσι λεπτά.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Fundbüro",
@@ -2664,7 +3009,9 @@
       "exampleDe": "Ich habe im Fundbüro nach meiner Tasche gefragt.",
       "exampleEl": "Ρώτησα στο γραφείο απολεσθέντων για την τσάντα μου.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Reisebüro",
@@ -2674,7 +3021,9 @@
       "exampleDe": "Wir haben unsere Reise über ein Reisebüro gebucht.",
       "exampleEl": "Κλείσαμε το ταξίδι μας μέσω ενός ταξιδιωτικού γραφείου.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Reiseleiter",
@@ -2684,7 +3033,11 @@
       "exampleDe": "Unser Reiseleiter sprach drei Sprachen.",
       "exampleEl": "Ο ξεναγός μας μιλούσε τρεις γλώσσες.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Fremdenführer"
+      ],
+      "altEl": []
     },
     {
       "de": "Hostel",
@@ -2694,7 +3047,11 @@
       "exampleDe": "Wir haben in einem billigen Hostel am Bahnhof übernachtet.",
       "exampleEl": "Μείναμε σε έναν φθηνό ξενώνα νεότητας κοντά στο σταθμό.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "χόστελ"
+      ]
     },
     {
       "de": "Rezeption",
@@ -2704,7 +3061,13 @@
       "exampleDe": "Bitte geben Sie Ihren Schlüssel an der Rezeption ab.",
       "exampleEl": "Παρακαλώ αφήστε το κλειδί σας στη ρεσεψιόν.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Empfang"
+      ],
+      "altEl": [
+        "υποδοχή"
+      ]
     },
     {
       "de": "Check-out",
@@ -2714,7 +3077,9 @@
       "exampleDe": "Der Check-out ist um elf Uhr morgens.",
       "exampleEl": "Το τσεκ-άουτ είναι στις έντεκα το πρωί.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Einzelzimmer",
@@ -2724,7 +3089,11 @@
       "exampleDe": "Ich möchte ein Einzelzimmer buchen.",
       "exampleEl": "Θα ήθελα να κλείσω ένα μονόκλινο δωμάτιο.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "μονόκλινο"
+      ]
     },
     {
       "de": "Doppelzimmer",
@@ -2734,7 +3103,11 @@
       "exampleDe": "Wir haben ein Doppelzimmer für drei Nächte reserviert.",
       "exampleEl": "Κλείσαμε ένα δίκλινο δωμάτιο για τρεις βραδιές.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "δίκλινο"
+      ]
     },
     {
       "de": "Fähre",
@@ -2744,7 +3117,11 @@
       "exampleDe": "Wir sind mit der Fähre zur Insel gefahren.",
       "exampleEl": "Πήραμε το φέρι για το νησί.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "πορθμείο"
+      ]
     },
     {
       "de": "Kreuzfahrt",
@@ -2754,7 +3131,9 @@
       "exampleDe": "Sie haben zum Jahrestag eine Kreuzfahrt gemacht.",
       "exampleEl": "Πήγαν σε κρουαζιέρα για την επέτειό τους.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kapitän",
@@ -2764,7 +3143,11 @@
       "exampleDe": "Der Kapitän hat uns an Bord begrüßt.",
       "exampleEl": "Ο καπετάνιος μάς καλωσόρισε στο πλοίο.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "κυβερνήτης"
+      ]
     },
     {
       "de": "Hubschrauber",
@@ -2774,7 +3157,11 @@
       "exampleDe": "Ein Hubschrauber flog über die Stadt.",
       "exampleEl": "Ένα ελικόπτερο πέταξε πάνω από την πόλη.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Helikopter"
+      ],
+      "altEl": []
     },
     {
       "de": "Roller",
@@ -2784,7 +3171,11 @@
       "exampleDe": "Sie fährt mit dem Roller zur Arbeit.",
       "exampleEl": "Πηγαίνει στη δουλειά με σκούτερ.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Motorroller"
+      ],
+      "altEl": []
     },
     {
       "de": "trampen",
@@ -2794,7 +3185,11 @@
       "exampleDe": "Sie wollten quer durchs Land trampen.",
       "exampleEl": "Αποφάσισαν να κάνουν οτοστόπ σε όλη τη χώρα.",
       "topic": "transport",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "per Anhalter fahren"
+      ],
+      "altEl": []
     },
     {
       "de": "Reiseziel",
@@ -2804,7 +3199,9 @@
       "exampleDe": "Was ist dein endgültiges Reiseziel?",
       "exampleEl": "Ποιος είναι ο τελικός σου προορισμός;",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Route",
@@ -2814,7 +3211,11 @@
       "exampleDe": "Welche Route sollen wir in die Stadt nehmen?",
       "exampleEl": "Ποια διαδρομή να πάρουμε για την πόλη;",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Strecke"
+      ],
+      "altEl": []
     },
     {
       "de": "Hauptverkehrszeit",
@@ -2824,7 +3225,12 @@
       "exampleDe": "Vermeide es, in der Hauptverkehrszeit zu fahren.",
       "exampleEl": "Απόφυγε την οδήγηση την ώρα αιχμής.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Stoßzeit",
+        "Rushhour"
+      ],
+      "altEl": []
     },
     {
       "de": "pendeln",
@@ -2834,7 +3240,9 @@
       "exampleDe": "Ich pendle mit dem Zug zur Arbeit.",
       "exampleEl": "Μετακινούμαι με τρένο προς τη δουλειά μου.",
       "topic": "transport",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Jetlag",
@@ -2844,7 +3252,9 @@
       "exampleDe": "Ich hatte nach der Reise einen schlimmen Jetlag.",
       "exampleEl": "Είχα φοβερό τζετ λαγκ μετά το ταξίδι.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sightseeing",
@@ -2854,7 +3264,9 @@
       "exampleDe": "Wir haben den Tag mit Sightseeing in Rom verbracht.",
       "exampleEl": "Περάσαμε τη μέρα με περιήγηση στη Ρώμη.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Reiseführer",
@@ -2864,7 +3276,9 @@
       "exampleDe": "Ich habe vor der Reise einen Reiseführer gekauft.",
       "exampleEl": "Αγόρασα έναν ταξιδιωτικό οδηγό πριν από το ταξίδι.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Unterkunft",
@@ -2874,7 +3288,9 @@
       "exampleDe": "Wir haben unsere Unterkunft online gebucht.",
       "exampleEl": "Κλείσαμε το κατάλυμά μας διαδικτυακά.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rucksacktourist",
@@ -2884,7 +3300,13 @@
       "exampleDe": "Der Rucksacktourist schlief in einem billigen Hostel.",
       "exampleEl": "Ο ταξιδιώτης με σακίδιο κοιμήθηκε σε ένα φθηνό χόστελ.",
       "topic": "transport",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Backpacker"
+      ],
+      "altEl": [
+        "μπακπάκερ"
+      ]
     },
     {
       "de": "Kassierer",
@@ -2894,7 +3316,9 @@
       "exampleDe": "Der Kassierer gab mir das Wechselgeld.",
       "exampleEl": "Ο ταμίας μου έδωσε τα ρέστα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Kasse",
@@ -2904,7 +3328,9 @@
       "exampleDe": "Die Schlange an der Kasse war sehr lang.",
       "exampleEl": "Η ουρά στο ταμείο ήταν πολύ μεγάλη.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Einkaufswagen",
@@ -2914,7 +3340,11 @@
       "exampleDe": "Er schob den Einkaufswagen durch den Gang.",
       "exampleEl": "Έσπρωξε το καρότσι στον διάδρομο.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "καροτσάκι"
+      ]
     },
     {
       "de": "Plastiktüte",
@@ -2924,7 +3354,13 @@
       "exampleDe": "Möchten Sie dafür eine Plastiktüte?",
       "exampleEl": "Θέλετε πλαστική σακούλα γι' αυτό;",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Tüte"
+      ],
+      "altEl": [
+        "σακούλα"
+      ]
     },
     {
       "de": "Preisschild",
@@ -2934,7 +3370,9 @@
       "exampleDe": "An diesem Hemd ist kein Preisschild.",
       "exampleEl": "Δεν υπάρχει ετικέτα τιμής σε αυτό το πουκάμισο.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Rückerstattung",
@@ -2944,7 +3382,13 @@
       "exampleDe": "Ich habe das Geschäft um eine Rückerstattung gebeten.",
       "exampleEl": "Ζήτησα επιστροφή χρημάτων από το κατάστημα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Erstattung"
+      ],
+      "altEl": [
+        "επιστροφή"
+      ]
     },
     {
       "de": "zurückgeben",
@@ -2954,7 +3398,9 @@
       "exampleDe": "Ich möchte diese Jacke zurückgeben.",
       "exampleEl": "Θέλω να επιστρέψω αυτό το μπουφάν.",
       "topic": "shopping",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Garantie",
@@ -2964,7 +3410,11 @@
       "exampleDe": "Dieser Laptop hat zwei Jahre Garantie.",
       "exampleEl": "Αυτό το λάπτοπ έχει εγγύηση δύο ετών.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Gewährleistung"
+      ],
+      "altEl": []
     },
     {
       "de": "Umkleidekabine",
@@ -2974,7 +3424,11 @@
       "exampleDe": "Kann ich diese Hose in der Umkleidekabine anprobieren?",
       "exampleEl": "Μπορώ να δοκιμάσω αυτά τα παντελόνια στο δοκιμαστήριο;",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Umkleide"
+      ],
+      "altEl": []
     },
     {
       "de": "Schaufenster",
@@ -2984,7 +3438,9 @@
       "exampleDe": "Ich habe einen schönen Mantel im Schaufenster gesehen.",
       "exampleEl": "Είδα ένα όμορφο παλτό στη βιτρίνα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Öffnungszeiten",
@@ -2994,7 +3450,11 @@
       "exampleDe": "Wie sind die Öffnungszeiten am Sonntag?",
       "exampleEl": "Ποιο είναι το ωράριο λειτουργίας την Κυριακή;",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ωράριο"
+      ]
     },
     {
       "de": "Kaufhaus",
@@ -3004,7 +3464,11 @@
       "exampleDe": "Wir haben das Geschenk im Kaufhaus gekauft.",
       "exampleEl": "Αγοράσαμε ένα δώρο στο πολυκατάστημα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Warenhaus"
+      ],
+      "altEl": []
     },
     {
       "de": "Kiosk",
@@ -3014,7 +3478,9 @@
       "exampleDe": "Ich habe am Kiosk eine Zeitung gekauft.",
       "exampleEl": "Αγόρασα μια εφημερίδα από το περίπτερο.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Flohmarkt",
@@ -3024,7 +3490,9 @@
       "exampleDe": "Wir haben auf dem Flohmarkt eine alte Lampe gefunden.",
       "exampleEl": "Βρήκαμε μια παλιά λάμπα στο παζάρι.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Blumengeschäft",
@@ -3034,7 +3502,13 @@
       "exampleDe": "Ich habe Rosen im Blumengeschäft bestellt.",
       "exampleEl": "Παρήγγειλα τριαντάφυλλα από το ανθοπωλείο.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Blumenladen"
+      ],
+      "altEl": [
+        "ανθοπώλης"
+      ]
     },
     {
       "de": "Lieferung",
@@ -3044,7 +3518,11 @@
       "exampleDe": "Die Lieferung kommt morgen früh.",
       "exampleEl": "Η παράδοση θα γίνει αύριο το πρωί.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zustellung"
+      ],
+      "altEl": []
     },
     {
       "de": "Shorts",
@@ -3054,7 +3532,13 @@
       "exampleDe": "Es ist heiß, deshalb trage ich Shorts.",
       "exampleEl": "Κάνει ζέστη, γι' αυτό φοράω σορτς.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "kurze Hose"
+      ],
+      "altEl": [
+        "βερμούδα"
+      ]
     },
     {
       "de": "Krawatte",
@@ -3064,7 +3548,11 @@
       "exampleDe": "Er trägt jeden Tag eine Krawatte zur Arbeit.",
       "exampleEl": "Φοράει γραβάτα στη δουλειά κάθε μέρα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schlips"
+      ],
+      "altEl": []
     },
     {
       "de": "Kappe",
@@ -3074,7 +3562,14 @@
       "exampleDe": "Er trug eine Kappe, damit ihn die Sonne nicht blendet.",
       "exampleEl": "Φορούσε κασκέτο για να προστατεύει τα μάτια του από τον ήλιο.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schirmmütze",
+        "Basecap"
+      ],
+      "altEl": [
+        "τζόκεϊ"
+      ]
     },
     {
       "de": "Badeanzug",
@@ -3084,7 +3579,9 @@
       "exampleDe": "Vergiss deinen Badeanzug nicht.",
       "exampleEl": "Μην ξεχάσεις το μαγιό σου.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schlafanzug",
@@ -3094,7 +3591,11 @@
       "exampleDe": "Die Kinder sind schon im Schlafanzug.",
       "exampleEl": "Τα παιδιά είναι ήδη με τις πιτζάμες τους.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Pyjama"
+      ],
+      "altEl": []
     },
     {
       "de": "Hausschuhe",
@@ -3104,7 +3605,11 @@
       "exampleDe": "Zieh deine Schuhe aus und die Hausschuhe an.",
       "exampleEl": "Βγάλε τα παπούτσια σου και φόρεσε παντόφλες.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Pantoffeln"
+      ],
+      "altEl": []
     },
     {
       "de": "Sandalen",
@@ -3114,7 +3619,11 @@
       "exampleDe": "Im Sommer trage ich Sandalen.",
       "exampleEl": "Το καλοκαίρι φοράω σανδάλια.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "πέδιλα"
+      ]
     },
     {
       "de": "BH",
@@ -3124,7 +3633,11 @@
       "exampleDe": "Sie hat im Einkaufszentrum einen neuen BH gekauft.",
       "exampleEl": "Αγόρασε ένα καινούριο σουτιέν στο εμπορικό κέντρο.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Büstenhalter"
+      ],
+      "altEl": []
     },
     {
       "de": "Jeans",
@@ -3134,7 +3647,9 @@
       "exampleDe": "Ich trage fast jeden Tag Jeans.",
       "exampleEl": "Φοράω τζιν σχεδόν κάθε μέρα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bluse",
@@ -3144,7 +3659,9 @@
       "exampleDe": "Sie trug zum Vorstellungsgespräch eine weiße Bluse.",
       "exampleEl": "Φόρεσε μια λευκή μπλούζα στη συνέντευξη.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ärmel",
@@ -3154,7 +3671,9 @@
       "exampleDe": "Der Ärmel dieses Mantels ist zu kurz.",
       "exampleEl": "Το μανίκι αυτού του παλτού είναι πολύ κοντό.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Reißverschluss",
@@ -3164,7 +3683,9 @@
       "exampleDe": "Der Reißverschluss an meiner Jacke ist kaputt.",
       "exampleEl": "Το φερμουάρ στο μπουφάν μου χάλασε.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Baumwolle",
@@ -3174,7 +3695,9 @@
       "exampleDe": "Dieses Hemd ist aus Baumwolle.",
       "exampleEl": "Αυτό το πουκάμισο είναι από βαμβάκι.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Wolle",
@@ -3184,7 +3707,9 @@
       "exampleDe": "Dieser Pullover ist aus Wolle.",
       "exampleEl": "Αυτό το πουλόβερ είναι από μαλλί.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Seide",
@@ -3194,7 +3719,9 @@
       "exampleDe": "Sie trug ein Kleid aus Seide.",
       "exampleEl": "Φορούσε ένα φόρεμα από μετάξι.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ohrringe",
@@ -3204,7 +3731,9 @@
       "exampleDe": "Sie trug kleine goldene Ohrringe.",
       "exampleEl": "Φορούσε μικρά χρυσά σκουλαρίκια.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Halskette",
@@ -3214,7 +3743,11 @@
       "exampleDe": "Sie trug eine Halskette aus Perlen.",
       "exampleEl": "Φορούσε ένα κολιέ με μαργαριτάρια.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "περιδέραιο"
+      ]
     },
     {
       "de": "Armband",
@@ -3224,7 +3757,9 @@
       "exampleDe": "Sie hat ein goldenes Armband am Handgelenk.",
       "exampleEl": "Φοράει ένα χρυσό βραχιόλι στον καρπό της.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sonnenbrille",
@@ -3234,7 +3769,9 @@
       "exampleDe": "Ich habe meine Sonnenbrille zu Hause vergessen.",
       "exampleEl": "Ξέχασα τα γυαλιά ηλίου μου στο σπίτι.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Parfüm",
@@ -3244,7 +3781,11 @@
       "exampleDe": "Sie benutzt ein leichtes Parfüm.",
       "exampleEl": "Φοράει ένα ελαφρύ άρωμα.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Duft"
+      ],
+      "altEl": []
     },
     {
       "de": "Kosmetik",
@@ -3254,7 +3795,13 @@
       "exampleDe": "Sie arbeitet in einem Geschäft für Kosmetik.",
       "exampleEl": "Δουλεύει σε κατάστημα με καλλυντικά.",
       "topic": "shopping",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schminke"
+      ],
+      "altEl": [
+        "μακιγιάζ"
+      ]
     },
     {
       "de": "mittelgroß",
@@ -3264,7 +3811,11 @@
       "exampleDe": "Ich brauche M in Blau.",
       "exampleEl": "Χρειάζομαι ένα μεσαίο σε μπλε.",
       "topic": "shopping",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "M"
+      ],
+      "altEl": []
     },
     {
       "de": "Großmutter",
