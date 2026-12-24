@@ -3825,7 +3825,11 @@
       "exampleDe": "Meine Großmutter väterlicherseits wohnt in Texas.",
       "exampleEl": "Η γιαγιά μου από την πλευρά του πατέρα μου ζει στο Τέξας.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Oma"
+      ],
+      "altEl": []
     },
     {
       "de": "Großvater",
@@ -3835,7 +3839,11 @@
       "exampleDe": "Mein Großvater väterlicherseits war Landwirt.",
       "exampleEl": "Ο παππούς μου από τον πατέρα μου ήταν αγρότης.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Opa"
+      ],
+      "altEl": []
     },
     {
       "de": "Großeltern",
@@ -3845,7 +3853,9 @@
       "exampleDe": "Meine Großeltern wohnen in der Nähe des Meeres.",
       "exampleEl": "Οι παππούδες μου ζουν κοντά στη θάλασσα.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Enkel",
@@ -3855,7 +3865,9 @@
       "exampleDe": "Ihr Enkel lernt gerade laufen.",
       "exampleEl": "Ο εγγονός τους μαθαίνει να περπατάει.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Enkelin",
@@ -3865,7 +3877,9 @@
       "exampleDe": "Ihre Enkelin spielt Geige.",
       "exampleEl": "Η εγγονή τους παίζει βιολί.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Tante",
@@ -3875,7 +3889,9 @@
       "exampleDe": "Meine Tante väterlicherseits ist Lehrerin.",
       "exampleEl": "Η θεία μου από τον πατέρα μου είναι δασκάλα.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Onkel",
@@ -3885,7 +3901,9 @@
       "exampleDe": "Mein Onkel väterlicherseits hat einen kleinen Laden.",
       "exampleEl": "Ο θείος μου από τον πατέρα μου έχει ένα μικρό μαγαζί.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Cousin",
@@ -3895,7 +3913,13 @@
       "exampleDe": "Mein Cousin ist zwei Jahre älter als ich.",
       "exampleEl": "Ο ξάδερφός μου είναι δύο χρόνια μεγαλύτερος από εμένα.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Vetter"
+      ],
+      "altEl": [
+        "ξάδελφος"
+      ]
     },
     {
       "de": "Cousine",
@@ -3905,7 +3929,11 @@
       "exampleDe": "Meine Cousine heiratet im Juni.",
       "exampleEl": "Η ξαδέρφη μου παντρεύεται τον Ιούνιο.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "ξαδέλφη"
+      ]
     },
     {
       "de": "Neffe",
@@ -3915,7 +3943,9 @@
       "exampleDe": "Mein Neffe ist fünf Jahre alt.",
       "exampleEl": "Ο ανιψιός μου είναι πέντε χρονών.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Nichte",
@@ -3925,7 +3955,9 @@
       "exampleDe": "Meine Nichte malt unheimlich gern.",
       "exampleEl": "Η ανιψιά μου λατρεύει το σχέδιο.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schwiegervater",
@@ -3935,7 +3967,9 @@
       "exampleDe": "Mein Schwiegervater ist der Vater meines Mannes.",
       "exampleEl": "Ο πεθερός μου είναι ο πατέρας του άντρα μου.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schwiegermutter",
@@ -3945,7 +3979,9 @@
       "exampleDe": "Meine Schwiegermutter ist die Mutter meines Mannes.",
       "exampleEl": "Η πεθερά μου είναι η μητέρα του άντρα μου.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schwiegersohn",
@@ -3955,7 +3991,9 @@
       "exampleDe": "Ihr Schwiegersohn arbeitet bei einer Bank.",
       "exampleEl": "Ο γαμπρός τους δουλεύει σε μια τράπεζα.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schwiegertochter",
@@ -3965,7 +4003,9 @@
       "exampleDe": "Ihre Schwiegertochter ist Krankenschwester.",
       "exampleEl": "Η νύφη τους είναι νοσοκόμα.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Braut",
@@ -3975,7 +4015,9 @@
       "exampleDe": "Die Braut trug ein langes weißes Kleid.",
       "exampleEl": "Η νύφη φορούσε ένα μακρύ λευκό φόρεμα.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bräutigam",
@@ -3985,7 +4027,9 @@
       "exampleDe": "Der Bräutigam war sehr nervös.",
       "exampleEl": "Ο γαμπρός ήταν πολύ αγχωμένος.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Paar",
@@ -3995,7 +4039,9 @@
       "exampleDe": "Sie sind ein nettes Paar.",
       "exampleEl": "Είναι ένα υπέροχο ζευγάρι.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Scheidung",
@@ -4005,7 +4051,9 @@
       "exampleDe": "Ihre Scheidung war für die Kinder schwer.",
       "exampleEl": "Το διαζύγιό τους επηρέασε πολύ τα παιδιά.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "sich scheiden lassen",
@@ -4015,7 +4063,11 @@
       "exampleDe": "Sie haben beschlossen, sich scheiden zu lassen.",
       "exampleEl": "Αποφάσισαν να πάρουν διαζύγιο.",
       "topic": "family",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "χωρίζω"
+      ]
     },
     {
       "de": "Verlobung",
@@ -4025,7 +4077,9 @@
       "exampleDe": "Herzlichen Glückwunsch zur Verlobung!",
       "exampleEl": "Συγχαρητήρια για τον αρραβώνα σας!",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Ehepartner",
@@ -4035,7 +4089,11 @@
       "exampleDe": "Du kannst deinen Ehepartner mit zur Feier bringen.",
       "exampleEl": "Μπορείς να φέρεις τον/την σύζυγό σου στο πάρτι.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Ehegatte"
+      ],
+      "altEl": []
     },
     {
       "de": "Stiefvater",
@@ -4045,7 +4103,9 @@
       "exampleDe": "Mein Stiefvater kocht jeden Abend das Essen.",
       "exampleEl": "Ο πατριός μου μαγειρεύει κάθε βράδυ.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Stiefmutter",
@@ -4055,7 +4115,9 @@
       "exampleDe": "Meine Stiefmutter ist sehr nett zu mir.",
       "exampleEl": "Η μητριά μου είναι πολύ καλή μαζί μου.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Einzelkind",
@@ -4065,7 +4127,9 @@
       "exampleDe": "Ich bin ein Einzelkind.",
       "exampleEl": "Είμαι μοναχοπαίδι.",
       "topic": "family",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "großziehen",
@@ -4075,7 +4139,13 @@
       "exampleDe": "Sie haben drei Kinder in einer Kleinstadt großgezogen.",
       "exampleEl": "Μεγάλωσαν τρία παιδιά σε μια μικρή πόλη.",
       "topic": "family",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "aufziehen"
+      ],
+      "altEl": [
+        "ανατρέφω παιδί"
+      ]
     },
     {
       "de": "Freude",
@@ -4085,7 +4155,9 @@
       "exampleDe": "Die Kinder schrien vor Freude, als sie den Schnee sahen.",
       "exampleEl": "Τα παιδιά φώναξαν από χαρά όταν είδαν το χιόνι.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Traurigkeit",
@@ -4095,7 +4167,11 @@
       "exampleDe": "Sie empfand tiefe Traurigkeit, als ihre Freundin wegzog.",
       "exampleEl": "Ένιωσε βαθιά λύπη όταν ο φίλος της έφυγε μακριά.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "θλίψη"
+      ]
     },
     {
       "de": "Wut",
@@ -4105,7 +4181,13 @@
       "exampleDe": "Er schlug vor Wut die Tür zu.",
       "exampleEl": "Έκλεισε την πόρτα με δύναμη από θυμό.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Zorn"
+      ],
+      "altEl": [
+        "οργή"
+      ]
     },
     {
       "de": "Scham",
@@ -4115,7 +4197,9 @@
       "exampleDe": "Er empfand Scham, nachdem er seine Eltern belogen hatte.",
       "exampleEl": "Ένιωσε ντροπή αφού είπε ψέματα στους γονείς του.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schuld",
@@ -4125,7 +4209,9 @@
       "exampleDe": "Nachdem ich ihren Geburtstag vergessen hatte, plagte mich die Schuld.",
       "exampleEl": "Ένιωσα μεγάλη ενοχή όταν ξέχασα τα γενέθλιά της.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Neid",
@@ -4135,7 +4221,11 @@
       "exampleDe": "Sie sah das neue Auto ihrer Freundin mit Neid an.",
       "exampleEl": "Κοίταξε το καινούργιο αυτοκίνητο της φίλης της με ζήλια.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "φθόνος"
+      ]
     },
     {
       "de": "Einsamkeit",
@@ -4145,7 +4235,9 @@
       "exampleDe": "Viele alte Menschen leiden unter Einsamkeit.",
       "exampleEl": "Πολλοί ηλικιωμένοι υποφέρουν από μοναξιά.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Glück",
@@ -4155,7 +4247,9 @@
       "exampleDe": "Geld kann kein Glück kaufen.",
       "exampleEl": "Τα λεφτά δεν αγοράζουν την ευτυχία.",
       "topic": "feelings",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "fröhlich",
@@ -4165,7 +4259,13 @@
       "exampleDe": "Morgens ist sie immer fröhlich.",
       "exampleEl": "Είναι πάντα χαρούμενη το πρωί.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "heiter"
+      ],
+      "altEl": [
+        "κεφάτος"
+      ]
     },
     {
       "de": "deprimiert",
@@ -4175,7 +4275,11 @@
       "exampleDe": "Er war deprimiert, nachdem er seine Arbeit verloren hatte.",
       "exampleEl": "Ένιωσε καταθλιπτικός αφού έχασε τη δουλειά του.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "niedergeschlagen"
+      ],
+      "altEl": []
     },
     {
       "de": "beschämt",
@@ -4185,7 +4289,9 @@
       "exampleDe": "Er war beschämt über sein schlechtes Benehmen.",
       "exampleEl": "Ήταν ντροπιασμένος για την κακή του συμπεριφορά.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "schuldig",
@@ -4195,7 +4301,9 @@
       "exampleDe": "Ich fühle mich schuldig, weil ich dich nicht angerufen habe.",
       "exampleEl": "Νιώθω ένοχος που δεν σε πήρα τηλέφωνο.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "selbstbewusst",
@@ -4205,7 +4313,14 @@
       "exampleDe": "Sie ist zuversichtlich, dass sie die Prüfung besteht.",
       "exampleEl": "Είναι σίγουρη ότι θα περάσει το διαγώνισμα.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "selbstsicher",
+        "zuversichtlich"
+      ],
+      "altEl": [
+        "σίγουρος"
+      ]
     },
     {
       "de": "optimistisch",
@@ -4215,7 +4330,9 @@
       "exampleDe": "Ich bin optimistisch, was die Zukunft angeht.",
       "exampleEl": "Είμαι αισιόδοξος για το μέλλον.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "pessimistisch",
@@ -4225,7 +4342,9 @@
       "exampleDe": "Sei nicht so pessimistisch; es wird schon gut gehen.",
       "exampleEl": "Μην είσαι τόσο απαισιόδοξος· όλα θα πάνε καλά.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "emotional",
@@ -4235,7 +4354,11 @@
       "exampleDe": "Der Film war sehr emotional.",
       "exampleEl": "Η ταινία ήταν πολύ συναισθηματική.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "gefühlvoll"
+      ],
+      "altEl": []
     },
     {
       "de": "sensibel",
@@ -4245,7 +4368,11 @@
       "exampleDe": "Sie ist sehr sensibel und weint schnell.",
       "exampleEl": "Είναι πολύ ευαίσθητη και κλαίει εύκολα.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "empfindlich"
+      ],
+      "altEl": []
     },
     {
       "de": "romantisch",
@@ -4255,7 +4382,9 @@
       "exampleDe": "Sie hatten ein romantisches Abendessen am Meer.",
       "exampleEl": "Έφαγαν ένα ρομαντικό δείπνο δίπλα στη θάλασσα.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "egoistisch",
@@ -4265,7 +4394,11 @@
       "exampleDe": "Sei nicht egoistisch; teil dein Spielzeug.",
       "exampleEl": "Μην είσαι εγωιστής· μοίρασε τα παιχνίδια σου.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "selbstsüchtig"
+      ],
+      "altEl": []
     },
     {
       "de": "gierig",
@@ -4275,7 +4408,13 @@
       "exampleDe": "Der gierige Junge aß alle Kekse.",
       "exampleEl": "Το άπληστο αγόρι έφαγε όλα τα μπισκότα.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "habgierig"
+      ],
+      "altEl": [
+        "λαίμαργος"
+      ]
     },
     {
       "de": "stur",
@@ -4285,7 +4424,12 @@
       "exampleDe": "Mein Großvater ist sehr stur.",
       "exampleEl": "Ο παππούς μου είναι πολύ πεισματάρης.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "dickköpfig",
+        "starrsinnig"
+      ],
+      "altEl": []
     },
     {
       "de": "gesprächig",
@@ -4295,7 +4439,13 @@
       "exampleDe": "Meine Schwester ist auf Partys sehr gesprächig.",
       "exampleEl": "Η αδερφή μου είναι πολύ ομιλητική στα πάρτι.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "redselig"
+      ],
+      "altEl": [
+        "φλύαρος"
+      ]
     },
     {
       "de": "zuverlässig",
@@ -4305,7 +4455,13 @@
       "exampleDe": "Er ist ein zuverlässiger Freund.",
       "exampleEl": "Είναι ένας αξιόπιστος φίλος.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "verlässlich"
+      ],
+      "altEl": [
+        "έμπιστος"
+      ]
     },
     {
       "de": "ehrgeizig",
@@ -4315,7 +4471,11 @@
       "exampleDe": "Sie ist eine junge, ehrgeizige Anwältin.",
       "exampleEl": "Είναι μια νέα και φιλόδοξη δικηγόρος.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "ambitioniert"
+      ],
+      "altEl": []
     },
     {
       "de": "arrogant",
@@ -4325,7 +4485,12 @@
       "exampleDe": "Er ist so arrogant, dass ihn niemand mag.",
       "exampleEl": "Είναι τόσο αλαζονικός που δεν τον συμπαθεί κανείς.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "überheblich",
+        "eingebildet"
+      ],
+      "altEl": []
     },
     {
       "de": "naiv",
@@ -4335,7 +4500,9 @@
       "exampleDe": "Sie war zu naiv, um die Gefahr zu sehen.",
       "exampleEl": "Ήταν πολύ αφελής για να δει τον κίνδυνο.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "grausam",
@@ -4345,7 +4512,9 @@
       "exampleDe": "Es ist grausam, einen Hund den ganzen Tag allein zu lassen.",
       "exampleEl": "Είναι σκληρό να αφήνεις έναν σκύλο μόνο όλη μέρα.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "charmant",
@@ -4355,7 +4524,11 @@
       "exampleDe": "Sie ist eine charmante Frau.",
       "exampleEl": "Είναι μια γοητευτική γυναίκα.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "reizend"
+      ],
+      "altEl": []
     },
     {
       "de": "nervig",
@@ -4365,7 +4538,13 @@
       "exampleDe": "Dieses Geräusch ist wirklich nervig.",
       "exampleEl": "Αυτός ο θόρυβος είναι πραγματικά ενοχλητικός.",
       "topic": "feelings",
-      "pos": "adj"
+      "pos": "adj",
+      "altDe": [
+        "lästig"
+      ],
+      "altEl": [
+        "εκνευριστικός"
+      ]
     },
     {
       "de": "bewundern",
@@ -4375,7 +4554,9 @@
       "exampleDe": "Ich bewundere meine Mutter für ihre Stärke.",
       "exampleEl": "Θαυμάζω τη μητέρα μου για τη δύναμή της.",
       "topic": "feelings",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "bereuen",
@@ -4385,7 +4566,9 @@
       "exampleDe": "Ich bereue, was ich gestern gesagt habe.",
       "exampleEl": "Μετανιώνω γι' αυτά που είπα χθες.",
       "topic": "feelings",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "aufmuntern",
@@ -4395,7 +4578,11 @@
       "exampleDe": "Ich möchte dich ein bisschen aufmuntern.",
       "exampleEl": "Φτιάξε το κέφι σου! Τα πράγματα θα καλυτερέψουν.",
       "topic": "feelings",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": [
+        "ανεβάζω το κέφι"
+      ]
     },
     {
       "de": "sich verlieben",
@@ -4405,7 +4592,9 @@
       "exampleDe": "Sie haben sich im Studium verliebt.",
       "exampleEl": "Ερωτεύτηκαν στο πανεπιστήμιο.",
       "topic": "feelings",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "sich trennen",
@@ -4415,7 +4604,11 @@
       "exampleDe": "Sie haben sich nach zwei Jahren getrennt.",
       "exampleEl": "Χώρισαν μετά από δύο χρόνια.",
       "topic": "feelings",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [
+        "Schluss machen"
+      ],
+      "altEl": []
     },
     {
       "de": "trösten",
@@ -4425,7 +4618,9 @@
       "exampleDe": "Sie versuchte, das weinende Kind zu trösten.",
       "exampleEl": "Προσπάθησε να παρηγορήσει το παιδί που έκλαιγε.",
       "topic": "feelings",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Grundschule",
@@ -4435,7 +4630,11 @@
       "exampleDe": "Meine kleine Schwester geht in die Grundschule.",
       "exampleEl": "Η μικρή μου αδερφή πηγαίνει στο δημοτικό σχολείο.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "δημοτικό"
+      ]
     },
     {
       "de": "weiterführende Schule",
@@ -4445,7 +4644,11 @@
       "exampleDe": "Welche weiterführende Schule besuchst du?",
       "exampleEl": "Παίζει μπάσκετ στην ομάδα του λυκείου.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Oberschule"
+      ],
+      "altEl": []
     },
     {
       "de": "Fakultät",
@@ -4455,7 +4658,9 @@
       "exampleDe": "Sie arbeitet an der medizinischen Fakultät.",
       "exampleEl": "Εργάζεται στην ιατρική σχολή.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schüler",
@@ -4465,7 +4670,9 @@
       "exampleDe": "Jeder Schüler bekommt ein neues Buch.",
       "exampleEl": "Κάθε μαθητής παίρνει ένα καινούργιο βιβλίο.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Mitschüler",
@@ -4475,7 +4682,11 @@
       "exampleDe": "Ein Mitschüler hat mir einen Stift geliehen.",
       "exampleEl": "Ο συμμαθητής μου μού δάνεισε ένα στυλό.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Klassenkamerad"
+      ],
+      "altEl": []
     },
     {
       "de": "Schulleiter",
@@ -4485,7 +4696,11 @@
       "exampleDe": "Der Schulleiter sprach mit den Eltern.",
       "exampleEl": "Ο διευθυντής μίλησε στους γονείς.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Rektor"
+      ],
+      "altEl": []
     },
     {
       "de": "Professor",
@@ -4495,7 +4710,9 @@
       "exampleDe": "Der Professor hielt eine interessante Vorlesung.",
       "exampleEl": "Ο καθηγητής έκανε μια ενδιαφέρουσα διάλεξη.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Nachhilfelehrer",
@@ -4505,7 +4722,13 @@
       "exampleDe": "Ich habe einen Nachhilfelehrer für Mathe.",
       "exampleEl": "Έχω ιδιαίτερο καθηγητή στα μαθηματικά.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Privatlehrer"
+      ],
+      "altEl": [
+        "ιδιαίτερος δάσκαλος"
+      ]
     },
     {
       "de": "Klassenzimmer",
@@ -4515,7 +4738,13 @@
       "exampleDe": "Das Klassenzimmer war still.",
       "exampleEl": "Η τάξη ήταν ήσυχη.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Klassenraum"
+      ],
+      "altEl": [
+        "τάξη"
+      ]
     },
     {
       "de": "Tafel",
@@ -4525,7 +4754,11 @@
       "exampleDe": "Die Lehrerin schrieb das Datum an die Tafel.",
       "exampleEl": "Ο δάσκαλος έγραψε την ημερομηνία στον μαυροπίνακα.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Kreidetafel"
+      ],
+      "altEl": []
     },
     {
       "de": "Radiergummi",
@@ -4535,7 +4768,9 @@
       "exampleDe": "Kann ich deinen Radiergummi leihen?",
       "exampleEl": "Μπορώ να δανειστώ τη γόμα σου;",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Lineal",
@@ -4545,7 +4780,9 @@
       "exampleDe": "Zieh mit einem Lineal eine gerade Linie.",
       "exampleEl": "Χρησιμοποίησε έναν χάρακα για να τραβήξεις μια ευθεία γραμμή.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Semester",
@@ -4555,7 +4792,9 @@
       "exampleDe": "Das Semester beginnt im Oktober.",
       "exampleEl": "Το χειμερινό εξάμηνο αρχίζει τον Σεπτέμβριο.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Schuljahr",
@@ -4565,7 +4804,11 @@
       "exampleDe": "Das Schuljahr endet im Juni.",
       "exampleEl": "Η σχολική χρονιά τελειώνει τον Ιούνιο.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "σχολικό έτος"
+      ]
     },
     {
       "de": "Einschreibung",
@@ -4575,7 +4818,12 @@
       "exampleDe": "Die Einschreibung für den Kurs beginnt am Montag.",
       "exampleEl": "Η εγγραφή στο μάθημα ξεκινά τη Δευτέρα.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Immatrikulation",
+        "Anmeldung"
+      ],
+      "altEl": []
     },
     {
       "de": "Studiengebühr",
@@ -4585,7 +4833,9 @@
       "exampleDe": "Die Studiengebühren sind sehr hoch.",
       "exampleEl": "Τα δίδακτρα είναι πολύ υψηλά.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Stipendium",
@@ -4595,7 +4845,9 @@
       "exampleDe": "Sie hat ein Stipendium für ein Studium in Kanada gewonnen.",
       "exampleEl": "Κέρδισε μια υποτροφία για να σπουδάσει στον Καναδά.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Bachelor",
@@ -4605,7 +4857,11 @@
       "exampleDe": "Sie hat einen Bachelor in Biologie.",
       "exampleEl": "Έχει πτυχίο στη βιολογία.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bachelorabschluss"
+      ],
+      "altEl": []
     },
     {
       "de": "Master",
@@ -4615,7 +4871,11 @@
       "exampleDe": "Er möchte einen Master in Wirtschaft machen.",
       "exampleEl": "Θέλει να κάνει μεταπτυχιακό στα οικονομικά.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Masterabschluss"
+      ],
+      "altEl": []
     },
     {
       "de": "Promotion",
@@ -4625,7 +4885,13 @@
       "exampleDe": "Sie arbeitet an ihrer Promotion in Chemie.",
       "exampleEl": "Κάνει το διδακτορικό της στη χημεία.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Doktortitel"
+      ],
+      "altEl": [
+        "διδακτορικό δίπλωμα"
+      ]
     },
     {
       "de": "Diplom",
@@ -4635,7 +4901,9 @@
       "exampleDe": "Sie hat ihr Diplom an die Wand gehängt.",
       "exampleEl": "Κρέμασε το δίπλωμα στον τοίχο.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Zertifikat",
@@ -4645,7 +4913,11 @@
       "exampleDe": "Nach dem Kurs habe ich ein Zertifikat bekommen.",
       "exampleEl": "Πήρα πιστοποιητικό μετά το μάθημα.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Bescheinigung"
+      ],
+      "altEl": []
     },
     {
       "de": "abschließen",
@@ -4655,7 +4927,9 @@
       "exampleDe": "Ich werde nächsten Juni mein Studium abschließen.",
       "exampleEl": "Θα αποφοιτήσω από το πανεπιστήμιο τον επόμενο Ιούνιο.",
       "topic": "education",
-      "pos": "verb"
+      "pos": "verb",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Abschlussarbeit",
@@ -4665,7 +4939,11 @@
       "exampleDe": "Sie schreibt ihre Abschlussarbeit über den Klimawandel.",
       "exampleEl": "Γράφει τη διπλωματική εργασία της για την κλιματική αλλαγή.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": [
+        "διατριβή"
+      ]
     },
     {
       "de": "Aufsatz",
@@ -4675,7 +4953,11 @@
       "exampleDe": "Wir müssen als Hausaufgabe einen Aufsatz schreiben.",
       "exampleEl": "Πρέπει να γράψουμε μια έκθεση για το σπίτι.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Essay"
+      ],
+      "altEl": []
     },
     {
       "de": "Geografie",
@@ -4685,7 +4967,11 @@
       "exampleDe": "Geografie ist mein Lieblingsfach.",
       "exampleEl": "Η γεωγραφία είναι το αγαπημένο μου μάθημα.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Erdkunde"
+      ],
+      "altEl": []
     },
     {
       "de": "Physik",
@@ -4695,7 +4981,9 @@
       "exampleDe": "Physik erklärt, warum Dinge fallen.",
       "exampleEl": "Η φυσική εξηγεί γιατί πέφτουν τα πράγματα.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Chemie",
@@ -4705,7 +4993,9 @@
       "exampleDe": "In Chemie haben wir heute ein Experiment gemacht.",
       "exampleEl": "Κάναμε ένα πείραμα στη χημεία σήμερα.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Biologie",
@@ -4715,7 +5005,9 @@
       "exampleDe": "In Biologie haben wir Zellen durchgenommen.",
       "exampleEl": "Μελετήσαμε τα κύτταρα στο μάθημα της βιολογίας.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Literatur",
@@ -4725,7 +5017,9 @@
       "exampleDe": "Sie studiert englische Literatur.",
       "exampleEl": "Σπουδάζει αγγλική λογοτεχνία.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Sportunterricht",
@@ -4735,7 +5029,13 @@
       "exampleDe": "Wir haben mittwochs Sportunterricht.",
       "exampleEl": "Έχουμε γυμναστική κάθε Τετάρτη.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Sport"
+      ],
+      "altEl": [
+        "φυσική αγωγή"
+      ]
     },
     {
       "de": "Informatik",
@@ -4745,7 +5045,9 @@
       "exampleDe": "Sie studiert Informatik.",
       "exampleEl": "Σπουδάζει πληροφορική στο κολέγιο.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Philosophie",
@@ -4755,7 +5057,9 @@
       "exampleDe": "Er liest ein Buch über Philosophie.",
       "exampleEl": "Διαβάζει ένα βιβλίο για τη φιλοσοφία.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [],
+      "altEl": []
     },
     {
       "de": "Studentenwohnheim",
@@ -4765,7 +5069,11 @@
       "exampleDe": "Ich wohne in einem Studentenwohnheim auf dem Campus.",
       "exampleEl": "Μένω σε φοιτητική εστία στην πανεπιστημιούπολη.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Wohnheim"
+      ],
+      "altEl": []
     },
     {
       "de": "Spickzettel",
@@ -4775,7 +5083,11 @@
       "exampleDe": "Er hat einen Spickzettel im Ärmel versteckt.",
       "exampleEl": "Έκρυψε ένα σκονάκι στο μανίκι του.",
       "topic": "education",
-      "pos": "noun"
+      "pos": "noun",
+      "altDe": [
+        "Schummelzettel"
+      ],
+      "altEl": []
     },
     {
       "de": "Tastatur",
