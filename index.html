@@ -164,7 +164,7 @@ function goHome(){show('home');renderHome()}
 const WRONG_DECK_ID='__wrong_words__';
 function isWrongWord(c){return !c.excludedFromRevision&&(!!c.everWrong||c.scoreState==='wrong_pending'||c.scoreState==='lost')}
 function wrongWordCards(){return data.cards.filter(isWrongWord)}
-function deckCards(id){return id===WRONG_DECK_ID?wrongWordCards():data.cards.filter(c=>c.deckId===id)}
+function deckCards(id){const extra=data.deckMemberships?.[id]||[];if(id===WRONG_DECK_ID){const automatic=wrongWordCards();return [...new Map([...automatic,...data.cards.filter(c=>extra.includes(c.id))].map(c=>[c.id,c])).values()]}const removed=data.removedFromDecks?.[id]||[];return data.cards.filter(c=>(c.deckId===id&&!removed.includes(c.id))||extra.includes(c.id))}
 function due(c){return !c.dueAt||c.dueAt<=Date.now()}
 function renderHome(){
  document.getElementById('totalCards').textContent=data.cards.length;
