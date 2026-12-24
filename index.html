@@ -264,8 +264,8 @@ function articleRule(c,article){
  }else{
   if(n.endsWith('chen')||n.endsWith('lein'))rules.push('Diminutives ending in -chen or -lein are neuter (das).');
   if(n.endsWith('ment'))rules.push('Nouns ending in -ment are neuter (das).');
-  if(n.endsWith('um'))rules.push('Nouns ending in -um are neuter (das).');
   if(n.endsWith('ium'))rules.push('Nouns ending in -ium are neuter (das).');
+  else if(n.endsWith('um'))rules.push('Nouns ending in -um are neuter (das).');
   if(/^(essen|schlafen|schwimmen|lesen|schreiben|lernen|reisen|arbeiten|laufen|wandern|rauchen|warten|reden|kochen)$/.test(n))rules.push('Infinitives used as nouns are neuter (das).');
   if(/^(sofa|hobby|baby|team|internet|smartphone|radio|kino)$/.test(n))rules.push('This is a common neuter loanword; many loanwords use das, but this is not a universal rule.');
  }
