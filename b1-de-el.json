@@ -1530,7 +1530,9 @@
       "topic": "household",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "ηλεκτροτεχνίτης"
+      ]
     },
     {
       "de": "Handwerker",
@@ -1543,7 +1545,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "πολυτεχνίτης"
+        "πολυτεχνίτης",
+        "τεχνίτης"
       ]
     },
     {
@@ -1827,7 +1830,9 @@
       "altDe": [
         "Po"
       ],
-      "altEl": []
+      "altEl": [
+        "οπίσθια"
+      ]
     },
     {
       "de": "Lunge",
@@ -2102,7 +2107,9 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "τραύμα"
+      ]
     },
     {
       "de": "Verbrennung",
@@ -2326,7 +2333,9 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "κύηση"
+      ]
     },
     {
       "de": "Behinderung",
@@ -2739,7 +2748,9 @@
       "topic": "health",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "αναπηρική καρέκλα"
+      ]
     },
     {
       "de": "Krücken",
@@ -2753,7 +2764,9 @@
       "altDe": [
         "Gehstützen"
       ],
-      "altEl": []
+      "altEl": [
+        "δεκανίκια"
+      ]
     },
     {
       "de": "Patient",
@@ -2956,7 +2969,9 @@
       "topic": "transport",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "χειραποσκευές"
+      ]
     },
     {
       "de": "Check-in",
