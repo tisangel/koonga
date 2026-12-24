@@ -85,3 +85,5 @@ References: [PONS: Mutterschutz](https://de.pons.com/übersetzung/deutsch-griech
 | Everyday B1 | Glühbirne (die), plural Glühbirnen | PONS: feminine, plural *-n*; *λάμπα*, *γλόμπος*, *λαμπτήρας*. | Keep *λαμπτήρας* and add common alternatives. |
 | Everyday B1 | Verlängerungskabel (das), plural Verlängerungskabel | PONS identifies it as neuter and gives *καλώδιο επέκτασης*; also lists *μπαλαντέζα*. | Keep colloquial *μπαλαντέζα* and add the transparent equivalent. |
 | Everyday B1 | Wasserhahn (der), plural Wasserhähne | PONS: masculine, plural *-hähne*; *βρύση*. | Keep translation and noun metadata. |
+
+| Everyday B1 | Säge (die), plural Sägen | πριόνι | PONS lists feminine *Säge*, plural *-n*, with tool sense *πριόνι* (neuter). | Keep translation and noun metadata. |
