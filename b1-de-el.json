@@ -2030,6 +2030,446 @@
       "exampleEl": "Ο γιατρός είναι τώρα με έναν ασθενή.",
       "topic": "health",
       "pos": "noun"
+    },
+    {
+      "de": "Eisenbahn",
+      "article": "die",
+      "plural": "Eisenbahnen",
+      "el": "σιδηρόδρομος",
+      "exampleDe": "Die Eisenbahn verläuft am Fluss entlang.",
+      "exampleEl": "Ο σιδηρόδρομος περνάει δίπλα από το ποτάμι.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Waggon",
+      "article": "der",
+      "plural": "Waggons",
+      "el": "βαγόνι",
+      "exampleDe": "Unsere Plätze sind im letzten Waggon.",
+      "exampleEl": "Οι θέσεις μας είναι στο τελευταίο βαγόνι.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Zugbegleiter",
+      "article": "der",
+      "plural": "Zugbegleiter",
+      "el": "ελεγκτής",
+      "exampleDe": "Der Zugbegleiter hat unsere Fahrkarten kontrolliert.",
+      "exampleEl": "Ο ελεγκτής έλεγξε τα εισιτήριά μας.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Fahrkartenkontrolleur",
+      "article": "der",
+      "plural": "Fahrkartenkontrolleure",
+      "el": "ελεγκτής εισιτηρίων",
+      "exampleDe": "An der nächsten Haltestelle ist ein Fahrkartenkontrolleur eingestiegen.",
+      "exampleEl": "Ένας ελεγκτής εισιτηρίων ανέβηκε στην επόμενη στάση.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Anschluss",
+      "article": "der",
+      "plural": "Anschlüsse",
+      "el": "ανταπόκριση",
+      "exampleDe": "Wir haben unseren Anschluss in Chicago verpasst.",
+      "exampleEl": "Χάσαμε την ανταπόκρισή μας στο Σικάγο.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Einzelfahrkarte",
+      "article": "die",
+      "plural": "Einzelfahrkarten",
+      "el": "απλό εισιτήριο",
+      "exampleDe": "Ich hätte gern eine Einzelfahrkarte nach Hamburg.",
+      "exampleEl": "Θα ήθελα ένα απλό εισιτήριο για τη Βοστώνη.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Rückfahrkarte",
+      "article": "die",
+      "plural": "Rückfahrkarten",
+      "el": "εισιτήριο με επιστροφή",
+      "exampleDe": "Ich habe eine Rückfahrkarte nach München gekauft.",
+      "exampleEl": "Αγόρασα εισιτήριο με επιστροφή για το Μαϊάμι.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Monatskarte",
+      "article": "die",
+      "plural": "Monatskarten",
+      "el": "κάρτα απεριορίστων διαδρομών",
+      "exampleDe": "Ich fahre mit einer Monatskarte zur Arbeit.",
+      "exampleEl": "Χρησιμοποιώ μηνιαία κάρτα για να πηγαίνω στη δουλειά.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Fahrpreis",
+      "article": "der",
+      "plural": "Fahrpreise",
+      "el": "ναύλο",
+      "exampleDe": "Der Fahrpreis für den Bus beträgt zwei Euro.",
+      "exampleEl": "Το ναύλο του λεωφορείου είναι δύο ευρώ.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Fahrkartenautomat",
+      "article": "der",
+      "plural": "Fahrkartenautomaten",
+      "el": "μηχάνημα έκδοσης εισιτηρίων",
+      "exampleDe": "Der Fahrkartenautomat nimmt nur Karten.",
+      "exampleEl": "Το μηχάνημα έκδοσης εισιτηρίων δέχεται μόνο κάρτες.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Fahrkartenschalter",
+      "article": "der",
+      "plural": "Fahrkartenschalter",
+      "el": "εκδοτήριο εισιτηρίων",
+      "exampleDe": "Der Fahrkartenschalter schließt um sechs Uhr.",
+      "exampleEl": "Το εκδοτήριο εισιτηρίων κλείνει στις έξι.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "entwerten",
+      "article": "",
+      "plural": "",
+      "el": "ακυρώνω",
+      "exampleDe": "Denk daran, deine Fahrkarte vor dem Einsteigen zu entwerten.",
+      "exampleEl": "Θυμήσου να ακυρώσεις το εισιτήριό σου πριν επιβιβαστείς.",
+      "topic": "transport",
+      "pos": "verb"
+    },
+    {
+      "de": "erste Klasse",
+      "article": "die",
+      "plural": "",
+      "el": "πρώτη θέση",
+      "exampleDe": "Wir sind in der ersten Klasse gereist.",
+      "exampleEl": "Ταξιδέψαμε στην πρώτη θέση.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Handgepäck",
+      "article": "das",
+      "plural": "",
+      "el": "χειραποσκευή",
+      "exampleDe": "Mein Handgepäck passt unter den Sitz.",
+      "exampleEl": "Η χειραποσκευή μου χωράει κάτω από το κάθισμα.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Check-in",
+      "article": "das",
+      "plural": "Check-ins",
+      "el": "τσεκ-ιν",
+      "exampleDe": "Der Check-in öffnet drei Stunden vor dem Flug.",
+      "exampleEl": "Το τσεκ-ιν ανοίγει τρεις ώρες πριν από την πτήση.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Bordkarte",
+      "article": "die",
+      "plural": "Bordkarten",
+      "el": "κάρτα επιβίβασης",
+      "exampleDe": "Bitte zeigen Sie Ihre Bordkarte.",
+      "exampleEl": "Παρακαλώ δείξτε την κάρτα επιβίβασης σας.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Gate",
+      "article": "das",
+      "plural": "Gates",
+      "el": "πύλη",
+      "exampleDe": "Unser Flug geht von Gate 12 ab.",
+      "exampleEl": "Η πτήση μας φεύγει από την πύλη δώδεκα.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Terminal",
+      "article": "das",
+      "plural": "Terminals",
+      "el": "αεροσταθμός",
+      "exampleDe": "Der Bus fährt zwischen den beiden Terminals.",
+      "exampleEl": "Το λεωφορείο κάνει δρομολόγια ανάμεσα στους δύο αεροσταθμούς.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "abheben",
+      "article": "",
+      "plural": "",
+      "el": "απογειώνομαι",
+      "exampleDe": "Das Flugzeug wird in zehn Minuten abheben.",
+      "exampleEl": "Το αεροπλάνο θα απογειωθεί σε δέκα λεπτά.",
+      "topic": "transport",
+      "pos": "verb"
+    },
+    {
+      "de": "Flugbegleiter",
+      "article": "der",
+      "plural": "Flugbegleiter",
+      "el": "αεροσυνοδός",
+      "exampleDe": "Der Flugbegleiter hat uns Wasser gebracht.",
+      "exampleEl": "Η αεροσυνοδός μας έφερε λίγο νερό.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Sicherheitskontrolle",
+      "article": "die",
+      "plural": "Sicherheitskontrollen",
+      "el": "έλεγχος ασφαλείας",
+      "exampleDe": "Die Sicherheitskontrolle hat zwanzig Minuten gedauert.",
+      "exampleEl": "Ο έλεγχος ασφαλείας κράτησε είκοσι λεπτά.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Fundbüro",
+      "article": "das",
+      "plural": "Fundbüros",
+      "el": "γραφείο απολεσθέντων",
+      "exampleDe": "Ich habe im Fundbüro nach meiner Tasche gefragt.",
+      "exampleEl": "Ρώτησα στο γραφείο απολεσθέντων για την τσάντα μου.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Reisebüro",
+      "article": "das",
+      "plural": "Reisebüros",
+      "el": "ταξιδιωτικό γραφείο",
+      "exampleDe": "Wir haben unsere Reise über ein Reisebüro gebucht.",
+      "exampleEl": "Κλείσαμε το ταξίδι μας μέσω ενός ταξιδιωτικού γραφείου.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Reiseleiter",
+      "article": "der",
+      "plural": "Reiseleiter",
+      "el": "ξεναγός",
+      "exampleDe": "Unser Reiseleiter sprach drei Sprachen.",
+      "exampleEl": "Ο ξεναγός μας μιλούσε τρεις γλώσσες.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Hostel",
+      "article": "das",
+      "plural": "Hostels",
+      "el": "ξενώνας νεότητας",
+      "exampleDe": "Wir haben in einem billigen Hostel am Bahnhof übernachtet.",
+      "exampleEl": "Μείναμε σε έναν φθηνό ξενώνα νεότητας κοντά στο σταθμό.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Rezeption",
+      "article": "die",
+      "plural": "Rezeptionen",
+      "el": "ρεσεψιόν",
+      "exampleDe": "Bitte geben Sie Ihren Schlüssel an der Rezeption ab.",
+      "exampleEl": "Παρακαλώ αφήστε το κλειδί σας στη ρεσεψιόν.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Check-out",
+      "article": "das",
+      "plural": "Check-outs",
+      "el": "τσεκ-άουτ",
+      "exampleDe": "Der Check-out ist um elf Uhr morgens.",
+      "exampleEl": "Το τσεκ-άουτ είναι στις έντεκα το πρωί.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Einzelzimmer",
+      "article": "das",
+      "plural": "Einzelzimmer",
+      "el": "μονόκλινο δωμάτιο",
+      "exampleDe": "Ich möchte ein Einzelzimmer buchen.",
+      "exampleEl": "Θα ήθελα να κλείσω ένα μονόκλινο δωμάτιο.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Doppelzimmer",
+      "article": "das",
+      "plural": "Doppelzimmer",
+      "el": "δίκλινο δωμάτιο",
+      "exampleDe": "Wir haben ein Doppelzimmer für drei Nächte reserviert.",
+      "exampleEl": "Κλείσαμε ένα δίκλινο δωμάτιο για τρεις βραδιές.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Fähre",
+      "article": "die",
+      "plural": "Fähren",
+      "el": "φέρι",
+      "exampleDe": "Wir sind mit der Fähre zur Insel gefahren.",
+      "exampleEl": "Πήραμε το φέρι για το νησί.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Kreuzfahrt",
+      "article": "die",
+      "plural": "Kreuzfahrten",
+      "el": "κρουαζιέρα",
+      "exampleDe": "Sie haben zum Jahrestag eine Kreuzfahrt gemacht.",
+      "exampleEl": "Πήγαν σε κρουαζιέρα για την επέτειό τους.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Kapitän",
+      "article": "der",
+      "plural": "Kapitäne",
+      "el": "καπετάνιος",
+      "exampleDe": "Der Kapitän hat uns an Bord begrüßt.",
+      "exampleEl": "Ο καπετάνιος μάς καλωσόρισε στο πλοίο.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Hubschrauber",
+      "article": "der",
+      "plural": "Hubschrauber",
+      "el": "ελικόπτερο",
+      "exampleDe": "Ein Hubschrauber flog über die Stadt.",
+      "exampleEl": "Ένα ελικόπτερο πέταξε πάνω από την πόλη.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Roller",
+      "article": "der",
+      "plural": "Roller",
+      "el": "σκούτερ",
+      "exampleDe": "Sie fährt mit dem Roller zur Arbeit.",
+      "exampleEl": "Πηγαίνει στη δουλειά με σκούτερ.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "trampen",
+      "article": "",
+      "plural": "",
+      "el": "κάνω οτοστόπ",
+      "exampleDe": "Sie wollten quer durchs Land trampen.",
+      "exampleEl": "Αποφάσισαν να κάνουν οτοστόπ σε όλη τη χώρα.",
+      "topic": "transport",
+      "pos": "verb"
+    },
+    {
+      "de": "Reiseziel",
+      "article": "das",
+      "plural": "Reiseziele",
+      "el": "προορισμός",
+      "exampleDe": "Was ist dein endgültiges Reiseziel?",
+      "exampleEl": "Ποιος είναι ο τελικός σου προορισμός;",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Route",
+      "article": "die",
+      "plural": "Routen",
+      "el": "διαδρομή",
+      "exampleDe": "Welche Route sollen wir in die Stadt nehmen?",
+      "exampleEl": "Ποια διαδρομή να πάρουμε για την πόλη;",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Hauptverkehrszeit",
+      "article": "die",
+      "plural": "Hauptverkehrszeiten",
+      "el": "ώρα αιχμής",
+      "exampleDe": "Vermeide es, in der Hauptverkehrszeit zu fahren.",
+      "exampleEl": "Απόφυγε την οδήγηση την ώρα αιχμής.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "pendeln",
+      "article": "",
+      "plural": "",
+      "el": "μετακινούμαι",
+      "exampleDe": "Ich pendle mit dem Zug zur Arbeit.",
+      "exampleEl": "Μετακινούμαι με τρένο προς τη δουλειά μου.",
+      "topic": "transport",
+      "pos": "verb"
+    },
+    {
+      "de": "Jetlag",
+      "article": "der",
+      "plural": "",
+      "el": "τζετ λαγκ",
+      "exampleDe": "Ich hatte nach der Reise einen schlimmen Jetlag.",
+      "exampleEl": "Είχα φοβερό τζετ λαγκ μετά το ταξίδι.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Sightseeing",
+      "article": "das",
+      "plural": "",
+      "el": "περιήγηση",
+      "exampleDe": "Wir haben den Tag mit Sightseeing in Rom verbracht.",
+      "exampleEl": "Περάσαμε τη μέρα με περιήγηση στη Ρώμη.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Reiseführer",
+      "article": "der",
+      "plural": "Reiseführer",
+      "el": "ταξιδιωτικός οδηγός",
+      "exampleDe": "Ich habe vor der Reise einen Reiseführer gekauft.",
+      "exampleEl": "Αγόρασα έναν ταξιδιωτικό οδηγό πριν από το ταξίδι.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Unterkunft",
+      "article": "die",
+      "plural": "Unterkünfte",
+      "el": "κατάλυμα",
+      "exampleDe": "Wir haben unsere Unterkunft online gebucht.",
+      "exampleEl": "Κλείσαμε το κατάλυμά μας διαδικτυακά.",
+      "topic": "transport",
+      "pos": "noun"
+    },
+    {
+      "de": "Rucksacktourist",
+      "article": "der",
+      "plural": "Rucksacktouristen",
+      "el": "ταξιδιώτης με σακίδιο",
+      "exampleDe": "Der Rucksacktourist schlief in einem billigen Hostel.",
+      "exampleEl": "Ο ταξιδιώτης με σακίδιο κοιμήθηκε σε ένα φθηνό χόστελ.",
+      "topic": "transport",
+      "pos": "noun"
     }
   ]
 }
