@@ -395,3 +395,65 @@ PONS references:
 - [PONS: Bordkarte](https://en.pons.com/translate/german-greek/%CE%BA%CE%AC%CF%81%CF%84%CE%B1)
 
 **Updated batch status:** 23 of 100 headwords have exact bilingual PONS entries inspected. The remaining 77 are not marked verified. Entries found only in monolingual spelling pages, unrelated language pairs, or dictionary index listings were not counted.
+
+
+## Additional individually inspected PONS entries — Jobangebot to Blumengeschäft batch (24 December 2026)
+
+| Deck | German headword | PONS evidence | Decision |
+|---|---|---|---|
+| Everyday B1 | Badewanne | PONS: feminine, plural *-n*; *μπανιέρα*. | Confirms current translation and noun metadata. |
+| Everyday B1 | Zahnbürste | PONS: feminine, plural *-n*; *οδοντόβουρτσα*. | Confirms current translation and noun metadata. |
+| Everyday B1 | Schimmel | PONS household/mould sense: *μούχλα* (f); horse sense separately listed. | Confirms current household-context translation. |
+| Everyday B1 | Kinderarzt | PONS lists *παιδίατρος* (m/f) for Kinderarzt/Kinderärztin. | Confirms translation and gender-neutral Greek equivalent. |
+| Everyday B1 | Thermometer | PONS: neuter; *θερμόμετρο* (nt). | Confirms translation and noun metadata. |
+| Everyday B1 | Diagnose | PONS medical entry: feminine, plural *-n*; *διάγνωση*. | Confirms translation and noun metadata. |
+| Everyday B1 | Behandlung | PONS medical/psychological sense: *θεραπεία* (f); also other context-specific senses. | Confirms current medical-context translation. |
+| Everyday B1 | Anschluss | PONS transport sense (train/aircraft connection): *ανταπόκριση* (f); other senses differ. | Confirms current transit-context translation. |
+| Everyday B1 | Route | PONS: feminine, plural *-n*; *διαδρομή* (f). | Confirms translation and noun metadata. |
+| Everyday B1 | Hauptverkehrszeit | PONS: feminine; *ώρα αιχμής*. | Confirms translation and noun metadata. |
+| Everyday B1 | Jetlag | PONS Greek–German entry: *τζετ-λάγκ* maps to Jetlag. | Keep current transliteration; add PONS hyphenated spelling as accepted alternative. |
+| Everyday B1 | Kasse | PONS shop/ticket-office sense: *ταμείο* (nt). | Confirms current retail-context translation. |
+| Everyday B1 | Plastiktüte | PONS: feminine, plural *-n*; *πλαστική σακούλα* (f). | Confirms translation and noun metadata. |
+| Everyday B1 | Kiosk | PONS: masculine; *περίπτερο* (nt). | Confirms translation and noun metadata. |
+| Everyday B1 | Schaufenster | PONS Greek–German entry: *βιτρίνα* (f) maps to Schaufenster. | Confirms translation. |
+| Everyday B1 | Kassierer | PONS Greek–German entry: *ταμίας* (m/f) maps to Kassierer(in). | Confirms translation and supports masculine/feminine use. |
+| Everyday B1 | Reisebüro | PONS: neuter; *ταξιδιωτικό γραφείο* (nt). | Confirms translation and noun metadata. |
+| Everyday B1 | Kapitän | PONS ship-captain sense: *καπετάνιος* and *πλοίαρχος* (m); aircraft captain = *κυβερνήτης*. | Keep current everyday gloss; add *πλοίαρχος* as a more formal/maritime alternative. |
+| Everyday B1 | Sirup | PONS Greek–German entry: *σιρόπι* (nt) maps to Sirup. | Confirms translation. |
+| Everyday B1 | Schmerzmittel | PONS Greek–German entry: *παυσίπονο* (nt) maps to Schmerzmittel. | Confirms translation. |
+| Everyday B1 | abheben | PONS Greek–German entry: *απογειώνομαι* maps to abheben/starten in the aviation sense. | Confirms translation for the aircraft-takeoff context. |
+| Everyday B1 | Flugbegleiter | PONS Greek–German entry: *αεροσυνοδός* (m/f) maps to Flugbegleiter(in). | Confirms translation and gender-neutral Greek equivalent. |
+| Everyday B1 | Einzelzimmer | PONS Greek–German entry: *μονόκλινο δωμάτιο* maps to Einzelzimmer. | Confirms translation. |
+| Everyday B1 | Sicherheitskontrolle | PONS Greek–German phrase: *έλεγχος ασφαλείας (σε αεροδρόμιο)* maps to Sicherheitskontrolle. | Confirms airport-context translation. |
+| Everyday B1 | zurückgeben | PONS Greek–German entry: *επιστρέφω* includes the sense “give back/return”. | Confirms translation. |
+| Everyday B1 | Kaufhaus | PONS Greek–German entry: *πολυκατάστημα* maps to Kaufhaus. | Confirms translation. |
+
+References:
+- [PONS: Badewanne](https://de.pons.com/übersetzung/deutsch-griechisch/Badewanne)
+- [PONS: Zahnbürste](https://de.pons.com/übersetzung/deutsch-griechisch/Zahnbürste)
+- [PONS: Schimmel](https://de.pons.com/übersetzung/deutsch-griechisch/Schimmel)
+- [PONS: Kinderarzt](https://de.pons.com/übersetzung/deutsch-griechisch/Kinderarzt)
+- [PONS: Thermometer](https://de.pons.com/übersetzung/deutsch-griechisch/Thermometer)
+- [PONS: Diagnose](https://de.pons.com/übersetzung/deutsch-griechisch/Diagnose)
+- [PONS: Behandlung](https://de.pons.com/übersetzung/deutsch-griechisch/Behandlung)
+- [PONS: Anschluss](https://de.pons.com/übersetzung/deutsch-griechisch/Anschluss)
+- [PONS: Route](https://de.pons.com/übersetzung/deutsch-griechisch/Route)
+- [PONS: Hauptverkehrszeit](https://de.pons.com/übersetzung/deutsch-griechisch/Hauptverkehrszeit)
+- [PONS: Jetlag](https://de.pons.com/übersetzung/griechisch-deutsch/τζετ-λάγκ)
+- [PONS: Kasse](https://de.pons.com/übersetzung/deutsch-griechisch/Kasse)
+- [PONS: Plastiktüte](https://de.pons.com/übersetzung/deutsch-griechisch/Plastiktüte)
+- [PONS: Kiosk](https://de.pons.com/übersetzung/deutsch-griechisch/Kiosk)
+- [PONS: Schaufenster](https://de.pons.com/übersetzung/griechisch-deutsch/βιτρίνα)
+- [PONS: Kassierer](https://de.pons.com/übersetzung/griechisch-deutsch/ταμίας)
+- [PONS: Reisebüro](https://de.pons.com/übersetzung/deutsch-griechisch/Reisebüro)
+- [PONS: Kapitän](https://de.pons.com/übersetzung/deutsch-griechisch/πλοίαρχος)
+- [PONS: Sirup](https://de.pons.com/übersetzung/griechisch-deutsch/σιρόπι)
+- [PONS: Schmerzmittel](https://de.pons.com/übersetzung/griechisch-deutsch/παυσίπονο)
+- [PONS: abheben](https://de.pons.com/übersetzung/griechisch-deutsch/απογειώνομαι)
+- [PONS: Flugbegleiter](https://de.pons.com/übersetzung/griechisch-deutsch/αεροσυνοδός)
+- [PONS: Einzelzimmer](https://de.pons.com/übersetzung/griechisch-deutsch/δωμάτιο)
+- [PONS: Sicherheitskontrolle](https://de.pons.com/übersetzung/griechisch-deutsch/ασφάλειας)
+- [PONS: zurückgeben](https://de.pons.com/übersetzung/griechisch-deutsch/επιστρέφω)
+- [PONS: Kaufhaus](https://de.pons.com/übersetzung/griechisch-deutsch/πολυκατάστημα)
+
+**Batch status:** 26 of the 100 unchecked headwords were individually verified in this pass. The remaining 74 are not marked verified. Some PONS pages displayed a consent overlay, but the bilingual entry text was still visible in the retrieved page; no consent choice or popup rejection is claimed.
