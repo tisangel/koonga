@@ -7730,6 +7730,836 @@
       "exampleEl": "Βρήκα έναν χαμένο σκύλο στον δρόμο.",
       "topic": "emergencies",
       "pos": "adj"
+    },
+    {
+      "de": "willkommen",
+      "article": "",
+      "plural": "",
+      "el": "καλώς ήρθατε",
+      "exampleDe": "Willkommen in unserem Zuhause!",
+      "exampleEl": "Καλώς ήρθατε στο σπίτι μας!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "guten Nachmittag",
+      "article": "",
+      "plural": "",
+      "el": "καλό απόγευμα",
+      "exampleDe": "Guten Nachmittag, wie kann ich Ihnen helfen?",
+      "exampleEl": "Καλό απόγευμα, πώς μπορώ να σας βοηθήσω;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "hi",
+      "article": "",
+      "plural": "",
+      "el": "γεια",
+      "exampleDe": "Hi, Tom! Wie geht's?",
+      "exampleEl": "Γεια σου, Τομ! Τι κάνεις;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wie bitte",
+      "article": "",
+      "plural": "",
+      "el": "πώς",
+      "exampleDe": "Wie bitte? Ich habe dich nicht gehört.",
+      "exampleEl": "Πώς; Δεν σε άκουσα.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "nein, danke",
+      "article": "",
+      "plural": "",
+      "el": "όχι, ευχαριστώ",
+      "exampleDe": "Nein, danke. Ich bin satt.",
+      "exampleEl": "Όχι, ευχαριστώ. Έχω χορτάσει.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ja, bitte",
+      "article": "",
+      "plural": "",
+      "el": "ναι, παρακαλώ",
+      "exampleDe": "Möchtest du Kuchen? Ja, bitte.",
+      "exampleEl": "Θέλεις λίγη τούρτα; Ναι, παρακαλώ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "macht nichts",
+      "article": "",
+      "plural": "",
+      "el": "δεν πειράζει",
+      "exampleDe": "Macht nichts, ich bin nicht böse.",
+      "exampleEl": "Δεν πειράζει, δεν θύμωσα.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "keine Sorge",
+      "article": "",
+      "plural": "",
+      "el": "μην ανησυχείς",
+      "exampleDe": "Keine Sorge, ich helfe dir.",
+      "exampleEl": "Μην ανησυχείς, θα σε βοηθήσω.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "pass auf dich auf",
+      "article": "",
+      "plural": "",
+      "el": "να προσέχεις",
+      "exampleDe": "Tschüss, pass auf dich auf!",
+      "exampleEl": "Γεια, να προσέχεις!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "einen schönen Tag",
+      "article": "",
+      "plural": "",
+      "el": "καλή μέρα",
+      "exampleDe": "Danke für Ihren Besuch. Schönen Tag noch!",
+      "exampleEl": "Ευχαριστώ που ήρθες. Καλή μέρα!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "gleichfalls",
+      "article": "",
+      "plural": "",
+      "el": "επίσης",
+      "exampleDe": "Guten Appetit! Gleichfalls.",
+      "exampleEl": "Καλή όρεξη! Επίσης.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "Gesundheit",
+      "article": "",
+      "plural": "",
+      "el": "στην υγειά σου",
+      "exampleDe": "Hatschi! Gesundheit!",
+      "exampleEl": "Αψού! Στην υγειά σου!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "gute Besserung",
+      "article": "",
+      "plural": "",
+      "el": "περαστικά",
+      "exampleDe": "Gute Besserung, Opa!",
+      "exampleEl": "Περαστικά, παππού!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "alles Gute zum Geburtstag",
+      "article": "",
+      "plural": "",
+      "el": "χρόνια πολλά",
+      "exampleDe": "Alles Gute zum Geburtstag, Maria!",
+      "exampleEl": "Χρόνια πολλά, Μαρία!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "herzlichen Glückwunsch",
+      "article": "",
+      "plural": "",
+      "el": "συγχαρητήρια",
+      "exampleDe": "Herzlichen Glückwunsch zum neuen Job!",
+      "exampleEl": "Συγχαρητήρια για τη νέα σου δουλειά!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "frohe Weihnachten",
+      "article": "",
+      "plural": "",
+      "el": "καλά Χριστούγεννα",
+      "exampleDe": "Frohe Weihnachten, ihr Lieben!",
+      "exampleEl": "Καλά Χριστούγεννα σε όλους!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "frohes neues Jahr",
+      "article": "",
+      "plural": "",
+      "el": "καλή χρονιά",
+      "exampleDe": "Frohes neues Jahr, ihr alle!",
+      "exampleEl": "Καλή χρονιά σε όλους!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "lange nicht gesehen",
+      "article": "",
+      "plural": "",
+      "el": "χαθήκαμε",
+      "exampleDe": "Lange nicht gesehen! Wie geht es dir?",
+      "exampleEl": "Χαθήκαμε! Τι κάνεις;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "mir geht's gut",
+      "article": "",
+      "plural": "",
+      "el": "είμαι καλά",
+      "exampleDe": "Wie geht's? Mir geht's gut, danke.",
+      "exampleEl": "Τι κάνεις; Είμαι καλά, ευχαριστώ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "und dir",
+      "article": "",
+      "plural": "",
+      "el": "και εσύ",
+      "exampleDe": "Mir geht's gut, danke. Und dir?",
+      "exampleEl": "Είμαι καλά, ευχαριστώ. Και εσύ;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "sprechen Sie Englisch",
+      "article": "",
+      "plural": "",
+      "el": "μιλάς αγγλικά",
+      "exampleDe": "Entschuldigung, sprechen Sie Englisch?",
+      "exampleEl": "Συγγνώμη, μιλάτε αγγλικά;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich spreche ein bisschen",
+      "article": "",
+      "plural": "",
+      "el": "μιλάω λίγο",
+      "exampleDe": "Ich spreche ein bisschen Spanisch.",
+      "exampleEl": "Μιλάω λίγο ισπανικά.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "können Sie das wiederholen",
+      "article": "",
+      "plural": "",
+      "el": "μπορείς να το επαναλάβεις",
+      "exampleDe": "Entschuldigung, können Sie das wiederholen, bitte?",
+      "exampleEl": "Συγγνώμη, μπορείτε να το επαναλάβετε, παρακαλώ;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "sprechen Sie bitte langsamer",
+      "article": "",
+      "plural": "",
+      "el": "μιλήστε πιο αργά, παρακαλώ",
+      "exampleDe": "Sprechen Sie bitte langsamer; ich lerne noch.",
+      "exampleEl": "Μιλήστε πιο αργά, παρακαλώ· ακόμα μαθαίνω.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "was bedeutet das",
+      "article": "",
+      "plural": "",
+      "el": "τι σημαίνει",
+      "exampleDe": "Ich kenne dieses Wort nicht. Was bedeutet das?",
+      "exampleEl": "Δεν ξέρω αυτή τη λέξη. Τι σημαίνει;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wie sagt man",
+      "article": "",
+      "plural": "",
+      "el": "πώς λέμε",
+      "exampleDe": "Wie sagt man „thank you“ auf Spanisch?",
+      "exampleEl": "Πώς λέμε «ευχαριστώ» στα ισπανικά;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "können Sie das aufschreiben",
+      "article": "",
+      "plural": "",
+      "el": "μπορείς να το γράψεις",
+      "exampleDe": "Ich kann es nicht buchstabieren. Kannst du das aufschreiben?",
+      "exampleEl": "Δεν μπορώ να το συλλαβίσω. Μπορείς να το γράψεις;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich lerne",
+      "article": "",
+      "plural": "",
+      "el": "μαθαίνω",
+      "exampleDe": "Ich lerne Spanisch in der Abendschule.",
+      "exampleEl": "Μαθαίνω ισπανικά σε βραδινό σχολείο.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich brauche Hilfe",
+      "article": "",
+      "plural": "",
+      "el": "χρειάζομαι βοήθεια",
+      "exampleDe": "Entschuldigung, ich brauche Hilfe.",
+      "exampleEl": "Συγγνώμη, χρειάζομαι βοήθεια.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich habe mich verlaufen",
+      "article": "",
+      "plural": "",
+      "el": "χάθηκα",
+      "exampleDe": "Entschuldigung, ich habe mich verlaufen. Können Sie helfen?",
+      "exampleEl": "Συγγνώμη, χάθηκα. Μπορείτε να με βοηθήσετε;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wo ist",
+      "article": "",
+      "plural": "",
+      "el": "πού είναι",
+      "exampleDe": "Entschuldigung, wo ist die Toilette?",
+      "exampleEl": "Συγγνώμη, πού είναι η τουαλέτα;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wie komme ich",
+      "article": "",
+      "plural": "",
+      "el": "πώς πάω",
+      "exampleDe": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "exampleEl": "Συγγνώμη, πώς πάω στον σταθμό;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ist es weit",
+      "article": "",
+      "plural": "",
+      "el": "είναι μακριά",
+      "exampleDe": "Ist es weit bis zum Strand?",
+      "exampleEl": "Είναι μακριά η παραλία;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "rufen Sie einen Krankenwagen",
+      "article": "",
+      "plural": "",
+      "el": "καλέστε ασθενοφόρο",
+      "exampleDe": "Rufen Sie einen Krankenwagen! Er atmet nicht!",
+      "exampleEl": "Καλέστε ασθενοφόρο! Δεν αναπνέει!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "rufen Sie die Polizei",
+      "article": "",
+      "plural": "",
+      "el": "καλέστε την αστυνομία",
+      "exampleDe": "Rufen Sie die Polizei! Jemand ist eingebrochen!",
+      "exampleEl": "Καλέστε την αστυνομία! Κάποιος μπήκε στο σπίτι!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "es brennt",
+      "article": "",
+      "plural": "",
+      "el": "φωτιά",
+      "exampleDe": "Es brennt! Raus hier, sofort!",
+      "exampleEl": "Φωτιά! Βγείτε έξω τώρα!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "mir geht's nicht gut",
+      "article": "",
+      "plural": "",
+      "el": "δεν αισθάνομαι καλά",
+      "exampleDe": "Mir geht's nicht gut. Ich möchte nach Hause.",
+      "exampleEl": "Δεν αισθάνομαι καλά. Θέλω να πάω σπίτι.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "hier tut es weh",
+      "article": "",
+      "plural": "",
+      "el": "πονάει εδώ",
+      "exampleDe": "Hier tut es weh, Herr Doktor, am Rücken.",
+      "exampleEl": "Πονάει εδώ, γιατρέ, στην πλάτη μου.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich bin allergisch gegen",
+      "article": "",
+      "plural": "",
+      "el": "έχω αλλεργία σε",
+      "exampleDe": "Ich bin allergisch gegen Erdnüsse.",
+      "exampleEl": "Έχω αλλεργία στα φυστίκια.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "lass mich in Ruhe",
+      "article": "",
+      "plural": "",
+      "el": "άσε με στην ησυχία μου",
+      "exampleDe": "Lass mich in Ruhe! Ich versuche zu lernen.",
+      "exampleEl": "Άσε με στην ησυχία μου! Προσπαθώ να διαβάσω.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich hätte gern",
+      "article": "",
+      "plural": "",
+      "el": "θα ήθελα",
+      "exampleDe": "Ich hätte gern eine Tasse Tee, bitte.",
+      "exampleEl": "Θα ήθελα ένα φλιτζάνι τσάι, παρακαλώ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "kann ich mit Karte zahlen",
+      "article": "",
+      "plural": "",
+      "el": "μπορώ να πληρώσω με κάρτα",
+      "exampleDe": "Kann ich mit Karte zahlen, oder nur bar?",
+      "exampleEl": "Μπορώ να πληρώσω με κάρτα ή μόνο με μετρητά;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "die Rechnung, bitte",
+      "article": "",
+      "plural": "",
+      "el": "τον λογαριασμό, παρακαλώ",
+      "exampleDe": "Entschuldigung, die Rechnung, bitte.",
+      "exampleEl": "Συγγνώμη, τον λογαριασμό, παρακαλώ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "einen Tisch für zwei, bitte",
+      "article": "",
+      "plural": "",
+      "el": "ένα τραπέζι για δύο, παρακαλώ",
+      "exampleDe": "Guten Abend. Einen Tisch für zwei, bitte.",
+      "exampleEl": "Καλησπέρα. Ένα τραπέζι για δύο, παρακαλώ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich bin Vegetarier",
+      "article": "",
+      "plural": "",
+      "el": "είμαι χορτοφάγος",
+      "exampleDe": "Ich esse kein Fleisch; ich bin Vegetarier.",
+      "exampleEl": "Δεν τρώω κρέας· είμαι χορτοφάγος.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich schaue mich nur um",
+      "article": "",
+      "plural": "",
+      "el": "απλώς κοιτάζω",
+      "exampleDe": "Nein, danke, ich schaue mich nur um.",
+      "exampleEl": "Όχι, ευχαριστώ, απλώς κοιτάζω.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "haben Sie",
+      "article": "",
+      "plural": "",
+      "el": "έχετε",
+      "exampleDe": "Entschuldigung, haben Sie Milch?",
+      "exampleEl": "Συγγνώμη, έχετε γάλα;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "das ist zu teuer",
+      "article": "",
+      "plural": "",
+      "el": "είναι πολύ ακριβό",
+      "exampleDe": "Das ist zu teuer; ich kann es nicht kaufen.",
+      "exampleEl": "Είναι πολύ ακριβό· δεν μπορώ να το αγοράσω.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich nehme es",
+      "article": "",
+      "plural": "",
+      "el": "θα το πάρω",
+      "exampleDe": "Ich nehme es. Was kostet es?",
+      "exampleEl": "Θα το πάρω. Πόσο κάνει;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "kann ich das anprobieren",
+      "article": "",
+      "plural": "",
+      "el": "μπορώ να το δοκιμάσω",
+      "exampleDe": "Kann ich das anprobieren, bitte?",
+      "exampleEl": "Μπορώ να το δοκιμάσω, παρακαλώ;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wo bekomme ich",
+      "article": "",
+      "plural": "",
+      "el": "πού μπορώ να αγοράσω",
+      "exampleDe": "Wo bekomme ich eine Fahrkarte?",
+      "exampleEl": "Πού μπορώ να αγοράσω εισιτήριο για το τρένο;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "es war lecker",
+      "article": "",
+      "plural": "",
+      "el": "ήταν πεντανόστιμο",
+      "exampleDe": "Danke für das Abendessen. Es war köstlich!",
+      "exampleEl": "Ευχαριστώ για το δείπνο. Ήταν πεντανόστιμο!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "eine Fahrkarte nach",
+      "article": "",
+      "plural": "",
+      "el": "ένα εισιτήριο για",
+      "exampleDe": "Eine Fahrkarte nach Boston, bitte.",
+      "exampleEl": "Ένα εισιτήριο για Βοστώνη, παρακαλώ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wann fährt er ab",
+      "article": "",
+      "plural": "",
+      "el": "πότε φεύγει",
+      "exampleDe": "Wann fährt er ab? Ich will nicht zu spät kommen.",
+      "exampleEl": "Πότε φεύγει; Δεν θέλω να αργήσω.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "welches Gleis",
+      "article": "",
+      "plural": "",
+      "el": "ποια αποβάθρα",
+      "exampleDe": "Entschuldigung, welches Gleis hat der Zug nach Hamburg?",
+      "exampleEl": "Συγγνώμη, ποια αποβάθρα για το τρένο της Βοστώνης;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ist dieser Platz frei",
+      "article": "",
+      "plural": "",
+      "el": "είναι ελεύθερη αυτή η θέση",
+      "exampleDe": "Entschuldigung, ist dieser Platz frei?",
+      "exampleEl": "Συγγνώμη, είναι ελεύθερη αυτή η θέση;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich habe eine Reservierung",
+      "article": "",
+      "plural": "",
+      "el": "έχω κράτηση",
+      "exampleDe": "Hallo, ich habe eine Reservierung für heute Abend.",
+      "exampleEl": "Γεια σας, έχω κράτηση για απόψε.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wie ist das WLAN-Passwort",
+      "article": "",
+      "plural": "",
+      "el": "ποιος είναι ο κωδικός του ίντερνετ",
+      "exampleDe": "Entschuldigung, wie ist das WLAN-Passwort?",
+      "exampleEl": "Συγγνώμη, ποιος είναι ο κωδικός του ίντερνετ;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wann öffnet es",
+      "article": "",
+      "plural": "",
+      "el": "τι ώρα ανοίγει",
+      "exampleDe": "Wann öffnet es sonntags?",
+      "exampleEl": "Τι ώρα ανοίγει τις Κυριακές;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "was machen Sie beruflich",
+      "article": "",
+      "plural": "",
+      "el": "τι δουλειά κάνεις",
+      "exampleDe": "Schön, Sie kennenzulernen. Was machen Sie beruflich?",
+      "exampleEl": "Χάρηκα για τη γνωριμία. Τι δουλειά κάνεις;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "wie alt bist du",
+      "article": "",
+      "plural": "",
+      "el": "πόσο χρονών είσαι",
+      "exampleDe": "Wie alt bist du, Lily?",
+      "exampleEl": "Πόσο χρονών είσαι, Λίλι;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich wohne in",
+      "article": "",
+      "plural": "",
+      "el": "μένω σε",
+      "exampleDe": "Ich wohne in Chicago bei meiner Familie.",
+      "exampleEl": "Μένω στο Σικάγο με την οικογένειά μου.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich komme aus",
+      "article": "",
+      "plural": "",
+      "el": "είμαι από",
+      "exampleDe": "Ich komme aus Kanada. Und du?",
+      "exampleEl": "Είμαι από τον Καναδά. Εσύ;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "gehen wir",
+      "article": "",
+      "plural": "",
+      "el": "πάμε",
+      "exampleDe": "Wir sind spät dran, also gehen wir!",
+      "exampleEl": "Αργούμε, οπότε πάμε!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "einen Moment",
+      "article": "",
+      "plural": "",
+      "el": "περίμενε λίγο",
+      "exampleDe": "Einen Moment, ich hole meinen Mantel.",
+      "exampleEl": "Περίμενε λίγο, θα πάρω το παλτό μου.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich stimme zu",
+      "article": "",
+      "plural": "",
+      "el": "συμφωνώ",
+      "exampleDe": "Ich stimme zu, und zwar vollkommen.",
+      "exampleEl": "Συμφωνώ μαζί σου απόλυτα.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich glaube schon",
+      "article": "",
+      "plural": "",
+      "el": "νομίζω πως ναι",
+      "exampleDe": "Wird es regnen? Ich glaube schon.",
+      "exampleEl": "Θα βρέξει; Νομίζω πως ναι.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich glaube nicht",
+      "article": "",
+      "plural": "",
+      "el": "νομίζω πως όχι",
+      "exampleDe": "Kommt er heute Abend? Ich glaube nicht.",
+      "exampleEl": "Θα έρθει απόψε; Νομίζω πως όχι.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ach wirklich",
+      "article": "",
+      "plural": "",
+      "el": "αλήθεια",
+      "exampleDe": "Ich ziehe nach Japan. Ach wirklich?",
+      "exampleEl": "Μετακομίζω στην Ιαπωνία. Αλήθεια;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "was ist passiert",
+      "article": "",
+      "plural": "",
+      "el": "τι έγινε",
+      "exampleDe": "Du siehst aufgebracht aus. Was ist passiert?",
+      "exampleEl": "Φαίνεσαι στεναχωρημένος. Τι έγινε;",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "vergiss es",
+      "article": "",
+      "plural": "",
+      "el": "ξέχνα το",
+      "exampleDe": "Vergiss es, ich mache es selbst.",
+      "exampleEl": "Ξέχνα το, θα το κάνω μόνος μου.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "das ist egal",
+      "article": "",
+      "plural": "",
+      "el": "δεν έχει σημασία",
+      "exampleDe": "Tee oder Kaffee? Das ist egal.",
+      "exampleEl": "Τσάι ή καφέ; Δεν έχει σημασία.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "gute Idee",
+      "article": "",
+      "plural": "",
+      "el": "καλή ιδέα",
+      "exampleDe": "Machen wir ein Picknick. Gute Idee!",
+      "exampleEl": "Ας κάνουμε πικνίκ. Καλή ιδέα!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "Vorsicht",
+      "article": "",
+      "plural": "",
+      "el": "πρόσεχε",
+      "exampleDe": "Vorsicht! Der Boden ist nass.",
+      "exampleEl": "Πρόσεχε! Το πάτωμα είναι βρεγμένο.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "beeil dich",
+      "article": "",
+      "plural": "",
+      "el": "βιάσου",
+      "exampleDe": "Beeil dich! Wir verpassen den Bus.",
+      "exampleEl": "Βιάσου! Θα χάσουμε το λεωφορείο.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "herein",
+      "article": "",
+      "plural": "",
+      "el": "περάστε",
+      "exampleDe": "Herein, die Tür ist offen.",
+      "exampleEl": "Περάστε, η πόρτα είναι ανοιχτή.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "bedien dich",
+      "article": "",
+      "plural": "",
+      "el": "σερβιρίσου",
+      "exampleDe": "Auf dem Tisch steht Kuchen. Bedien dich.",
+      "exampleEl": "Υπάρχει τούρτα στο τραπέζι. Σερβιρίσου.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "gib dein Bestes",
+      "article": "",
+      "plural": "",
+      "el": "κάνε ό,τι μπορείς",
+      "exampleDe": "Der Test ist schwer, aber gib dein Bestes.",
+      "exampleEl": "Το διαγώνισμα είναι δύσκολο, αλλά κάνε ό,τι μπορείς.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "bis morgen",
+      "article": "",
+      "plural": "",
+      "el": "τα λέμε αύριο",
+      "exampleDe": "Auf Wiedersehen, Klasse. Bis morgen!",
+      "exampleEl": "Αντίο, παιδιά. Τα λέμε αύριο!",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "gut gemacht",
+      "article": "",
+      "plural": "",
+      "el": "μπράβο",
+      "exampleDe": "Gut gemacht! Du bist als Erster fertig.",
+      "exampleEl": "Μπράβο! Τερμάτισες πρώτος.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich liebe dich",
+      "article": "",
+      "plural": "",
+      "el": "σε αγαπώ",
+      "exampleDe": "Ich liebe dich sehr.",
+      "exampleEl": "Σε αγαπώ πολύ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "ich vermisse dich",
+      "article": "",
+      "plural": "",
+      "el": "μου λείπεις",
+      "exampleDe": "Ich vermisse dich so sehr.",
+      "exampleEl": "Μου λείπεις πολύ.",
+      "topic": "phrases",
+      "pos": "phrase"
+    },
+    {
+      "de": "was ist das",
+      "article": "",
+      "plural": "",
+      "el": "τι είναι αυτό",
+      "exampleDe": "Was ist das da auf dem Tisch?",
+      "exampleEl": "Τι είναι αυτό πάνω στο τραπέζι;",
+      "topic": "phrases",
+      "pos": "phrase"
     }
   ]
 }
