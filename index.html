@@ -200,11 +200,18 @@ function begin(cards,label,deckId=currentDeck){
  sessionRepeats={};sessionFirstTurn={};cards.forEach((c,i)=>sessionFirstTurn[c.id]=i);
  const shuffle=a=>a.sort(()=>Math.random()-.5);
  const makePass=(mode,reverse)=>shuffle(cards.map(c=>({...c,_baseCard:c,_taskMode:mode,_taskReverse:reverse})));
- // Every word is introduced as a flashcard before any quiz-style repeats begin.
- const firstPass=makePass('flash',false);
- const secondPass=makePass(currentMode==='mixed'?'choice':currentMode,true);
- const thirdPass=makePass(currentMode==='mixed'?'gap':currentMode,false);
- queue=[...firstPass,...secondPass,...thirdPass];
+ if(deckId===WRONG_DECK_ID){
+  // Revision deck uses quiz exercises only: multiple choice, then fill-the-gap.
+  const firstPass=makePass('choice',false);
+  const secondPass=makePass('gap',true);
+  queue=[...firstPass,...secondPass];
+ }else{
+  // Every word in the other decks is introduced as a flashcard before quiz-style repeats.
+  const firstPass=makePass('flash',false);
+  const secondPass=makePass(currentMode==='mixed'?'choice':currentMode,true);
+  const thirdPass=makePass(currentMode==='mixed'?'gap':currentMode,false);
+  queue=[...firstPass,...secondPass,...thirdPass];
+ }
  index=0;flipped=false;answered=false;
  document.getElementById('studyDeck').textContent=label;
  const sc=getDeckScore(deckId);document.getElementById('studyScore').textContent=sc.correct+' correct · '+sc.wrong+' wrong';
