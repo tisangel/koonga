@@ -164,7 +164,7 @@ function removeCard(id){if(!confirm('Delete this card?'))return;data.cards=data.
 function quickStudy(){let q=data.cards.filter(due);if(!q.length){toast(data.cards.length?'Nothing due right now — great work!':'Add some cards first');return}begin(q,'Due cards')}
 function startStudy(){let q=deckCards(currentDeck);if(!q.length)return toast('Add some cards first');begin(q,data.decks.find(d=>d.id===currentDeck).name)}
 
-function begin(cards,label){queue=[...cards].sort(()=>Math.random()-.5);index=0;flipped=false;answered=false;sessionRepeats={};currentMode=document.getElementById('practiceMode')?.value||'mixed';document.getElementById('studyDeck').textContent=label;show('study');showCard()}
+function begin(cards,label){queue=[...cards].sort(()=>Math.random()-.5);index=0;flipped=false;answered=false;sessionRepeats={};currentMode=document.getElementById('practiceMode')?.value||'mixed';document.getElementById('studyDeck').textContent=label;document.getElementById('studyScore').textContent=(data.score?.correct||0)+' correct · '+(data.score?.wrong||0)+' wrong';show('study');showCard()}
 function changePracticeMode(){currentMode=document.getElementById('practiceMode').value;if(index<queue.length)showCard()}
 let sessionRepeats={};
 function chooseQuestionMode(c){return currentMode==='mixed'?['flash','choice','gap'][(c.reviewCount||0)%3]:currentMode}
