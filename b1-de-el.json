@@ -1366,7 +1366,9 @@
       "topic": "household",
       "pos": "noun",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "μεζούρα"
+      ]
     },
     {
       "de": "Klebeband",
@@ -1838,7 +1840,8 @@
       "pos": "noun",
       "altDe": [],
       "altEl": [
-        "πνευμόνι"
+        "πνευμόνι",
+        "πλεμόνι"
       ]
     },
     {
@@ -2052,7 +2055,9 @@
       "topic": "health",
       "pos": "verb",
       "altDe": [],
-      "altEl": []
+      "altEl": [
+        "με τρώει"
+      ]
     },
     {
       "de": "Schwellung",
@@ -2083,7 +2088,8 @@
         "blauer Fleck"
       ],
       "altEl": [
-        "μώλωπας"
+        "μώλωπας",
+        "αιμάτωμα"
       ]
     },
     {
