@@ -77,7 +77,15 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 
 <section id="deckEditor" class="view">
   <button class="back" onclick="goHome()">‹ Cancel</button><h2 id="deckEditorTitle">New deck</h2>
-  <div class="formbox"><label class="field"><span>Deck name</span><input id="deckName" placeholder="e.g. Spanish vocabulary"></label><button class="primary full" onclick="saveDeck()">Save deck</button></div>
+  <div class="formbox">
+    <label class="field"><span>Deck name</span><input id="deckName" placeholder="e.g. Everyday German B2"></label>
+    <div id="csvImportPanel">
+      <label class="field"><span>Import vocabulary from CSV (optional)</span><input type="file" id="deckCsvFile" accept=".csv,text/csv" onchange="selectDeckCsv(event)"></label>
+      <p class="smallnote">Use three columns: German word, Greek translation, Example sentence. A header row is recommended. Example sentences should be in German.</p>
+      <p id="csvImportStatus" class="smallnote" aria-live="polite"></p>
+    </div>
+    <button class="primary full" onclick="saveDeck()">Create deck</button>
+  </div>
 </section>
 
 <section id="settings" class="view">
@@ -182,9 +190,61 @@ function renderHome(){
  el.innerHTML=decks.join('');
 }
 function openDeck(id){currentDeck=id;let d=data.decks.find(x=>x.id===id),isWrong=id===WRONG_DECK_ID;if(!d&&!isWrong)return;const cards=deckCards(id);document.getElementById('deckTitle').textContent=isWrong?'Revision deck':d.name;document.getElementById('deckMeta').textContent=isWrong?'Automatically collected from incorrect answers; you can also add words manually · '+cards.length+' words · '+(data.deckStats?.[id]?.completedRounds||0)+' clean rounds':cards.length+' cards · '+cards.filter(due).length+' ready to review';document.querySelector('#deckView .rename-button').style.display=isWrong?'none':'';const deckControls=document.querySelectorAll('#deckView .bottom');if(deckControls[0]?.children[1])deckControls[0].children[1].style.display=isWrong?'none':'';if(deckControls[1])deckControls[1].style.display=isWrong?'none':'';document.getElementById('addExistingPanel').style.display='none';document.getElementById('cardList').innerHTML=cards.map(c=>'<div class="deck"><div class="deckinfo"><b>'+esc(c.front)+'</b><small>'+esc(c.back)+(c.plural?' · Plural: '+esc(c.plural):'')+'</small></div><button class="link" onclick="event.stopPropagation();editCard(\''+c.id+'\')">Edit</button><button class="arrow" title="Remove from this deck" aria-label="Remove from this deck" onclick="event.stopPropagation();removeFromDeck(\''+c.id+'\')">×</button></div>').join('')||'<div class="empty">This deck is empty. Add a word to get started.</div>';show('deckView')}
-function newDeck(){editingDeck=null;document.getElementById('deckEditorTitle').textContent='New deck';document.getElementById('deckName').value='';show('deckEditor')}
-function editDeck(){if(currentDeck===WRONG_DECK_ID)return;editingDeck=currentDeck;document.getElementById('deckEditorTitle').textContent='Rename deck';document.getElementById('deckName').value=data.decks.find(d=>d.id===currentDeck).name;show('deckEditor')}
-function saveDeck(){let n=document.getElementById('deckName').value.trim();if(!n)return toast('Please enter a deck name');if(editingDeck){data.decks.find(d=>d.id===editingDeck).name=n;save();openDeck(editingDeck)}else{let id=uid();data.decks.push({id,name:n});save();openDeck(id)}}
+function newDeck(){editingDeck=null;document.getElementById('deckEditorTitle').textContent='New deck';document.getElementById('deckName').value='';document.getElementById('csvImportPanel').style.display='';document.getElementById('deckCsvFile').value='';document.getElementById('csvImportStatus').textContent='';show('deckEditor')}
+function editDeck(){if(currentDeck===WRONG_DECK_ID)return;editingDeck=currentDeck;document.getElementById('deckEditorTitle').textContent='Rename deck';document.getElementById('deckName').value=data.decks.find(d=>d.id===currentDeck).name;document.getElementById('csvImportPanel').style.display='none';show('deckEditor')}
+function selectDeckCsv(event){const file=event.target.files?.[0];if(!file)return;const name=file.name.replace(/\\.csv$/i,'').replace(/[_-]+/g,' ').trim();const field=document.getElementById('deckName');if(!field.value.trim())field.value=name;document.getElementById('csvImportStatus').textContent='Selected: '+file.name}
+function parseVocabularyCsv(text){
+ text=String(text||'').replace(/^\\uFEFF/,'');
+ const first=(text.split(/\\r?\\n/).find(x=>x.trim())||'');
+ function countSep(line,sep){let q=false,n=0;for(let i=0;i<line.length;i++){if(line[i]==='"'&&line[i+1]==='"'){i++;continue}if(line[i]==='"')q=!q;else if(!q&&line[i]===sep)n++}return n}
+ const delimiter=countSep(first,';')>countSep(first,',')?';':',';
+ const rows=[];let row=[],cell='',quoted=false;
+ for(let i=0;i<text.length;i++){const ch=text[i];
+  if(ch==='"'){if(quoted&&text[i+1]==='"'){cell+='"';i++}else quoted=!quoted}
+  else if(ch===delimiter&&!quoted){row.push(cell);cell=''}
+  else if((ch==='\\n'||ch==='\\r')&&!quoted){if(ch==='\\r'&&text[i+1]==='\\n')i++;row.push(cell);if(row.some(v=>v.trim()))rows.push(row);row=[];cell=''}
+  else cell+=ch;
+ }
+ row.push(cell);if(row.some(v=>v.trim()))rows.push(row);
+ if(!rows.length)throw new Error('The CSV file is empty.');
+ const norm=x=>String(x||'').trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z]/g,'');
+ const headers=rows[0].map(norm);
+ const find=aliases=>headers.findIndex(h=>aliases.includes(h));
+ let gi=find(['german','germanword','deutsch','deutscheswort','word','wort']);
+ let gr=find(['greek','greektranslation','translation','griechisch','griechischeubersetzung']);
+ let ex=find(['examplesentence','example','germanexamplesentence','beispielsatz','satz','sentence']);
+ let start=1;
+ if(gi<0||gr<0||ex<0){gi=0;gr=1;ex=2;start=0}
+ const cards=[],seen=new Set();let skipped=0;
+ for(let i=start;i<rows.length;i++){
+  const r=rows[i],front=String(r[gi]||'').trim(),back=String(r[gr]||'').trim(),exampleDe=String(r[ex]||'').trim();
+  if(!front&&!back&&!exampleDe)continue;
+  if(!front||!back||!exampleDe)throw new Error('Row '+(i+1)+' is incomplete. Each row needs a German word, Greek translation and example sentence.');
+  const key=front.toLocaleLowerCase('de');
+  if(seen.has(key)){skipped++;continue}
+  seen.add(key);cards.push({front,back,exampleDe});
+ }
+ if(!cards.length)throw new Error('No vocabulary rows were found. Check the three columns.');
+ return {cards,skipped};
+}
+function saveDeck(){
+ const n=document.getElementById('deckName').value.trim();
+ if(!n)return toast('Please enter a deck name');
+ if(editingDeck){data.decks.find(d=>d.id===editingDeck).name=n;save();openDeck(editingDeck);return}
+ const file=document.getElementById('deckCsvFile')?.files?.[0];
+ if(!file){const id=uid();data.decks.push({id,name:n});save();openDeck(id);return}
+ const reader=new FileReader();
+ reader.onerror=()=>toast('Could not read the CSV file');
+ reader.onload=()=>{
+  try{
+   const parsed=parseVocabularyCsv(reader.result),id=uid();
+   data.decks.push({id,name:n});
+   parsed.cards.forEach(c=>data.cards.push({id:uid(),deckId:id,front:c.front,back:c.back,exampleDe:c.exampleDe,interval:0,dueAt:0}));
+   save();openDeck(id);toast('Created deck with '+parsed.cards.length+' words'+(parsed.skipped?' · '+parsed.skipped+' duplicate rows skipped':''));
+  }catch(error){toast(error.message||'Could not import this CSV')}
+ };
+ reader.readAsText(file,'UTF-8');
+}
 function deleteDeck(){if(currentDeck===WRONG_DECK_ID)return;if(!confirm('Delete this deck and all its cards?'))return;data.decks=data.decks.filter(d=>d.id!==currentDeck);data.cards=data.cards.filter(c=>c.deckId!==currentDeck);save();goHome()}
 function newCard(){if(currentDeck===WRONG_DECK_ID){toast('This automatic deck is updated from your answers');return}if(!data.decks.length){toast('Create a deck first');newDeck();return}editingCard=null;document.getElementById('editorTitle').textContent='New card';document.getElementById('frontInput').value='';document.getElementById('backInput').value='';let s=document.getElementById('deckChoice');s.innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===currentDeck?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
 function editCard(id){editingCard=id;let c=data.cards.find(x=>x.id===id);document.getElementById('editorTitle').textContent='Edit card';document.getElementById('frontInput').value=c.front;document.getElementById('backInput').value=c.back;document.getElementById('deckChoice').innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===c.deckId?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
