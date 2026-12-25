@@ -1,4 +1,4 @@
-const CACHE='koonga-v56';
+const CACHE='koonga-v57';
 const FILES=['./','./index.html','./manifest.json','./icon.svg','./apple-touch-icon.png','./koonga-icon-512.png','./koonga-icon.png','./b1-de-el.json'];
 
 self.addEventListener('install',event=>{
