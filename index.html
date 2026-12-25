@@ -164,7 +164,7 @@ function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
 function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(id).classList.add('active')}
-function goHome(){if(document.getElementById('study')?.classList.contains('active')&&index>=queue.length&&!articlePractice&&sessionDeckId&&sessionDeckId!==WRONG_DECK_ID){const stat=data.deckStats?.[sessionDeckId];if(stat){stat.studiedIds=[];save()}}show('home');renderHome()}
+function goHome(){contextExercise=false;articlePractice=false;if(document.getElementById('study')?.classList.contains('active')&&index>=queue.length&&!articlePractice&&sessionDeckId&&sessionDeckId!==WRONG_DECK_ID){const stat=data.deckStats?.[sessionDeckId];if(stat){stat.studiedIds=[];save()}}show('home');renderHome()}
 const WRONG_DECK_ID='__wrong_words__';
 function isWrongWord(c){return !c.excludedFromRevision&&(!!c.everWrong||c.scoreState==='wrong_pending'||c.scoreState==='lost'||(data.revisionDeckIds||[]).includes(c.id))}
 function wrongWordCards(){return data.cards.filter(isWrongWord)}
@@ -199,7 +199,7 @@ function studyDeck(id){currentDeck=id;startStudy()}
 function startStudy(){let q=deckCards(currentDeck);if(!q.length)return toast(currentDeck===WRONG_DECK_ID?'No revision deck right now':'Add some cards first');const d=data.decks.find(x=>x.id===currentDeck);begin(q,currentDeck===WRONG_DECK_ID?'Revision deck':d.name)}
 
 function begin(cards,label,deckId=currentDeck){
- articlePractice=false;
+ contextExercise=false;articlePractice=false;
  currentMode=document.getElementById('practiceMode')?.value||'mixed';
  sessionDeckId=deckId;sessionDeckCardIds=new Set(cards.map(c=>c.id));sessionCleanSeen=new Set();sessionReviewedIds=new Set();sessionCounted=false;sessionRoundAwarded=false;sessionInitialCardCount=cards.length;
  sessionRepeats={};sessionFirstTurn={};cards.forEach((c,i)=>sessionFirstTurn[c.id]=i);
@@ -244,7 +244,7 @@ function shuffleArticleCards(cards){
  return shuffled.map(c=>({...c,_baseCard:c}));
 }
 function startArticlePractice(){
- const eligible=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&/^(der|die|das)\s+/i.test(String(c.front||'')));
+ contextExercise=false;const eligible=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&/^(der|die|das)\s+/i.test(String(c.front||'')));
  if(!eligible.length){toast('Study some German words first');return}
  queue=shuffleArticleCards(eligible);articleRoundFailed=false;
  articlePractice=true;sessionDeckId='__article_practice__';sessionDeckCardIds=new Set(eligible.map(c=>c.id));sessionCleanSeen=new Set();sessionReviewedIds=new Set();sessionCounted=true;index=0;flipped=false;answered=false;
@@ -308,6 +308,7 @@ function buildContextParagraph(){
    matches.forEach(m=>{used.add(m.card.id);slots.push({...m,sentenceIndex:si,form:m.form.word,tokenIndex:m.form.index})});
   });
   if(slots.length<2||slots.length>5)continue;
+  const history=data.contextParagraphHistory||[],signature=chosen.map(x=>x.sentence).sort().join(' || ');if(history.includes(signature))continue;
   let htmlSentences=chosen.map((entry,si)=>{
    let sentence=entry.sentence;
    slots.filter(x=>x.sentenceIndex===si).sort((a,b)=>b.tokenIndex-a.tokenIndex).forEach(slot=>{
@@ -318,6 +319,7 @@ function buildContextParagraph(){
   });
   if(htmlSentences.some((x,i)=>!slots.some((slot,j)=>slot.sentenceIndex===i&&x.includes('<CTX_'+j+'>'))))continue;
   let paragraph=htmlSentences.map((sentence,si)=>sentence.replace(/<CTX_(\\d+)>/g,(_,n)=>'<select class="context-blank" data-slot="'+n+'" aria-label="Missing word '+(Number(n)+1)+'"><option value="">_____</option></select>')).join(' ');
+  data.contextParagraphHistory=[...history,signature].slice(-100);save();
   return {paragraph,slots,words:slots.map(x=>x.card)};
  }
  return null;
