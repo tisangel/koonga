@@ -164,7 +164,7 @@ function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
 function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(id).classList.add('active')}
-function goHome(){show('home');renderHome()}
+function goHome(){if(document.getElementById('study')?.classList.contains('active')&&index>=queue.length&&!articlePractice&&sessionDeckId&&sessionDeckId!==WRONG_DECK_ID){const stat=data.deckStats?.[sessionDeckId];if(stat){stat.studiedIds=[];save()}}show('home');renderHome()}
 const WRONG_DECK_ID='__wrong_words__';
 function isWrongWord(c){return !c.excludedFromRevision&&(!!c.everWrong||c.scoreState==='wrong_pending'||c.scoreState==='lost'||(data.revisionDeckIds||[]).includes(c.id))}
 function wrongWordCards(){return data.cards.filter(isWrongWord)}
