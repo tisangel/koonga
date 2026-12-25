@@ -100,7 +100,7 @@ function buildGermanGreekCore(){
 }
 
 const KEY='myFlashcards.v1';
-let data=load(), currentDeck=null, editingCard=null, editingDeck=null, queue=[], index=0, flipped=false, sessionCount=0, currentMode='mixed', questionMode='flash', answered=false;
+let data=load(), currentDeck=null, editingCard=null, editingDeck=null, queue=[], index=0, flipped=false, sessionCount=0, currentMode='mixed', questionMode='flash', answered=false, revisionCycle=[], revisionLastId=null;
 function seed(){return {decks:[],cards:[],sessions:0,score:{correct:0,wrong:0}}}
 function preloadGermanGreek(){
  const id='german-greek-core', name='German → Greek · 1,000 core words';
@@ -113,7 +113,7 @@ function preloadGermanGreek(){
  const words=buildGermanGreekCore();
  const seeded=words.map((w,i)=>{
    const old=progress.get(w.de);
-   return {id:'de-el-'+i,deckId:id,front:w.de,back:w.el,plural:w.plural||old?.plural||'',example:'',interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,introduced:old?.introduced??((old?.reviewCount||0)>0),scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,source:'builtin',kind:'lemma'};
+   return {id:'de-el-'+i,deckId:id,front:w.de,back:w.el,plural:w.plural||old?.plural||'',example:'',interval:old?.interval||0,dueAt:old?.dueAt||0,reviewCount:old?.reviewCount||0,introduced:old?.introduced??((old?.reviewCount||0)>0),scoreState:old?.scoreState||'new',pendingCorrects:old?.pendingCorrects||0,everWrong:!!old?.everWrong,excludedFromRevision:!!old?.excludedFromRevision,source:'builtin',kind:'lemma'};
  });
  data.cards=[...custom,...seeded];
  localStorage.setItem(KEY,JSON.stringify(data));
@@ -165,10 +165,12 @@ function toast(t){let x=document.getElementById('toast');x.textContent=t;x.class
 function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(id).classList.add('active')}
 function goHome(){show('home');renderHome()}
 const WRONG_DECK_ID='__wrong_words__';
-function isWrongWord(c){return !c.excludedFromRevision&&(!!c.everWrong||c.scoreState==='wrong_pending'||c.scoreState==='lost')}
+function isWrongWord(c){return !c.excludedFromRevision&&(!!c.everWrong||c.scoreState==='wrong_pending'||c.scoreState==='lost'||(data.revisionDeckIds||[]).includes(c.id))}
 function wrongWordCards(){return data.cards.filter(isWrongWord)}
-function deckCards(id){const extra=data.deckMemberships?.[id]||[];if(id===WRONG_DECK_ID){const automatic=wrongWordCards();return [...new Map([...automatic,...data.cards.filter(c=>extra.includes(c.id))].map(c=>[c.id,c])).values()]}const removed=data.removedFromDecks?.[id]||[];return data.cards.filter(c=>(c.deckId===id&&!removed.includes(c.id))||extra.includes(c.id))}
+function deckCards(id){const extra=data.deckMemberships?.[id]||[];if(id===WRONG_DECK_ID){const remembered=data.revisionDeckIds||[],previouslyStudied=data.deckStats?.[WRONG_DECK_ID]?.studiedIds||[],automatic=wrongWordCards();return [...new Map([...automatic,...data.cards.filter(c=>remembered.includes(c.id)||previouslyStudied.includes(c.id)||extra.includes(c.id))].filter(c=>!c.excludedFromRevision).map(c=>[c.id,c])).values()]}const removed=data.removedFromDecks?.[id]||[];return data.cards.filter(c=>(c.deckId===id&&!removed.includes(c.id))||extra.includes(c.id))}
 function due(c){return !c.dueAt||c.dueAt<=Date.now()}
+function shuffleRevisionIds(ids){const a=[...ids];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a.length>1&&a[a.length-1]===revisionLastId)[a[0],a[a.length-1]]=[a[a.length-1],a[0]];return a}
+function nextRevisionTask(){const pool=deckCards(WRONG_DECK_ID);if(!pool.length)return null;const valid=new Set(pool.map(c=>c.id));revisionCycle=revisionCycle.filter(id=>valid.has(id));if(!revisionCycle.length)revisionCycle=shuffleRevisionIds(pool.map(c=>c.id));const id=revisionCycle.pop(),c=pool.find(x=>x.id===id);if(!c)return nextRevisionTask();revisionLastId=id;return {...c,_baseCard:c,_taskMode:Math.random()<0.5?'gap':'choice',_taskReverse:Math.random()<0.5}}
 function renderHome(){
  document.getElementById('totalCards').textContent=data.cards.length;
  document.getElementById('dueCards').textContent=data.cards.filter(due).length;
@@ -188,9 +190,9 @@ function newCard(){if(currentDeck===WRONG_DECK_ID){toast('This automatic deck is
 function editCard(id){editingCard=id;let c=data.cards.find(x=>x.id===id);document.getElementById('editorTitle').textContent='Edit card';document.getElementById('frontInput').value=c.front;document.getElementById('backInput').value=c.back;document.getElementById('deckChoice').innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===c.deckId?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
 function saveCard(){let f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),d=document.getElementById('deckChoice').value;if(!f||!b)return toast('Add both a question and an answer');if(editingCard){let c=data.cards.find(x=>x.id===editingCard);c.front=f;c.back=b;c.deckId=d}else data.cards.push({id:uid(),deckId:d,front:f,back:b,interval:0,dueAt:0});save();if(currentDeck===d)openDeck(d);else goHome();toast('Card saved')}
 function cancelEditor(){if(currentDeck)openDeck(currentDeck);else goHome()}
-function removeFromDeck(id){if(currentDeck===WRONG_DECK_ID){const c=data.cards.find(x=>x.id===id);if(c&&isWrongWord(c))c.excludedFromRevision=true;data.deckMemberships=data.deckMemberships||{};data.deckMemberships[WRONG_DECK_ID]=(data.deckMemberships[WRONG_DECK_ID]||[]).filter(x=>x!==id)}else{data.removedFromDecks=data.removedFromDecks||{};data.removedFromDecks[currentDeck]=[...new Set([...(data.removedFromDecks[currentDeck]||[]),id])];data.deckMemberships=data.deckMemberships||{};data.deckMemberships[currentDeck]=(data.deckMemberships[currentDeck]||[]).filter(x=>x!==id)}save();openDeck(currentDeck);toast('Removed from this deck; the word is still saved')}
+function removeFromDeck(id){if(currentDeck===WRONG_DECK_ID){const c=data.cards.find(x=>x.id===id);if(c)c.excludedFromRevision=true;data.revisionDeckIds=(data.revisionDeckIds||[]).filter(x=>x!==id);data.deckMemberships=data.deckMemberships||{};data.deckMemberships[WRONG_DECK_ID]=(data.deckMemberships[WRONG_DECK_ID]||[]).filter(x=>x!==id)}else{data.removedFromDecks=data.removedFromDecks||{};data.removedFromDecks[currentDeck]=[...new Set([...(data.removedFromDecks[currentDeck]||[]),id])];data.deckMemberships=data.deckMemberships||{};data.deckMemberships[currentDeck]=(data.deckMemberships[currentDeck]||[]).filter(x=>x!==id)}save();openDeck(currentDeck);toast('Removed from this deck; the word is still saved')}
 function showAddExisting(){const panel=document.getElementById('addExistingPanel'),select=document.getElementById('existingCardChoice'),present=new Set(deckCards(currentDeck).map(c=>c.id)),available=data.cards.filter(c=>!present.has(c.id));if(!available.length){toast('There are no other saved words to add');return}select.innerHTML=available.map(c=>'<option value="'+c.id+'">'+esc(c.front)+' — '+esc(c.back)+'</option>').join('');panel.style.display='block'}
-function addExistingCard(){const id=document.getElementById('existingCardChoice').value,c=data.cards.find(x=>x.id===id);if(!c)return;data.deckMemberships=data.deckMemberships||{};data.deckMemberships[currentDeck]=[...new Set([...(data.deckMemberships[currentDeck]||[]),id])];if(currentDeck===WRONG_DECK_ID&&c.excludedFromRevision)c.excludedFromRevision=false;save();openDeck(currentDeck);toast('Word added to this deck')}
+function addExistingCard(){const id=document.getElementById('existingCardChoice').value,c=data.cards.find(x=>x.id===id);if(!c)return;data.deckMemberships=data.deckMemberships||{};data.deckMemberships[currentDeck]=[...new Set([...(data.deckMemberships[currentDeck]||[]),id])];if(currentDeck===WRONG_DECK_ID){c.excludedFromRevision=false;data.revisionDeckIds=[...new Set([...(data.revisionDeckIds||[]),id])]}save();openDeck(currentDeck);toast('Word added to this deck')}
 function removeCard(id){removeFromDeck(id)}
 function quickStudy(){let q=data.cards.filter(due);if(!q.length){toast(data.cards.length?'Nothing due right now — great work!':'Add some cards first');return}begin(q,'Due cards')}
 function studyDeck(id){currentDeck=id;startStudy()}
@@ -204,9 +206,10 @@ function begin(cards,label,deckId=currentDeck){
  const shuffle=a=>a.sort(()=>Math.random()-.5);
  const makePass=(mode,reverse)=>shuffle(cards.map(c=>({...c,_baseCard:c,_taskMode:mode,_taskReverse:reverse})));
  if(deckId===WRONG_DECK_ID){
-  // Revision deck is an endless stream of randomly selected words and quiz formats.
-  const first=cards[Math.floor(Math.random()*cards.length)];
-  queue=cards.length?[{...first,_baseCard:first,_taskMode:Math.random()<0.5?'gap':'choice',_taskReverse:Math.random()<0.5}]:[];
+  // Lock in all current revision members, including words recovered from previous revision-session history.
+  data.revisionDeckIds=[...new Set([...(data.revisionDeckIds||[]),...cards.map(c=>c.id)])];
+  revisionCycle=[];revisionLastId=null;
+  const first=nextRevisionTask();queue=first?[first]:[];save();
  }else{
   // Every word in the other decks is introduced as a flashcard before quiz-style repeats.
   const firstPass=makePass('flash',false);
@@ -315,7 +318,7 @@ function updateStudyProgress(){
 }
 function applyScore(c,result,deckId){
  if(result==='alternative')return;
- if(result==='wrong')c.everWrong=true;
+ if(result==='wrong'){c.everWrong=true;data.revisionDeckIds=[...new Set([...(data.revisionDeckIds||[]),c.id])]};
  // Keep the app-wide legacy total in sync, while maintaining a separate state per deck.
  data.score=data.score||{correct:0,wrong:0};
  if(!c.scoreState||c.scoreState==='new'){if(result==='correct'){data.score.correct++;c.scoreState='correct'}else{data.score.wrong++;c.scoreState='wrong_pending';c.pendingCorrects=0}}
@@ -332,9 +335,8 @@ function applyScore(c,result,deckId){
  getDeckScore(deckId);
 }
 function rateCard(outcome){let result=typeof outcome==='string'?outcome:(outcome?'correct':'wrong'),known=result==='correct',task=queue[index],c=task._baseCard||task,now=Date.now(),repeats=sessionRepeats[c.id]||0;c.reviewCount=(c.reviewCount||0)+1;sessionReviewedIds.add(c.id);data.deckStats=data.deckStats||{};data.deckStats[sessionDeckId]=data.deckStats[sessionDeckId]||{completedRounds:0};data.deckStats[sessionDeckId].studiedIds=[...new Set([...(data.deckStats[sessionDeckId].studiedIds||[]),c.id])];updateStudyProgress();if(!sessionCounted&&sessionReviewedIds.size>20){data.sessions=(data.sessions||0)+1;sessionCounted=true;toast('Study session counted')}if(result==='wrong'){sessionCleanSeen.clear();sessionRoundAwarded=false}else if(result==='correct'&&sessionDeckId!==WRONG_DECK_ID&&!sessionRoundAwarded){sessionCleanSeen.add(c.id);if(sessionDeckCardIds.size>0&&sessionCleanSeen.size>=sessionDeckCardIds.size){data.deckStats=data.deckStats||{};data.deckStats[sessionDeckId]=data.deckStats[sessionDeckId]||{completedRounds:0};data.deckStats[sessionDeckId].completedRounds=(data.deckStats[sessionDeckId].completedRounds||0)+1;sessionRoundAwarded=true;toast('Perfect round! Deck completed 🎉')}}applyScore(c,result,sessionDeckId);if(sessionDeckId===WRONG_DECK_ID){
-  // Keep the session alive until the learner exits; each next task independently randomizes word, direction and format.
-  const pool=deckCards(WRONG_DECK_ID);
-  if(pool.length){const next=pool[Math.floor(Math.random()*pool.length)];queue.push({...next,_baseCard:next,_taskMode:Math.random()<0.5?'gap':'choice',_taskReverse:Math.random()<0.5})}
+  // Draw from a shuffled bag: every current revision word appears once per cycle, in random order.
+  const next=nextRevisionTask();if(next)queue.push(next)
  }else if(known){c.interval=Math.max(1,(c.interval||0)*2||1);c.dueAt=now+c.interval*86400000;if(repeats<1&&index<queue.length-1){const gap=8+Math.floor(Math.random()*13),at=index+1+gap;queue.splice(Math.min(at,queue.length),0,{...c,_baseCard:c,_taskMode:null,_taskReverse:null});sessionRepeats[c.id]=repeats+1}}else if(result==='wrong'){c.interval=0;c.dueAt=now+10*60*1000;if(repeats<2&&index<queue.length-1){const gap=5+Math.floor(Math.random()*6),at=index+1+gap;queue.splice(Math.min(at,queue.length),0,{...c,_baseCard:c,_taskMode:null,_taskReverse:null});sessionRepeats[c.id]=repeats+1}}save();index++;showCard()}
 function leaveStudy(){if(index>=queue.length){goHome();return}if(confirm('Leave this study session?'))goHome()}
 function showSettings(){show('settings')}
