@@ -346,48 +346,66 @@ function contextFindForm(c,sentence){
 }
 function buildContextParagraph(){
  const studied=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&c.front&&c.back);
- const groups={};
- studied.forEach(c=>{
-  const holder=document.createElement('div');holder.innerHTML=sentenceForCard(c);
-  const sentence=(holder.firstElementChild?.textContent||'').trim();
-  if(!sentence||sentence.includes('wird noch ergänzt'))return;
-  const topic=contextTopic(c,sentence),matches=[];
-  studied.forEach(word=>{const form=contextFindForm(word,sentence);if(form&&!matches.some(x=>x.card.id===word.id||x.form.index===form.index))matches.push({card:word,form})});
-  if(!matches.length)return;
-  groups[topic]=groups[topic]||[];
-  if(!groups[topic].some(x=>x.sentence===sentence))groups[topic].push({sentence,matches,source:c});
+ if(studied.length<2)return null;
+ // Build one shared pool from every studied card with a usable German example.
+ // Topic labels deliberately do not constrain which sentences can be combined.
+ const candidates=[],seenSentences=new Set();
+ studied.forEach(source=>{
+  const holder=document.createElement('div');holder.innerHTML=sentenceForCard(source);
+  const sentence=(holder.querySelector('div')?.textContent||holder.textContent||'').trim();
+  if(!sentence||sentence.includes('wird noch ergänzt')||seenSentences.has(sentence))return;
+  seenSentences.add(sentence);
+  const matches=[],usedPositions=new Set();
+  studied.forEach(card=>{
+   const form=contextFindForm(card,sentence);
+   if(!form||matches.some(x=>x.card.id===card.id)||usedPositions.has(form.index))return;
+   usedPositions.add(form.index);matches.push({card,form});
+  });
+  if(matches.length)candidates.push({sentence,matches});
  });
- const viable=Object.values(groups).filter(g=>g.length>=2);
- if(!viable.length)return null;
- const group=viable[Math.floor(Math.random()*viable.length)].slice().sort(()=>Math.random()-.5);
- for(let attempt=0;attempt<80;attempt++){
-  const count=2+Math.floor(Math.random()*2),chosen=group.slice(0,count);
-  if(chosen.length<2)continue;
-  const slots=[],used=new Set();
-  chosen.forEach((entry,si)=>{
-   const matches=entry.matches.filter(m=>!used.has(m.card.id)).sort(()=>Math.random()-.5).slice(0,2);
-   matches.forEach(m=>{used.add(m.card.id);slots.push({...m,sentenceIndex:si,form:m.form.word,tokenIndex:m.form.index})});
-  });
-  if(slots.length<2||slots.length>5)continue;
-  const history=data.contextParagraphHistory||[],signature=chosen.map(x=>x.sentence).sort().join(' || ');if(history.includes(signature))continue;
-  let htmlSentences=chosen.map((entry,si)=>{
-   let sentence=entry.sentence;
-   slots.filter(x=>x.sentenceIndex===si).sort((a,b)=>b.tokenIndex-a.tokenIndex).forEach(slot=>{
-    const token=slot.form,at=sentence.indexOf(token,Math.max(0,slot.tokenIndex-2));
-    if(at>=0)sentence=sentence.slice(0,at)+'<CTX_'+slots.indexOf(slot)+'>'+sentence.slice(at+token.length);
+ if(!candidates.length)return null;
+ const history=data.contextParagraphHistory||[];
+ // Prefer unseen combinations, but never let history prevent another round.
+ for(const avoidHistory of [true,false]){
+  for(let attempt=0;attempt<160;attempt++){
+   const pool=candidates.slice().sort(()=>Math.random()-.5);
+   const sentenceCount=2+Math.floor(Math.random()*2),chosen=[];
+   const usedCards=new Set(),usedPositions=new Set();let slots=[];
+   for(const entry of pool){
+    if(chosen.length>=sentenceCount)break;
+    const available=entry.matches.filter(m=>!usedCards.has(m.card.id)&&!usedPositions.has(entry.sentence+'|'+m.form.index)).sort(()=>Math.random()-.5);
+    if(!available.length)continue;
+    chosen.push(entry);
+    const capacity=Math.min(available.length,5-slots.length,1+(Math.random()<0.45?1:0));
+    available.slice(0,capacity).forEach(m=>{
+     usedCards.add(m.card.id);usedPositions.add(entry.sentence+'|'+m.form.index);
+     slots.push({card:m.card,sentenceIndex:chosen.length-1,form:m.form.word,tokenIndex:m.form.index});
+    });
+    if(slots.length>=2&&Math.random()<0.45)break;
+    if(slots.length>=5)break;
+   }
+   if(chosen.length<2||slots.length<2||slots.length>5)continue;
+   const signature=chosen.map(x=>x.sentence).sort().join(' || ');
+   if(avoidHistory&&history.includes(signature))continue;
+   const htmlSentences=chosen.map((entry,si)=>{
+    let sentence=entry.sentence;
+    slots.filter(x=>x.sentenceIndex===si).sort((a,b)=>b.tokenIndex-a.tokenIndex).forEach(slot=>{
+     const at=sentence.indexOf(slot.form,Math.max(0,slot.tokenIndex-2));
+     if(at>=0)sentence=sentence.slice(0,at)+'<CTX_'+slots.indexOf(slot)+'>'+sentence.slice(at+slot.form.length);
+    });
+    return sentence;
    });
-   return sentence;
-  });
-  if(htmlSentences.some((x,i)=>!slots.some((slot,j)=>slot.sentenceIndex===i&&x.includes('<CTX_'+j+'>'))))continue;
-  let paragraph=htmlSentences.map((sentence,si)=>sentence.replace(/<CTX_(\\d+)>/g,(_,n)=>'<select class="context-blank" data-slot="'+n+'" aria-label="Missing word '+(Number(n)+1)+'"><option value="">_____</option></select>')).join(' ');
-  data.contextParagraphHistory=[...history,signature].slice(-100);save();
-  return {paragraph,slots,words:slots.map(x=>x.card)};
+   if(slots.some((slot,i)=>!htmlSentences[slot.sentenceIndex].includes('<CTX_'+i+'>')))continue;
+   const paragraph=htmlSentences.map(sentence=>sentence.replace(/<CTX_(\\d+)>/g,(_,n)=>'<select class="context-blank" data-slot="'+n+'" aria-label="Missing word '+(Number(n)+1)+'"><option value="">_____</option></select>')).join(' ');
+   data.contextParagraphHistory=[...history,signature].slice(-100);save();
+   return {paragraph,slots,words:slots.map(x=>x.card)};
+  }
  }
  return null;
 }
 function startContextPractice(){
  const task=buildContextParagraph();
- if(!task){toast('Study more words with example sentences first');return}
+ if(!task){toast('You need at least two studied words with usable German example sentences.');return}
  contextExercise=true;articlePractice=false;contextParagraphCount=0;contextTask=task;contextChecked=false;
  sessionDeckId='__context_exercise__';queue=[];index=0;answered=false;
  document.getElementById('studyDeck').textContent='Context challenge';
@@ -399,7 +417,7 @@ function showContextQuestion(){
  const flash=document.getElementById('flash'),area=document.getElementById('quizArea'),actions=document.getElementById('studyActions');
  flash.style.display='none';actions.style.display='none';area.style.display='block';
  if(!contextTask)contextTask=buildContextParagraph();
- if(!contextTask){area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE</div><p>There are not enough studied example sentences yet. Study more words and try again.</p><button class="primary full" onclick="goHome()">Back to decks</button></div>';return}
+ if(!contextTask){area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE</div><p>Not enough studied words with usable German example sentences are available yet. Study a few more words and try again.</p><button class="primary full" onclick="goHome()">Back to decks</button></div>';return}
  contextChecked=false;answered=false;
  const words=contextTask.slots.map(x=>x.card).sort(()=>Math.random()-.5);
  const bank=words.map(c=>'<span class="context-word-chip">'+esc(contextHeadword(c))+'</span>').join('');
@@ -427,7 +445,7 @@ function checkContextParagraph(){
 }
 function nextContextParagraph(){
  const next=buildContextParagraph();
- if(!next){toast('No new paragraph could be built yet');return}
+ if(!next){toast('Could not build another paragraph from the available example sentences yet.');return}
  contextTask=next;contextParagraphCount++;showContextQuestion();
 }
 function articleRule(c,article){
