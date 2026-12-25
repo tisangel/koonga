@@ -21,7 +21,7 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 .hero small{opacity:.8;font-weight:600}.hero h1{font-size:25px;line-height:1.15;margin:9px 0}.hero p{opacity:.86;margin:0;font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px;width:100%}.stat{background:#ffffff20;border-radius:14px;padding:12px;min-width:0;overflow-wrap:anywhere}.stat b{display:block;font-size:20px}.stat span{font-size:11px;opacity:.8;overflow-wrap:anywhere}
 .section{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section h2{font-size:17px;margin:0;min-width:0;overflow-wrap:anywhere}.link{background:none;color:var(--accent);font-weight:700;font-size:13px;padding:8px}.rename-button{flex:0 0 auto;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:9px;width:30px;height:30px;font-size:15px;opacity:.75}.deck-title-row{gap:10px}.deck-title-row h2{flex:1}
-.deck-carousel{display:flex;gap:12px;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:3px}.deck-carousel::-webkit-scrollbar{display:none}.deck-list{display:grid;gap:11px;flex:0 0 100%;min-width:100%;scroll-snap-align:start}.article-exercise-banner{flex:0 0 100%;min-width:0;display:flex;align-items:center;gap:13px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 3px 12px #29204b08;scroll-snap-align:start;color:var(--ink)}.article-exercise-icon{display:grid;place-items:center;flex:0 0 76px;height:64px;border-radius:14px;background:var(--accent2);color:var(--accent);font-weight:800;font-size:15px}.article-exercise-copy{display:grid;gap:5px;flex:1;min-width:0}.article-exercise-copy b{font-size:16px}.article-exercise-copy small{color:var(--muted);font-size:12px;line-height:1.4}.article-exercise-arrow{font-size:22px;color:var(--accent)}.carousel-hint{margin:7px 4px 0;color:var(--muted);font-size:11px;text-align:right}.deck{display:flex;align-items:center;gap:13px;min-width:0;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 3px 12px #29204b08}
+.decks-heading{align-items:center}.decks-heading h2{margin-right:2px}.carousel-page{font-size:10px;letter-spacing:.3px;color:var(--muted);opacity:.7;white-space:nowrap;margin-right:auto}.deck-carousel{display:flex;gap:12px;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:3px}.deck-carousel::-webkit-scrollbar{display:none}.deck-list{display:grid;gap:11px;flex:0 0 100%;min-width:100%;scroll-snap-align:start}.article-exercise-banner{flex:0 0 100%;min-width:0;display:flex;align-items:center;gap:13px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 3px 12px #29204b08;scroll-snap-align:start;color:var(--ink)}.article-exercise-icon{display:grid;place-items:center;flex:0 0 76px;height:64px;border-radius:14px;background:var(--accent2);color:var(--accent);font-weight:800;font-size:15px}.article-exercise-copy{display:grid;gap:5px;flex:1;min-width:0}.article-exercise-copy b{font-size:16px}.article-exercise-copy small{color:var(--muted);font-size:12px;line-height:1.4}.article-exercise-arrow{font-size:22px;color:var(--accent)}.carousel-hint{margin:7px 4px 0;color:var(--muted);font-size:11px;text-align:right}.deck{display:flex;align-items:center;gap:13px;min-width:0;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 3px 12px #29204b08}
 .deckicon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--accent2);font-size:22px;flex-shrink:0}.deckinfo{flex:1;min-width:0;overflow:hidden}.deckinfo b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.deckinfo small{color:var(--muted);font-size:12px}.arrow{color:#aaa;font-size:21px;background:none;padding:6px}.deck-play{flex:0 0 auto;padding:10px 12px;border-radius:11px;font-size:13px}
 .primary{background:var(--accent);color:white;border-radius:14px;padding:13px 17px;font-weight:700}.secondary{background:var(--accent2);color:var(--accent);border-radius:14px;padding:12px 15px;font-weight:700}.outline{background:white;color:var(--ink);border:1px solid var(--line);border-radius:13px;padding:11px 14px;font-weight:650}.danger{color:var(--bad);background:#fff0f0;border-radius:12px;padding:10px 13px;font-weight:650}
 .full{width:100%}.empty{text-align:center;background:white;border:1px dashed #d8d4e8;border-radius:18px;padding:28px 18px;color:var(--muted)}.empty b{display:block;color:var(--ink);margin:8px}
@@ -34,7 +34,7 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 .article-question-card{background:transparent;border:0;border-radius:0;padding:0;margin:0;box-shadow:none}.exercise-title{font-size:11px;letter-spacing:1.2px;color:var(--muted);font-weight:800;text-align:center;text-transform:uppercase;margin:0 0 20px}.exercise-word{font-size:24px;line-height:1.3;font-weight:800;text-align:center;margin:18px 0 22px;overflow-wrap:anywhere}.exercise-description{font-size:14px;color:var(--muted);font-weight:400;text-align:center;margin:0 0 16px}.article-question-card .hint{font-size:11px;letter-spacing:1.2px;color:var(--muted);font-weight:800;text-align:center}.article-question-card .article-noun{font-size:27px;line-height:1.25;font-weight:800;text-align:center;margin:24px 0 20px;overflow-wrap:anywhere}.article-question-card .article-prompt{font-size:14px;color:var(--muted);text-align:center;margin:0 0 12px}.article-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.article-options .choicebtn{margin:0;text-align:center;font-size:18px;font-weight:750;padding:15px 8px}.article-question-card .feedback{padding-top:0;margin-top:16px;line-height:1.5}.article-question-card .feedback p{margin:8px 0;font-weight:400}.article-question-card .feedback p:first-child{font-size:16px}.article-question-card .feedback p:nth-child(2){background:#f6f4ff;border-radius:12px;padding:10px 12px}.article-result.success{color:var(--good);font-weight:800}.choicebtn:disabled{opacity:1}.choicebtn.correct{background:#e8f7ef;border-color:#21845b}.choicebtn.wrong{background:#fff0f0;border-color:#bd4d55}.feedback{font-weight:700;margin:12px 0}.feedback.incorrect{color:#a94c69}.feedback.success{color:#397d62}.feedback.neutral{color:#6658b8}.primary:disabled,.primary[disabled]{background:#d7d4e4!important;color:#89869a!important;opacity:1;cursor:not-allowed;box-shadow:none}.sentence-inline{display:block;width:max-content;max-width:100%;margin:12px auto 0;padding:7px 10px;border:0;background:transparent;color:var(--accent);font-size:13px;font-weight:650;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.sentence-inline-panel{margin:6px auto 10px;padding:12px 14px;max-width:100%;border-radius:12px;background:#f0edff;color:var(--ink);font-size:14px;line-height:1.5;text-align:left}.sentence-inline-panel[hidden]{display:none}.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#24233a;color:white;padding:11px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
 .smallnote{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
 @media(min-width:520px){body{padding-top:20px}.hero{padding:24px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}\n@media(max-width:360px){body{padding-left:12px;padding-right:12px}.hero{padding:18px}.stats{gap:8px}.stat{padding:10px}.bottom{grid-template-columns:1fr}.deck{gap:9px;padding:11px}}
-</style>
+.context-paragraph-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;margin:18px 0;box-shadow:var(--shadow)}.context-paragraph{font-size:17px;line-height:1.9;color:var(--ink)}.context-blank{display:inline-block;vertical-align:baseline;min-width:92px;max-width:145px;margin:2px 3px;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:#faf9ff;color:var(--ink);font:inherit;font-size:15px}.context-blank.correct{border-color:#16865b;background:#e8f6ef}.context-blank.wrong{border-color:#c64e57;background:#fff0f0}.context-word-bank{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.context-word-chip{font-size:12px;padding:6px 9px;border-radius:20px;background:var(--accent2);color:var(--accent)}.context-feedback{margin-top:15px;line-height:1.55}.context-feedback p{margin:7px 0}.context-exercise-banner .article-exercise-icon{font-size:18px}</style>
 </head>
 <body>
 <div class="app">
@@ -43,8 +43,8 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 <header class="top"><div class="brand-lockup"><img class="brand-mark" src="koonga-icon.png" alt="" width="44" height="44"><div><div class="brand">koonga</div><div class="sub">A little progress every day</div></div></div><button class="avatar" aria-label="Settings" onclick="showSettings()">⚙</button></header>
   <div class="hero"><small>YOUR STUDY SPACE</small><h1>Make today<br>count.</h1><p>Learn at your own pace, one card at a time.</p><div class="stats"><div class="stat"><b id="totalCards">0</b><span>CARDS</span></div><div class="stat"><b id="dueCards">0</b><span>DUE TO REVIEW</span></div><div class="stat"><b id="streak">0</b><span>SESSIONS</span></div><div class="stat"><b id="score">0/0</b><span>CORRECT / WRONG</span></div></div></div>
   
-  <div class="section"><h2>Your decks</h2><button class="link" onclick="newDeck()">＋ New deck</button></div>
-  <div class="deck-carousel" aria-label="Your decks and exercises"><div id="deckList" class="deck-list"></div><div class="article-exercise-banner"><span class="article-exercise-icon" aria-hidden="true">?</span><span class="article-exercise-copy"><b>Guess the article</b><small>Choose the correct German article for words you have studied.</small></span><button class="secondary deck-play" type="button" aria-label="Start Guess the article" title="Start Guess the article" onclick="startArticlePractice()">▶</button></div></div><p class="carousel-hint">Swipe left to find more exercises</p>
+  <div class="section decks-heading"><h2>Your decks</h2><span id="carouselPage" class="carousel-page" aria-label="Carousel page">1/3</span><button class="link" onclick="newDeck()">＋ New deck</button></div>
+  <div class="deck-carousel" aria-label="Your decks and exercises" onscroll="updateCarouselPage()"><div id="deckList" class="deck-list"></div><div class="article-exercise-banner"><span class="article-exercise-icon" aria-hidden="true">?</span><span class="article-exercise-copy"><b>Guess the article</b><small>Choose the correct German article for words you have studied.</small></span><button class="secondary deck-play" type="button" aria-label="Start Guess the article" title="Start Guess the article" onclick="startArticlePractice()">▶</button></div><div class="article-exercise-banner context-exercise-banner"><span class="article-exercise-icon" aria-hidden="true">Aa</span><span class="article-exercise-copy"><b>Context challenge</b><small>Complete fresh German paragraphs using your studied words.</small></span><button class="secondary deck-play" type="button" aria-label="Start Context challenge" title="Start Context challenge" onclick="startContextPractice()">▶</button></div></div><p class="carousel-hint">Swipe left to find more exercises</p>
   <div class="bottom"><button class="primary" onclick="quickStudy()">▶ Review due cards</button><button class="secondary" onclick="newCard()">＋ Card</button></div>
 </section>
 
@@ -225,6 +225,7 @@ let sessionRepeats={},sessionFirstTurn={},sessionDeckId=null,sessionDeckCardIds=
 function chooseQuestionMode(c){const base=c._baseCard||c;if(!base.introduced&&!(base.reviewCount>0))return 'flash';if(c._taskMode)return c._taskMode;if(currentMode!=='mixed')return currentMode;const turn=(sessionFirstTurn[c.id]||0)+(c.reviewCount||0);return ['flash','choice','gap'][turn%3]}
 function cardSides(c){const turn=(sessionFirstTurn[c.id]||0)+(c.reviewCount||0),reverse=typeof c._taskReverse==='boolean'?c._taskReverse:turn%2===1;return {question:reverse?c.back:c.front,answer:reverse?c.front:c.back,reverse}}
 function showCard(){
+ if(contextExercise){showContextQuestion();return}
  const flash=document.getElementById('flash'),quiz=document.getElementById('quizArea'),actions=document.getElementById('studyActions');
  if(articlePractice){showArticleQuestion();return}
  if(index>=queue.length){flash.style.display='none';quiz.style.display='block';quiz.innerHTML='<div class="hint">SESSION COMPLETE</div><div class="content">Nice work! 🎉</div><p>You reviewed '+queue.length+' cards.</p>';actions.style.display='none';updateStudyProgress();save();return}
@@ -235,6 +236,7 @@ function showCard(){
 function checkFlashAnswer(){const c=queue[index],sides=cardSides(c),value=document.getElementById('flashAnswer')?.value||'',result=classifyAnswer(value,c,sides);if(!value.trim())return toast('Type an answer first');if(result==='correct')toast('Correct — +1 or progress toward correct');else if(result==='alternative')toast('Valid in another context — 0 points');else toast('Not quite — the target is '+sides.answer);rateCard(result)}
 function flipCard(){if(questionMode!=='flash'||index>=queue.length||flipped)return;flipped=true;let c=queue[index],sides=cardSides(c);document.getElementById('faceHint').textContent=sides.reverse?'GERMAN WORD':'GREEK TRANSLATION';document.getElementById('faceText').textContent=sides.answer;document.getElementById('tapHint').innerHTML=cardExtra(c)+'<button id="sentenceToggle" class="sentence-toggle" type="button" aria-expanded="false" onclick="toggleSentence(event)">See in a sentence</button><div id="sentencePanel" class="sentence-panel" hidden>'+sentenceForCard(c)+'</div><div style="margin-top:10px">Or rate your recall below</div>';document.getElementById('studyActions').style.display='grid'}
 
+let contextExercise=false,contextParagraphCount=0,contextTask=null,contextChecked=false;
 let articlePractice=false,articleRoundFailed=false;
 function shuffleArticleCards(cards){
  const shuffled=cards.slice();
@@ -249,6 +251,121 @@ function startArticlePractice(){
  document.getElementById('studyDeck').textContent='Guess the article';
  document.getElementById('studyScore').textContent=eligible.length+' studied nouns';
  show('study');showCard();
+}
+function updateCarouselPage(){
+ const el=document.querySelector('.deck-carousel'),label=document.getElementById('carouselPage');if(!el||!label)return;
+ const page=Math.max(1,Math.min(3,Math.round(el.scrollLeft/Math.max(1,el.clientWidth))+1));label.textContent=page+'/3';
+}
+function contextHeadword(c){return String(c.front||'').replace(/^(der|die|das)\\s+/i,'').trim()}
+function contextTopic(c,sentence){
+ if(c.topic)return String(c.topic).toLowerCase();
+ const groups=[
+  ['work',/arbeit|büro|chef|kolleg|firma|beruf|termin|besprech|vertrag|bewerb/],
+  ['money',/geld|preis|kauf|rechnung|konto|bank|zahlung|kosten|bezahlen|geschäft/],
+  ['travel',/reise|zug|bus|bahn|auto|fahrt|hotel|urlaub|flughafen|ticket|straße/],
+  ['health',/arzt|krank|gesund|schmerz|körper|medik|kranken|untersuch|sport|essen/],
+  ['home',/wohnung|haus|zimmer|küche|miete|nachbar|möbel|tür|fenster|wohnen/],
+  ['learning',/schule|lernen|buch|kurs|prüfung|stud|unterricht|sprache|frage/],
+  ['social',/freund|famil|treffen|besuch|einlad|gespräch|zusammen|geburtstag/]
+ ];
+ const hay=(String(sentence||'')+' '+String(c.front||'')).toLowerCase();
+ return (groups.find(g=>g[1].test(hay))||['everyday',/.*/])[0];
+}
+function contextFindForm(c,sentence){
+ const lemma=contextHeadword(c).toLocaleLowerCase('de');if(!lemma||lemma.length<3)return null;
+ const tokens=[...String(sentence||'').matchAll(/[\\p{L}äöüßÄÖÜ]+/gu)].map(m=>({word:m[0],index:m.index}));
+ const stem=lemma.replace(/(en|n)$/,'');
+ for(const t of tokens){
+  const w=t.word.toLocaleLowerCase('de');
+  if(w===lemma)return t;
+  if(stem.length>=4&&w.startsWith(stem)&&w.length-stem.length<=4)return t;
+  if(lemma.length>=6&&w.startsWith(lemma)&&w.length-lemma.length<=3)return t;
+ }
+ return null;
+}
+function buildContextParagraph(){
+ const studied=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&c.front&&c.back);
+ const groups={};
+ studied.forEach(c=>{
+  const holder=document.createElement('div');holder.innerHTML=sentenceForCard(c);
+  const sentence=(holder.firstElementChild?.textContent||'').trim();
+  if(!sentence||sentence.includes('wird noch ergänzt'))return;
+  const topic=contextTopic(c,sentence),matches=[];
+  studied.forEach(word=>{const form=contextFindForm(word,sentence);if(form&&!matches.some(x=>x.card.id===word.id))matches.push({card:word,form})});
+  if(!matches.length)return;
+  groups[topic]=groups[topic]||[];
+  if(!groups[topic].some(x=>x.sentence===sentence))groups[topic].push({sentence,matches,source:c});
+ });
+ const viable=Object.values(groups).filter(g=>g.length>=2);
+ if(!viable.length)return null;
+ const group=viable[Math.floor(Math.random()*viable.length)].slice().sort(()=>Math.random()-.5);
+ for(let attempt=0;attempt<80;attempt++){
+  const count=2+Math.floor(Math.random()*2),chosen=group.slice(0,count);
+  if(chosen.length<2)continue;
+  const slots=[],used=new Set();
+  chosen.forEach((entry,si)=>{
+   const matches=entry.matches.filter(m=>!used.has(m.card.id)).sort(()=>Math.random()-.5).slice(0,2);
+   matches.forEach(m=>{used.add(m.card.id);slots.push({...m,sentenceIndex:si,form:m.form.word,tokenIndex:m.form.index})});
+  });
+  if(slots.length<2||slots.length>5)continue;
+  let htmlSentences=chosen.map((entry,si)=>{
+   let sentence=entry.sentence;
+   slots.filter(x=>x.sentenceIndex===si).sort((a,b)=>b.tokenIndex-a.tokenIndex).forEach(slot=>{
+    const token=slot.form,at=sentence.indexOf(token,Math.max(0,slot.tokenIndex-2));
+    if(at>=0)sentence=sentence.slice(0,at)+'<CTX_'+slots.indexOf(slot)+'>'+sentence.slice(at+token.length);
+   });
+   return sentence;
+  });
+  if(htmlSentences.some((x,i)=>!slots.some((slot,j)=>slot.sentenceIndex===i&&x.includes('<CTX_'+j+'>'))))continue;
+  let paragraph=htmlSentences.map((sentence,si)=>sentence.replace(/<CTX_(\\d+)>/g,(_,n)=>'<select class="context-blank" data-slot="'+n+'" aria-label="Missing word '+(Number(n)+1)+'"><option value="">_____</option></select>')).join(' ');
+  return {paragraph,slots,words:slots.map(x=>x.card)};
+ }
+ return null;
+}
+function startContextPractice(){
+ const task=buildContextParagraph();
+ if(!task){toast('Study more words with example sentences first');return}
+ contextExercise=true;articlePractice=false;contextParagraphCount=0;contextTask=task;contextChecked=false;
+ sessionDeckId='__context_exercise__';queue=[];index=0;answered=false;
+ document.getElementById('studyDeck').textContent='Context challenge';
+ document.getElementById('studyCount').textContent='Paragraph 1';
+ document.getElementById('studyScore').textContent='Use each word once';
+ show('study');showContextQuestion();
+}
+function showContextQuestion(){
+ const flash=document.getElementById('flash'),area=document.getElementById('quizArea'),actions=document.getElementById('studyActions');
+ flash.style.display='none';actions.style.display='none';area.style.display='block';
+ if(!contextTask)contextTask=buildContextParagraph();
+ if(!contextTask){area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE</div><p>There are not enough studied example sentences yet. Study more words and try again.</p><button class="primary full" onclick="goHome()">Back to decks</button></div>';return}
+ contextChecked=false;answered=false;
+ const words=contextTask.slots.map(x=>x.card).sort(()=>Math.random()-.5);
+ const bank=words.map(c=>'<span class="context-word-chip">'+esc(contextHeadword(c))+'</span>').join('');
+ area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE · GERMAN</div><p class="article-prompt">Complete the paragraph. Use each word once.</p><div class="context-word-bank">'+bank+'</div><div class="context-paragraph">'+contextTask.paragraph+'</div><div id="contextFeedback" class="context-feedback" aria-live="polite"></div><button id="contextCheck" class="primary full" style="margin-top:16px" onclick="checkContextParagraph()">Check answers</button></div>';
+ const selects=[...area.querySelectorAll('.context-blank')];
+ selects.forEach(sel=>{contextTask.slots.forEach((slot,i)=>{const o=document.createElement('option');o.value=slot.card.id;o.textContent=contextHeadword(slot.card);sel.appendChild(o)})});
+ document.getElementById('studyCount').textContent='Paragraph '+(contextParagraphCount+1);
+ document.getElementById('progressBar').style.width='0%';
+}
+function checkContextParagraph(){
+ if(contextChecked)return;
+ const selects=[...document.querySelectorAll('.context-blank')];
+ if(selects.some(x=>!x.value))return toast('Fill in every blank first');
+ contextChecked=true;
+ const chosen=selects.map(x=>x.value),duplicates=chosen.length!==new Set(chosen).size;
+ let correct=0;
+ selects.forEach((sel,i)=>{
+  const slot=contextTask.slots[Number(sel.dataset.slot)],ok=sel.value===slot.card.id&&!duplicates;
+  sel.disabled=true;sel.classList.add(ok?'correct':'wrong');if(ok)correct++;
+ });
+ const feedback=document.getElementById('contextFeedback');
+ feedback.innerHTML='<p><b>'+(correct===selects.length?'✓ All correct!':'You got '+correct+' of '+selects.length+' correct.')+'</b></p>'+contextTask.slots.map((slot,i)=>'<p>'+esc(contextHeadword(slot.card))+' — '+esc(slot.card.back||'')+'</p>').join('');
+ document.getElementById('contextCheck').textContent='New paragraph';
+ document.getElementById('contextCheck').onclick=nextContextParagraph;
+}
+function nextContextParagraph(){
+ const next=buildContextParagraph();
+ if(!next){toast('No new paragraph could be built yet');return}
+ contextTask=next;contextParagraphCount++;showContextQuestion();
 }
 function articleRule(c,article){
  const noun=String(c.front||'').replace(/^(der|die|das)\s+/i,'').trim(),n=noun.toLocaleLowerCase('de');
