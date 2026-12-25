@@ -235,11 +235,16 @@ function showCard(){
 function checkFlashAnswer(){const c=queue[index],sides=cardSides(c),value=document.getElementById('flashAnswer')?.value||'',result=classifyAnswer(value,c,sides);if(!value.trim())return toast('Type an answer first');if(result==='correct')toast('Correct — +1 or progress toward correct');else if(result==='alternative')toast('Valid in another context — 0 points');else toast('Not quite — the target is '+sides.answer);rateCard(result)}
 function flipCard(){if(questionMode!=='flash'||index>=queue.length||flipped)return;flipped=true;let c=queue[index],sides=cardSides(c);document.getElementById('faceHint').textContent=sides.reverse?'GERMAN WORD':'GREEK TRANSLATION';document.getElementById('faceText').textContent=sides.answer;document.getElementById('tapHint').innerHTML=cardExtra(c)+'<button id="sentenceToggle" class="sentence-toggle" type="button" aria-expanded="false" onclick="toggleSentence(event)">See in a sentence</button><div id="sentencePanel" class="sentence-panel" hidden>'+sentenceForCard(c)+'</div><div style="margin-top:10px">Or rate your recall below</div>';document.getElementById('studyActions').style.display='grid'}
 
-let articlePractice=false;
+let articlePractice=false,articleRoundFailed=false;
+function shuffleArticleCards(cards){
+ const shuffled=cards.slice();
+ for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}
+ return shuffled.map(c=>({...c,_baseCard:c}));
+}
 function startArticlePractice(){
  const eligible=data.cards.filter(c=>(c.reviewCount>0||c.introduced)&&/^(der|die|das)\s+/i.test(String(c.front||'')));
  if(!eligible.length){toast('Study some German words first');return}
- queue=eligible.slice().sort(()=>Math.random()-.5).map(c=>({...c,_baseCard:c}));
+ queue=shuffleArticleCards(eligible);articleRoundFailed=false;
  articlePractice=true;sessionDeckId='__article_practice__';sessionDeckCardIds=new Set(eligible.map(c=>c.id));sessionCleanSeen=new Set();sessionReviewedIds=new Set();sessionCounted=true;index=0;flipped=false;answered=false;
  document.getElementById('studyDeck').textContent='Guess the article';
  document.getElementById('studyScore').textContent=eligible.length+' studied nouns';
@@ -287,13 +292,20 @@ function showArticleQuestion(){
 }
 function answerArticle(i){
  if(answered)return;answered=true;
- const area=document.getElementById('quizArea'),correct=Number(area.dataset.correct),c=queue[index]._baseCard||queue[index],article=['der','die','das'][correct],noun=String(c.front||'').replace(/^(der|die|das)\s+/i,''),buttons=[...area.querySelectorAll('.choicebtn')];
+ const area=document.getElementById('quizArea'),correct=Number(area.dataset.correct),c=queue[index]._baseCard||queue[index],article=['der','die','das'][correct],buttons=[...area.querySelectorAll('.choicebtn')];
+ if(i!==correct)articleRoundFailed=true;
  buttons.forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===i)b.classList.add('wrong')});
  const translation=c.back||'Greek translation unavailable';
  const feedback=area.querySelector('#quizFeedback');feedback.innerHTML='<p class="article-result '+(i===correct?'success':'incorrect')+'">'+(i===correct?'✓ Correct!':'Correct article: '+article)+'</p><p>Greek: '+esc(translation)+'</p><p>Why? '+esc(articleRule(c,article))+'</p><button class="primary full" style="margin-top:10px" onclick="nextArticleQuestion()">Continue</button>';
  document.getElementById('studyCount').textContent=(index+1)+' / '+queue.length;
 }
-function nextArticleQuestion(){index++;showCard()}
+function nextArticleQuestion(){
+ if(articleRoundFailed){
+  queue=shuffleArticleCards(queue.map(c=>c._baseCard||c));index=0;articleRoundFailed=false;
+  toast('A mistake — a new full round starts');
+ }else index++;
+ showCard();
+}
 
 function renderChoice(c){const area=document.getElementById('quizArea'),sides=cardSides(c),target=sides.reverse?'front':'back';area.style.display='block';const pool=data.cards.filter(x=>x.deckId===c.deckId&&x.id!==c.id&&x[target]!==sides.answer),wrong=[...new Set(pool.map(x=>x[target]))].sort(()=>Math.random()-.5).slice(0,3),options=[sides.answer,...wrong].sort(()=>Math.random()-.5);area.innerHTML='<div class="exercise-title">MULTIPLE CHOICE · '+(sides.reverse?'GREEK → GERMAN':'GERMAN → GREEK')+'</div><div class="exercise-word">'+esc(sides.question)+'</div><p class="exercise-description">Choose the correct translation:</p>'+options.map((o,i)=>'<button class="choicebtn" onclick="answerChoice('+i+')">'+esc(o)+'</button>').join('')+'<div id="quizFeedback" class="feedback"></div>';area.dataset.correct=String(options.indexOf(sides.answer))}
 function answerChoice(i){if(answered)return;answered=true;const area=document.getElementById('quizArea'),correct=Number(area.dataset.correct),answer=cardSides(queue[index]).answer;[...area.querySelectorAll('.choicebtn')].forEach((b,j)=>{b.disabled=true;if(j===correct)b.classList.add('correct');else if(j===i)b.classList.add('wrong')});const result=i===correct?'correct':'wrong';area.querySelector('#quizFeedback').innerHTML=(result==='correct'?'✓ Correct!':'✗ Correct answer: '+esc(answer))+cardExtra(queue[index]);showQuizNext(result)}
