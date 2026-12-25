@@ -291,7 +291,7 @@ function buildContextParagraph(){
   const sentence=(holder.firstElementChild?.textContent||'').trim();
   if(!sentence||sentence.includes('wird noch ergänzt'))return;
   const topic=contextTopic(c,sentence),matches=[];
-  studied.forEach(word=>{const form=contextFindForm(word,sentence);if(form&&!matches.some(x=>x.card.id===word.id))matches.push({card:word,form})});
+  studied.forEach(word=>{const form=contextFindForm(word,sentence);if(form&&!matches.some(x=>x.card.id===word.id||x.form.index===form.index))matches.push({card:word,form})});
   if(!matches.length)return;
   groups[topic]=groups[topic]||[];
   if(!groups[topic].some(x=>x.sentence===sentence))groups[topic].push({sentence,matches,source:c});
