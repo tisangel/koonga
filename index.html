@@ -192,22 +192,22 @@ function renderHome(){
 function openDeck(id){currentDeck=id;let d=data.decks.find(x=>x.id===id),isWrong=id===WRONG_DECK_ID;if(!d&&!isWrong)return;const cards=deckCards(id);document.getElementById('deckTitle').textContent=isWrong?'Revision deck':d.name;document.getElementById('deckMeta').textContent=isWrong?'Automatically collected from incorrect answers; you can also add words manually · '+cards.length+' words · '+(data.deckStats?.[id]?.completedRounds||0)+' clean rounds':cards.length+' cards · '+cards.filter(due).length+' ready to review';document.querySelector('#deckView .rename-button').style.display=isWrong?'none':'';const deckControls=document.querySelectorAll('#deckView .bottom');if(deckControls[0]?.children[1])deckControls[0].children[1].style.display=isWrong?'none':'';if(deckControls[1])deckControls[1].style.display=isWrong?'none':'';document.getElementById('addExistingPanel').style.display='none';document.getElementById('cardList').innerHTML=cards.map(c=>'<div class="deck"><div class="deckinfo"><b>'+esc(c.front)+'</b><small>'+esc(c.back)+(c.plural?' · Plural: '+esc(c.plural):'')+'</small></div><button class="link" onclick="event.stopPropagation();editCard(\''+c.id+'\')">Edit</button><button class="arrow" title="Remove from this deck" aria-label="Remove from this deck" onclick="event.stopPropagation();removeFromDeck(\''+c.id+'\')">×</button></div>').join('')||'<div class="empty">This deck is empty. Add a word to get started.</div>';show('deckView')}
 function newDeck(){editingDeck=null;document.getElementById('deckEditorTitle').textContent='New deck';document.getElementById('deckName').value='';document.getElementById('csvImportPanel').style.display='';document.getElementById('deckCsvFile').value='';document.getElementById('csvImportStatus').textContent='';show('deckEditor')}
 function editDeck(){if(currentDeck===WRONG_DECK_ID)return;editingDeck=currentDeck;document.getElementById('deckEditorTitle').textContent='Rename deck';document.getElementById('deckName').value=data.decks.find(d=>d.id===currentDeck).name;document.getElementById('csvImportPanel').style.display='none';show('deckEditor')}
-function selectDeckCsv(event){const file=event.target.files?.[0];if(!file)return;const name=file.name.replace(/\\.csv$/i,'').replace(/[_-]+/g,' ').trim();const field=document.getElementById('deckName');if(!field.value.trim())field.value=name;document.getElementById('csvImportStatus').textContent='Selected: '+file.name}
+function selectDeckCsv(event){const file=event.target.files?.[0];if(!file)return;const name=file.name.replace(/\.csv$/i,'').replace(/[_-]+/g,' ').trim();const field=document.getElementById('deckName');if(!field.value.trim())field.value=name;document.getElementById('csvImportStatus').textContent='Selected: '+file.name}
 function parseVocabularyCsv(text){
- text=String(text||'').replace(/^\\uFEFF/,'');
- const first=(text.split(/\\r?\\n/).find(x=>x.trim())||'');
+ text=String(text||'').replace(/^\uFEFF/,'');
+ const first=(text.split(/\r?\n/).find(x=>x.trim())||'');
  function countSep(line,sep){let q=false,n=0;for(let i=0;i<line.length;i++){if(line[i]==='"'&&line[i+1]==='"'){i++;continue}if(line[i]==='"')q=!q;else if(!q&&line[i]===sep)n++}return n}
  const delimiter=countSep(first,';')>countSep(first,',')?';':',';
  const rows=[];let row=[],cell='',quoted=false;
  for(let i=0;i<text.length;i++){const ch=text[i];
   if(ch==='"'){if(quoted&&text[i+1]==='"'){cell+='"';i++}else quoted=!quoted}
   else if(ch===delimiter&&!quoted){row.push(cell);cell=''}
-  else if((ch==='\\n'||ch==='\\r')&&!quoted){if(ch==='\\r'&&text[i+1]==='\\n')i++;row.push(cell);if(row.some(v=>v.trim()))rows.push(row);row=[];cell=''}
+  else if((ch==='\n'||ch==='\r')&&!quoted){if(ch==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(v=>v.trim()))rows.push(row);row=[];cell=''}
   else cell+=ch;
  }
  row.push(cell);if(row.some(v=>v.trim()))rows.push(row);
  if(!rows.length)throw new Error('The CSV file is empty.');
- const norm=x=>String(x||'').trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z]/g,'');
+ const norm=x=>String(x||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'');
  const headers=rows[0].map(norm);
  const find=aliases=>headers.findIndex(h=>aliases.includes(h));
  let gi=find(['german','germanword','deutsch','deutscheswort','word','wort']);
