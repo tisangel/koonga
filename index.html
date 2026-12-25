@@ -34,7 +34,7 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 .article-question-card{background:transparent;border:0;border-radius:0;padding:0;margin:0;box-shadow:none}.exercise-title{font-size:11px;letter-spacing:1.2px;color:var(--muted);font-weight:800;text-align:center;text-transform:uppercase;margin:0 0 20px}.exercise-word{font-size:24px;line-height:1.3;font-weight:800;text-align:center;margin:18px 0 22px;overflow-wrap:anywhere}.exercise-description{font-size:14px;color:var(--muted);font-weight:400;text-align:center;margin:0 0 16px}.article-question-card .hint{font-size:11px;letter-spacing:1.2px;color:var(--muted);font-weight:800;text-align:center}.article-question-card .article-noun{font-size:27px;line-height:1.25;font-weight:800;text-align:center;margin:24px 0 20px;overflow-wrap:anywhere}.article-question-card .article-prompt{font-size:14px;color:var(--muted);text-align:center;margin:0 0 12px}.article-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.article-options .choicebtn{margin:0;text-align:center;font-size:18px;font-weight:750;padding:15px 8px}.article-question-card .feedback{padding-top:0;margin-top:16px;line-height:1.5}.article-question-card .feedback p{margin:8px 0;font-weight:400}.article-question-card .feedback p:first-child{font-size:16px}.article-question-card .feedback p:nth-child(2){background:#f6f4ff;border-radius:12px;padding:10px 12px}.article-result.success{color:var(--good);font-weight:800}.choicebtn:disabled{opacity:1}.choicebtn.correct{background:#e8f7ef;border-color:#21845b}.choicebtn.wrong{background:#fff0f0;border-color:#bd4d55}.feedback{font-weight:700;margin:12px 0}.feedback.incorrect{color:#a94c69}.feedback.success{color:#397d62}.feedback.neutral{color:#6658b8}.primary:disabled,.primary[disabled]{background:#d7d4e4!important;color:#89869a!important;opacity:1;cursor:not-allowed;box-shadow:none}.sentence-inline{display:block;width:max-content;max-width:100%;margin:12px auto 0;padding:7px 10px;border:0;background:transparent;color:var(--accent);font-size:13px;font-weight:650;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.sentence-inline-panel{margin:6px auto 10px;padding:12px 14px;max-width:100%;border-radius:12px;background:#f0edff;color:var(--ink);font-size:14px;line-height:1.5;text-align:left}.sentence-inline-panel[hidden]{display:none}.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#24233a;color:white;padding:11px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
 .smallnote{font-size:12px;color:var(--muted);line-height:1.5}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
 @media(min-width:520px){body{padding-top:20px}.hero{padding:24px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}\n@media(max-width:360px){body{padding-left:12px;padding-right:12px}.hero{padding:18px}.stats{gap:8px}.stat{padding:10px}.bottom{grid-template-columns:1fr}.deck{gap:9px;padding:11px}}
-.context-paragraph-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;margin:18px 0;box-shadow:var(--shadow)}.context-paragraph{font-size:17px;line-height:1.9;color:var(--ink)}.context-blank{display:inline-block;vertical-align:baseline;min-width:92px;max-width:145px;margin:2px 3px;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:#faf9ff;color:var(--ink);font:inherit;font-size:15px}.context-blank.correct{border-color:#16865b;background:#e8f6ef}.context-blank.wrong{border-color:#c64e57;background:#fff0f0}.context-word-bank{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.context-word-chip{font-size:12px;padding:6px 9px;border-radius:20px;background:var(--accent2);color:var(--accent)}.context-feedback{margin-top:15px;line-height:1.55}.context-feedback p{margin:7px 0}.context-exercise-banner .article-exercise-icon{font-size:18px}</style>
+.context-paragraph-card{background:transparent;border:0;border-radius:0;padding:0;margin:0;box-shadow:none}.context-paragraph-card .article-prompt{font-size:14px;color:var(--muted);text-align:center;margin:0 0 18px}.context-translation{margin-top:18px;color:var(--ink);line-height:1.6}.context-translation p{margin:8px 0}.context-paragraph{font-size:17px;line-height:1.9;color:var(--ink)}.context-blank{display:inline-block;vertical-align:baseline;min-width:92px;max-width:145px;margin:2px 3px;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:#faf9ff;color:var(--ink);font:inherit;font-size:15px}.context-blank.correct{border-color:#16865b;background:#e8f6ef}.context-blank.wrong{border-color:#c64e57;background:#fff0f0}.context-word-bank{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.context-word-chip{font-size:12px;padding:6px 9px;border-radius:20px;background:var(--accent2);color:var(--accent)}.context-feedback{margin-top:15px;line-height:1.55}.context-feedback p{margin:7px 0}.context-exercise-banner .article-exercise-icon{font-size:18px}</style>
 </head>
 <body>
 <div class="app">
@@ -297,7 +297,7 @@ function showCard(){
 function checkFlashAnswer(){const c=queue[index],sides=cardSides(c),value=document.getElementById('flashAnswer')?.value||'',result=classifyAnswer(value,c,sides);if(!value.trim())return toast('Type an answer first');if(result==='correct')toast('Correct — +1 or progress toward correct');else if(result==='alternative')toast('Valid in another context — 0 points');else toast('Not quite — the target is '+sides.answer);rateCard(result)}
 function flipCard(){if(questionMode!=='flash'||index>=queue.length)return;let c=queue[index],sides=cardSides(c);flipped=!flipped;if(!flipped){document.getElementById('faceHint').textContent=sides.reverse?'GREEK → GERMAN':'GERMAN → GREEK';document.getElementById('faceText').textContent=sides.question;document.getElementById('tapHint').textContent='Tap to reveal the answer';document.getElementById('studyActions').style.display='none';return}document.getElementById('faceHint').textContent=sides.reverse?'GERMAN WORD':'GREEK TRANSLATION';document.getElementById('faceText').textContent=sides.answer;document.getElementById('tapHint').innerHTML=cardExtra(c)+'<button id="sentenceToggle" class="sentence-toggle" type="button" aria-expanded="false" onclick="toggleSentence(event)">See in a sentence</button><div id="sentencePanel" class="sentence-panel" hidden>'+sentenceForCard(c)+'</div><div style="margin-top:10px">Or rate your recall below</div>';document.getElementById('studyActions').style.display='grid'}
 
-let contextExercise=false,contextParagraphCount=0,contextTask=null,contextChecked=false;
+let contextExercise=false,contextParagraphCount=0,contextTask=null,contextChecked=false,contextCorrectTotal=0,contextWrongTotal=0;
 let articlePractice=false,articleRoundFailed=false;
 function shuffleArticleCards(cards){
  const shuffled=cards.slice();
@@ -361,7 +361,7 @@ function buildContextParagraph(){
    if(!form||matches.some(x=>x.card.id===card.id)||usedPositions.has(form.index))return;
    usedPositions.add(form.index);matches.push({card,form});
   });
-  if(matches.length)candidates.push({sentence,matches});
+  if(matches.length)candidates.push({sentence,translation:(holder.querySelectorAll('div')[1]?.textContent||'').trim(),matches});
  });
  if(!candidates.length)return null;
  const history=data.contextParagraphHistory||[];
@@ -398,7 +398,7 @@ function buildContextParagraph(){
    if(slots.some((slot,i)=>!htmlSentences[slot.sentenceIndex].includes('<CTX_'+i+'>')))continue;
    const paragraph=htmlSentences.map(sentence=>sentence.replace(/<CTX_(\d+)>/g,(_,n)=>'<select class="context-blank" data-slot="'+n+'" aria-label="Missing word '+(Number(n)+1)+'"><option value="">_____</option></select>')).join(' ');
    data.contextParagraphHistory=[...history,signature].slice(-100);save();
-   return {paragraph,slots,words:slots.map(x=>x.card)};
+   return {paragraph,slots,words:slots.map(x=>x.card),translations:chosen.map(x=>x.translation).filter(Boolean)};
   }
  }
  return null;
@@ -406,11 +406,11 @@ function buildContextParagraph(){
 function startContextPractice(){
  const task=buildContextParagraph();
  if(!task){toast('You need at least two studied words with usable German example sentences.');return}
- contextExercise=true;articlePractice=false;contextParagraphCount=0;contextTask=task;contextChecked=false;
+ contextExercise=true;articlePractice=false;contextParagraphCount=0;contextTask=task;contextChecked=false;contextCorrectTotal=0;contextWrongTotal=0;
  sessionDeckId='__context_exercise__';queue=[];index=0;answered=false;
  document.getElementById('studyDeck').textContent='Context challenge';
  document.getElementById('studyCount').textContent='Paragraph 1';
- document.getElementById('studyScore').textContent='Use each word once';
+ document.getElementById('studyScore').textContent='0 correct · 0 wrong';
  show('study');showContextQuestion();
 }
 function showContextQuestion(){
@@ -419,9 +419,7 @@ function showContextQuestion(){
  if(!contextTask)contextTask=buildContextParagraph();
  if(!contextTask){area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE</div><p>Not enough studied words with usable German example sentences are available yet. Study a few more words and try again.</p><button class="primary full" onclick="goHome()">Back to decks</button></div>';return}
  contextChecked=false;answered=false;
- const words=contextTask.slots.map(x=>x.card).sort(()=>Math.random()-.5);
- const bank=words.map(c=>'<span class="context-word-chip">'+esc(contextHeadword(c))+'</span>').join('');
- area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE · GERMAN</div><p class="article-prompt">Complete the paragraph. Use each word once.</p><div class="context-word-bank">'+bank+'</div><div class="context-paragraph">'+contextTask.paragraph+'</div><div id="contextFeedback" class="context-feedback" aria-live="polite"></div><button id="contextCheck" class="primary full" style="margin-top:16px" onclick="checkContextParagraph()">Check answers</button></div>';
+  area.innerHTML='<div class="context-paragraph-card"><div class="exercise-title">CONTEXT CHALLENGE · GERMAN</div><p class="article-prompt">Complete the paragraph. Use each word once.</p><div class="context-paragraph">'+contextTask.paragraph+'</div><div id="contextFeedback" class="context-feedback" aria-live="polite"></div><button id="contextCheck" class="primary full" style="margin-top:16px" onclick="checkContextParagraph()">Check answers</button></div>';
  const selects=[...area.querySelectorAll('.context-blank')];
  selects.forEach(sel=>{contextTask.slots.forEach((slot,i)=>{const o=document.createElement('option');o.value=slot.card.id;o.textContent=contextHeadword(slot.card);sel.appendChild(o)})});
  document.getElementById('studyCount').textContent='Paragraph '+(contextParagraphCount+1);
@@ -432,14 +430,17 @@ function checkContextParagraph(){
  const selects=[...document.querySelectorAll('.context-blank')];
  if(selects.some(x=>!x.value))return toast('Fill in every blank first');
  contextChecked=true;
- const chosen=selects.map(x=>x.value),duplicates=chosen.length!==new Set(chosen).size;
- let correct=0;
- selects.forEach((sel,i)=>{
-  const slot=contextTask.slots[Number(sel.dataset.slot)],ok=sel.value===slot.card.id&&!duplicates;
-  sel.disabled=true;sel.classList.add(ok?'correct':'wrong');if(ok)correct++;
- });
- const feedback=document.getElementById('contextFeedback');
- feedback.innerHTML='<p><b>'+(correct===selects.length?'✓ All correct!':'You got '+correct+' of '+selects.length+' correct.')+'</b></p>'+contextTask.slots.map((slot,i)=>'<p>'+esc(contextHeadword(slot.card))+' — '+esc(slot.card.back||'')+'</p>').join('');
+  const chosen=selects.map(x=>x.value),counts=chosen.reduce((m,id)=>(m[id]=(m[id]||0)+1,m),{});
+  let correct=0,wrong=0;
+  selects.forEach(sel=>{
+   const slot=contextTask.slots[Number(sel.dataset.slot)],ok=sel.value===slot.card.id&&counts[sel.value]===1;
+   sel.disabled=true;sel.classList.add(ok?'correct':'wrong');if(ok)correct++;else wrong++;
+  });
+  contextCorrectTotal+=correct;contextWrongTotal+=wrong;
+  document.getElementById('studyScore').textContent=contextCorrectTotal+' correct · '+contextWrongTotal+' wrong';
+  const feedback=document.getElementById('contextFeedback');
+  const translation=contextTask.translations.length?'<div class="context-translation"><b>Paragraph translation</b>'+contextTask.translations.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div>':'';
+  feedback.innerHTML='<p><b>'+(correct===selects.length?'✓ All correct!':'You got '+correct+' of '+selects.length+' correct.')+'</b></p>'+translation;
  document.getElementById('contextCheck').textContent='New paragraph';
  document.getElementById('contextCheck').onclick=nextContextParagraph;
 }
