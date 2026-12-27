@@ -462,33 +462,45 @@ function nextContextParagraph(){
  contextTask=next;contextParagraphCount++;showContextQuestion();
 }
 function articleRule(c,article){
- const noun=String(c.front||'').replace(/^(der|die|das)\s+/i,'').trim(),n=noun.toLocaleLowerCase('de');
+ const noun=String(c.front||'').replace(/^(der|die|das)\\s+/i,'').trim(),n=noun.toLocaleLowerCase('de');
  const rules=[];
- const malePeople=/\b(mann|vater|bruder|sohn|junge|herr|opa|onkel|mann|könig|lehrer|fahrer|arbeiter|verkäufer|käufer|besucher|besitzer|leiter|spieler|schüler|bäcker|koch|arzt)\b/.test(n);
- const femalePeople=/\b(frau|mutter|schwester|tochter|oma|tante|dame|katze|kuh|hündin|löwin)\b/.test(n);
+ const malePeople=/\\b(mann|vater|bruder|sohn|junge|herr|opa|onkel|könig|lehrer|fahrer|arbeiter|verkäufer|käufer|besucher|besitzer|leiter|spieler|schüler|bäcker|koch|arzt)\\b/.test(n);
+ const femalePeople=/\\b(frau|mutter|schwester|tochter|oma|tante|dame|katze|kuh|hündin|löwin)\\b/.test(n);
  if(article==='der'){
-  if(malePeople)rules.push('Male people or animals are generally masculine (der).');
+  if(malePeople)rules.push('Male people and male animals are generally masculine (der).');
+  if(n.endsWith('ling'))rules.push('Nouns ending in -ling are masculine (der), for example der Flüchtling and der Schmetterling.');
+  if(/(ich|ig)$/.test(n))rules.push('Many nouns ending in -ich or -ig are masculine (der), for example der Teppich and der Honig.');
   if(/(ler|ner|er)$/.test(n))rules.push('Many nouns ending in -er, -ler or -ner are masculine (der), especially nouns for people; there are exceptions.');
   if(/^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|frühling|sommer|herbst|winter)$/.test(n))rules.push('Days, months and seasons are masculine (der).');
-  if(/^(regen|wind|schnee|hagel|donner|blitz|frost|nebel)$/.test(n))rules.push('This is a weather phenomenon; these are commonly masculine (der).');
+  if(/^(regen|wind|schnee|hagel|donner|blitz|frost|nebel|schauer)$/.test(n))rules.push('Weather phenomena and precipitation words such as Regen, Schnee and Schauer are commonly masculine (der).');
   if(/(lehrer|fahrer|arbeiter|verkäufer|käufer|besucher|besitzer|leiter|spieler|schüler|bäcker|tänzer|sänger|berater|bewerber|empfänger|sender)$/.test(n))rules.push('Person nouns formed from verbs with the ending -er are masculine (der).');
+  if(n.endsWith('us'))rules.push('Many foreign or Latin-derived nouns ending in -us are masculine (der), for example der Feudalismus and der Heroismus.');
+  if(/^(lauf|anruf|dank)$/.test(n))rules.push('Some nouns formed from verb stems without the infinitive ending -en are masculine (der), for example der Lauf, der Anruf and der Dank.');
  }else if(article==='die'){
-  if(femalePeople)rules.push('Female people or animals are feminine (die).');
+  if(femalePeople)rules.push('Female people and female animals are generally feminine (die).');
+  if(/^(eins|zwei|drei|zehn)$/.test(n))rules.push('The number words used as nouns in these examples take the feminine article (die): die Eins, die Zwei, die Drei, die Zehn.');
   if(n.endsWith('e'))rules.push('Most German nouns ending in -e are feminine (die), although there are important exceptions.');
   if(/^(eiche|buche|birke|tanne|fichte|kiefer|linde|weide|pappel|ulme|esche|kastanie|akazie)$/.test(n))rules.push('Names of many common trees are feminine (die).');
   if(n.endsWith('ung'))rules.push('Nouns ending in -ung are feminine (die).');
+  if(n.endsWith('schaft'))rules.push('Nouns ending in -schaft are feminine (die).');
   if(n.endsWith('heit'))rules.push('Nouns ending in -heit are feminine (die).');
   if(n.endsWith('keit'))rules.push('Nouns ending in -keit are feminine (die).');
-  if(n.endsWith('tion'))rules.push('Nouns ending in -tion are feminine (die).');
+  if(n.endsWith('ion'))rules.push('Nouns ending in -ion are feminine (die), including words ending in -tion.');
+  if(n.endsWith('tät'))rules.push('Nouns ending in -tät are feminine (die).');
   if(n.endsWith('ie'))rules.push('Nouns ending in -ie are usually feminine (die).');
   if(n.endsWith('ik'))rules.push('Nouns ending in -ik are feminine (die).');
+  if(/(ade|age|euse|ere)$/.test(n))rules.push('Nouns ending in -ade, -age, -euse or -ere are generally feminine (die).');
+  if(/(anz|enz)$/.test(n))rules.push('Nouns ending in -anz or -enz are feminine (die).');
  }else{
   if(n.endsWith('chen')||n.endsWith('lein'))rules.push('Diminutives ending in -chen or -lein are neuter (das).');
   if(n.endsWith('ment'))rules.push('Nouns ending in -ment are neuter (das).');
   if(n.endsWith('ium'))rules.push('Nouns ending in -ium are neuter (das).');
   else if(n.endsWith('um'))rules.push('Nouns ending in -um are neuter (das).');
-  if(/^(essen|schlafen|schwimmen|lesen|schreiben|lernen|reisen|arbeiten|laufen|wandern|rauchen|warten|reden|kochen)$/.test(n))rules.push('Infinitives used as nouns are neuter (das).');
-  if(/^(sofa|hobby|baby|team|internet|smartphone|radio|kino)$/.test(n))rules.push('This is a common neuter loanword; many loanwords use das, but this is not a universal rule.');
+  if(/^[a-z]$/.test(n))rules.push('The names of letters are neuter (das), for example das A and das B.');
+  if(n.endsWith('ma'))rules.push('Many foreign or Greek-derived nouns ending in -ma are neuter (das), for example das Thema and das Drama.');
+  if(/^(essen|schlafen|schwimmen|lesen|schreiben|lernen|reisen|arbeiten|laufen|wandern|rauchen|warten|reden|kochen)$/.test(n))rules.push('Infinitives used as nouns are neuter (das), for example das Essen and das Laufen.');
+  if(/^(gebäude|gebirge|gepäck|gemüse|gewitter|geschenk|gespräch|gefühl|gehalt|gewebe|getränk|gewicht|geheimnis)$/.test(n))rules.push('Some nouns beginning with Ge- are neuter (das); this is a tendency, not a rule for every Ge- noun.');
+  if(/^(sofa|hobby|baby|team|internet|smartphone|radio|kino|museum|datum|album|experiment|medikament)$/.test(n))rules.push('This is a common neuter loanword or a noun with a neuter-forming ending; many such words use das.');
  }
  return rules.length?rules.join(' '):'There is no reliable general rule for this noun. Its article is best learned together with the word.';
 }
