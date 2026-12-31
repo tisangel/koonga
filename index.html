@@ -79,7 +79,7 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
     <label class="field"><span>Greek translation of the example</span><textarea id="exampleElInput" placeholder="Η ελληνική μετάφραση της πρότασης"></textarea></label>
     <button class="outline" type="button" onclick="translateExampleToGreek(true)">Translate example into Greek</button><p class="smallnote" id="exampleTranslationStatus" aria-live="polite">If left blank, Koonga will try to translate the German example automatically when you save.</p>
     <p class="smallnote">Example sentences and their translations are saved with the card and shown during practice. Check dictionary results before saving if a word has several meanings.</p>
-    <label class="field" id="deckChoiceWrap"><span>Deck</span><select id="deckChoice" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:white"></select></label>
+    <label class="field" id="deckChoiceWrap"><span>Deck</span><select id="deckChoice" onchange="updateDuplicateWarning()" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:white"></select></label>
     <button class="primary full" onclick="saveCard()">Save card</button>
   </div>
 </section>
