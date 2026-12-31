@@ -68,13 +68,14 @@ button,input,textarea{font:inherit}button{border:0;cursor:pointer}
 <section id="editor" class="view">
   <button class="back" onclick="cancelEditor()">‹ Cancel</button><h2 id="editorTitle">New card</h2>
   <div class="formbox">
-    <label class="field"><span>German word</span><textarea id="frontInput" placeholder="German word or phrase"></textarea></label>
+    <p class="smallnote" id="duplicateWarning" style="color:#d64545;font-weight:600;display:none" role="status" aria-live="polite"></p>
+    <label class="field"><span>German word</span><textarea id="frontInput" oninput="updateDuplicateWarning()" placeholder="German word or phrase"></textarea></label>
     <label class="field"><span>Greek translation</span><textarea id="backInput" placeholder="Ελληνική μετάφραση"></textarea></label>
     <div class="row" style="margin:4px 0 14px"><button class="secondary" type="button" onclick="findSavedTranslation()">Find saved translation</button><button class="outline" type="button" onclick="openDictionaryLookup()">PONS lookup</button></div>
     <p class="smallnote" id="dictionaryHelp">Enter either side, find a match in your saved vocabulary, or open PONS to confirm the translation. If PONS has no entry, use the fallback dictionary links below.</p>
-    <div class="row" style="margin:0 0 14px"><button class="outline" type="button" onclick="openFallbackDictionary('glosbe')">Glosbe</button><button class="outline" type="button" onclick="openFallbackDictionary('wiktionary')">Wiktionary</button></div>
+    <div class="row" style="margin:0 0 14px"><button class="outline" type="button" onclick="openFallbackDictionary('glosbe')">Glosbe</button></div>
     <label class="field"><span>German example sentence</span><textarea id="exampleDeInput" placeholder="A natural German sentence using this word"></textarea></label>
-    <button class="outline" type="button" onclick="fetchWiktionaryExample(true)">Find example on Wiktionary</button>
+    <button class="outline" type="button" onclick="openPonsExamples()">Open PONS example sentences</button>
     <label class="field"><span>Greek translation of the example</span><textarea id="exampleElInput" placeholder="Η ελληνική μετάφραση της πρότασης"></textarea></label>
     <button class="outline" type="button" onclick="translateExampleToGreek(true)">Translate example into Greek</button><p class="smallnote" id="exampleTranslationStatus" aria-live="polite">If left blank, Koonga will try to translate the German example automatically when you save.</p>
     <p class="smallnote">Example sentences and their translations are saved with the card and shown during practice. Check dictionary results before saving if a word has several meanings.</p>
@@ -256,50 +257,25 @@ function saveDeck(){
  reader.readAsText(file,'UTF-8');
 }
 function deleteDeck(){if(currentDeck===WRONG_DECK_ID)return;if(!confirm('Delete this deck and all its cards?'))return;data.decks=data.decks.filter(d=>d.id!==currentDeck);data.cards=data.cards.filter(c=>c.deckId!==currentDeck);save();goHome()}
-function newCard(){if(currentDeck===WRONG_DECK_ID){toast('This automatic deck is updated from your answers');return}if(!data.decks.length){toast('Create a deck first');newDeck();return}editingCard=null;document.getElementById('editorTitle').textContent='New card';['frontInput','backInput','exampleDeInput','exampleElInput'].forEach(id=>document.getElementById(id).value='');let s=document.getElementById('deckChoice');s.innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===currentDeck?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
-function editCard(id){editingCard=id;let c=data.cards.find(x=>x.id===id);document.getElementById('editorTitle').textContent='Edit card';document.getElementById('frontInput').value=c.front;document.getElementById('backInput').value=c.back;document.getElementById('exampleDeInput').value=c.exampleDe||c.example||'';document.getElementById('exampleElInput').value=c.exampleEl||'';document.getElementById('deckChoice').innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===c.deckId?'selected':''}>${esc(d.name)}</option>`).join('');show('editor')}
+function newCard(){if(currentDeck===WRONG_DECK_ID){toast('This automatic deck is updated from your answers');return}if(!data.decks.length){toast('Create a deck first');newDeck();return}editingCard=null;document.getElementById('editorTitle').textContent='New card';['frontInput','backInput','exampleDeInput','exampleElInput'].forEach(id=>document.getElementById(id).value='');let s=document.getElementById('deckChoice');s.innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===currentDeck?'selected':''}>${esc(d.name)}</option>`).join('');show('editor');updateDuplicateWarning()}
+function editCard(id){editingCard=id;let c=data.cards.find(x=>x.id===id);document.getElementById('editorTitle').textContent='Edit card';document.getElementById('frontInput').value=c.front;document.getElementById('backInput').value=c.back;document.getElementById('exampleDeInput').value=c.exampleDe||c.example||'';document.getElementById('exampleElInput').value=c.exampleEl||'';document.getElementById('deckChoice').innerHTML=data.decks.map(d=>`<option value="${d.id}" ${d.id===c.deckId?'selected':''}>${esc(d.name)}</option>`).join('');show('editor');updateDuplicateWarning()}
 function normalizeDictionaryTerm(v){return String(v||'').trim().toLocaleLowerCase().normalize('NFC').replace(/^(der|die|das)\s+/i,'').replace(/[.!?;,]/g,'')}
 function isGreekText(v){return /[\u0370-\u03FF\u1F00-\u1FFF]/.test(v)}
 function findSavedTranslation(){const f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),nf=normalizeDictionaryTerm(f),nb=normalizeDictionaryTerm(b);let match=null;if(f&&!b){match=data.cards.find(c=>normalizeDictionaryTerm(c.front)===nf&&c.back)}else if(b&&!f){match=data.cards.find(c=>normalizeDictionaryTerm(c.back)===nb&&c.front)}if(match){document.getElementById('frontInput').value=f||match.front;document.getElementById('backInput').value=b||match.back;const exDe=document.getElementById('exampleDeInput'),exEl=document.getElementById('exampleElInput');if(!exDe.value)exDe.value=match.exampleDe||match.example||'';if(!exEl.value)exEl.value=match.exampleEl||'';toast('Filled from saved vocabulary')}else toast('No exact match in saved vocabulary — try a dictionary')}
 function openDictionaryLookup(){const f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),term=f||b;if(!term)return toast('Enter a German or Greek word first');const greek=isGreekText(term),url='https://de.pons.com/übersetzung/'+(greek?'griechisch-deutsch/':'deutsch-griechisch/')+encodeURIComponent(term);window.open(url,'_blank','noopener')}
 function openFallbackDictionary(which){const f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),term=f||b;if(!term)return toast('Enter a word first');const greek=isGreekText(term),url=which==='glosbe'?'https://glosbe.com/'+(greek?'el/de/':'de/el/')+encodeURIComponent(term):'https://en.wiktionary.org/wiki/'+encodeURIComponent(term);window.open(url,'_blank','noopener')}
-async function fetchWiktionaryExample(showFeedback=false){
+function openPonsExamples(){
  const word=document.getElementById('frontInput').value.trim().replace(/^(der|die|das)\\s+/i,'');
- const target=document.getElementById('exampleDeInput'),status=document.getElementById('exampleTranslationStatus');
- if(!word){if(showFeedback)toast('Enter a German word first');return false}
- if(target.value.trim())return true;
- if(status)status.textContent='Looking for a German usage example on Wiktionary…';
- try{
-  const url='https://de.wiktionary.org/w/api.php?'+new URLSearchParams({action:'parse',page:word,prop:'text',format:'json',origin:'*'});
-  const response=await fetch(url,{headers:{Accept:'application/json'}});
-  if(!response.ok)throw new Error('Wiktionary unavailable');
-  const data=await response.json(),html=data?.parse?.text?.['*'];
-  if(!html)throw new Error('No entry');
-  const doc=new DOMParser().parseFromString(html,'text/html'),heads=[...doc.querySelectorAll('h2,h3,h4,h5,h6')],candidates=[];
-  for(const h of heads){
-   const label=(h.textContent||'').trim().toLocaleLowerCase('de');
-   if(!/^(beispiele|beispielsätze|wendungsbeispiele|gebrauchsbeispiele)/.test(label))continue;
-   const level=Number(h.tagName.slice(1));
-   for(let n=h.nextElementSibling;n;n=n.nextElementSibling){
-    if(/^H[2-6]$/.test(n.tagName)&&Number(n.tagName.slice(1))<=level)break;
-    const blocks=[...(n.matches('li,p,dd')?[n]:n.querySelectorAll('li,p,dd'))];
-    for(const block of blocks){
-     let t=(block.textContent||'').replace(/\\[\\d+\\]/g,'').replace(/\\s+/g,' ').trim();
-     if(t.length>=12&&/[.!?]/.test(t)&&/[a-zäöüß]/i.test(t))candidates.push(t);
-    }
-   }
-  }
-  const example=candidates.find(x=>x.length<240)||candidates[0];
-  if(!example)throw new Error('No example section');
-  target.value=example;
-  if(status)status.textContent='Wiktionary example found. Koonga will now translate it into Greek.';
-  if(showFeedback)toast('Wiktionary example added');
-  return true;
- }catch(e){
-  if(status)status.textContent='No suitable Wiktionary example found. You can enter your own German sentence.';
-  if(showFeedback)toast('No example found on Wiktionary for this word');
-  return false;
- }
+ if(!word)return toast('Enter a German word first');
+ window.open('https://en.pons.com/translate/german-greek/'+encodeURIComponent(word),'_blank','noopener');
+}
+function updateDuplicateWarning(){
+ const input=document.getElementById('frontInput'),deck=document.getElementById('deckChoice'),warning=document.getElementById('duplicateWarning');
+ if(!input||!deck||!warning)return;
+ const word=normalizeDictionaryTerm(input.value),deckId=deck.value;
+ const match=word?deckCards(deckId).find(c=>c.id!==editingCard&&normalizeDictionaryTerm(c.front)===word):null;
+ if(match){warning.textContent='Already in this deck: '+match.front+' — '+match.back;warning.style.display='block'}
+ else{warning.textContent='';warning.style.display='none'}
 }
 async function translateExampleToGreek(showFeedback=false){
  const source=document.getElementById('exampleDeInput').value.trim(),target=document.getElementById('exampleElInput'),status=document.getElementById('exampleTranslationStatus');
@@ -326,18 +302,13 @@ function findDuplicateCards(front,back,excludeId){
  return data.cards.filter(c=>c.id!==excludeId&&((nf&&normalizeDictionaryTerm(c.front)===nf)||(nb&&normalizeDictionaryTerm(c.back)===nb)));
 }
 async function saveCard(){
- let f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),d=document.getElementById('deckChoice').value,exampleDe=document.getElementById('exampleDeInput').value.trim(),exampleEl=document.getElementById('exampleElInput').value.trim();
+ let f=document.getElementById('frontInput').value.trim(),b=document.getElementById('backInput').value.trim(),d=document.getElementById('deckChoice').value,exampleDe=document.getElementById('exampleDeInput').value.trim(),exampleEl=document.getElementById('exampleElInput').value.trim();updateDuplicateWarning();
  if(!f||!b)return toast('Add the German word and Greek translation');
- const duplicates=findDuplicateCards(f,b,editingCard);
- if(duplicates.length){
-  const details=duplicates.map(c=>{const deck=data.decks.find(x=>x.id===c.deckId);return '• '+c.front+' — '+c.back+' ('+(deck?.name||'another deck')+')'});
-  if(!confirm('Possible duplicate found in your saved vocabulary:\\n\\n'+details.join('\\n')+'\\n\\nSave this card anyway?'))return;
- }
- if(!exampleDe){await fetchWiktionaryExample(false);exampleDe=document.getElementById('exampleDeInput').value.trim()}if(exampleDe&&!exampleEl){await translateExampleToGreek(false);exampleEl=document.getElementById('exampleElInput').value.trim()}
+ if(exampleDe&&!exampleEl){await translateExampleToGreek(false);exampleEl=document.getElementById('exampleElInput').value.trim()}
  if(editingCard){let c=data.cards.find(x=>x.id===editingCard);if(!c)return;c.front=f;c.back=b;c.deckId=d;c.exampleDe=exampleDe;c.exampleEl=exampleEl}
  else data.cards.push({id:uid(),deckId:d,front:f,back:b,exampleDe,exampleEl,interval:0,dueAt:0});
  save();if(currentDeck===d)openDeck(d);else goHome();
- toast(exampleDe&&!exampleEl?'Card saved; Greek example translation still needs to be added':'Card saved');
+ toast('Card saved');
 }
 function cancelEditor(){if(currentDeck)openDeck(currentDeck);else goHome()}
 function removeFromDeck(id){if(currentDeck===WRONG_DECK_ID){const c=data.cards.find(x=>x.id===id);if(c)c.excludedFromRevision=true;data.revisionDeckIds=(data.revisionDeckIds||[]).filter(x=>x!==id);data.deckMemberships=data.deckMemberships||{};data.deckMemberships[WRONG_DECK_ID]=(data.deckMemberships[WRONG_DECK_ID]||[]).filter(x=>x!==id)}else{data.removedFromDecks=data.removedFromDecks||{};data.removedFromDecks[currentDeck]=[...new Set([...(data.removedFromDecks[currentDeck]||[]),id])];data.deckMemberships=data.deckMemberships||{};data.deckMemberships[currentDeck]=(data.deckMemberships[currentDeck]||[]).filter(x=>x!==id)}save();openDeck(currentDeck);toast('Removed from this deck; the word is still saved')}
